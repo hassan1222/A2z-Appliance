@@ -1,23 +1,32 @@
+
 import React from "react";
 
 const ServiceCard = ({ image, icon, title, description }) => {
   return (
-    <div className="relative bg-white shadow-lg rounded-lg overflow-hidden w-full max-w-xs mx-auto">
-      <img
-        src={image}
-        alt={title}
-        className="w-full h-48 object-cover"
-      />
-      <div className="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
-      <div className="absolute inset-0 flex flex-col items-center justify-center text-center px-4 text-white">
-        <div className="bg-green-600 p-3 rounded-full mb-3">
+    <div
+      className="relative border-2 border-black overflow-hidden mx-auto max-w-[546px] w-full h-[400px] flex flex-col justify-center group"
+      style={{
+        backgroundImage: `url(${image})`,
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+      }}
+    >
+      <div className="absolute inset-0 bg-primary opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
+      <div className="relative bg-opacity-80 w-full flex flex-col items-center justify-center text-center px-6 py-4 group-hover:hidden">
+        <div className="bg-primary p-3 rounded-full mb-5">
           <img src={icon} alt={`${title} Icon`} className="w-8 h-8" />
         </div>
-        <h3 className="text-lg font-bold">{title}</h3>
-        <p className="text-sm">{description}</p>
+        <h3 className="texl-xl md:text-2xl font-bold text-white">{title}</h3>
+        <p className="text-base md:text-lg text-white">{description}</p>
+      </div>
+      <div className="relative hidden group-hover:flex items-center justify-center text-center h-full">
+        <button className="bg-primary border-2 border-white text-white py-2 px-4 text-lg font-semibold">
+          Call Now
+        </button>
       </div>
     </div>
   );
 };
 
 export default ServiceCard;
+
