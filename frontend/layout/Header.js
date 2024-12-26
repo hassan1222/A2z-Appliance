@@ -1,7 +1,75 @@
-import React from 'react'
+import React from "react";
+import Image from "next/image";
+import Link from "next/link";
 
 export default function Header() {
   return (
-    <div>Header</div>
-  )
+    <header className=" sm:py-6 px-4">
+      <div className=" mx-auto flex items-center justify-between p-4">
+        <div className="flex flex-col items-center space-x-4">
+          <div>
+            <Image
+              src="/header/logo.png"
+              height={500}
+              width={500}
+              alt="A2Z Logo"
+              className="w-[66px] h-[61px] sm:h-36 sm:w-40"
+            />
+          </div>
+          <div className="block sm:hidden space-y-1 mt-1">
+            <h1 className="text-primary text-xs font-bold">A2Z Appliance Service INC.</h1>
+            <p className="text-[10px] ">
+              We Fix all Brands, From A to Z!
+            </p>
+          </div>
+        </div>
+        <div className="hidden md:flex flex-col items-center justify-center text-center space-y-4">
+          
+          <div className="space-y-2">
+            <h1 className="lg:text-3xl text-primary font-bold">A2Z Appliance Service INC.</h1>
+            <p className="lg:text-2xl ">
+              We Fix all Brands, From A to Z!
+            </p>
+          </div>
+          <nav className=" space-x-6">
+            <a href="#home" className="lg:text-2xl hover:text-primary">
+              Home
+            </a>
+            <a href="#about" className="lg:text-2xl  hover:text-primary">
+              About Us
+            </a>
+            <a href="#services" className="lg:text-2xl hover:text-primary">
+              Services
+            </a>
+            <a href="#blogs" className="lg:text-2xl hover:text-primary">
+              Blogs
+            </a>
+          </nav>
+        </div>
+
+        <div className="text-right">
+  <p className="text-xs sm:text-lg">Contact Us</p>
+  <Link
+    href="tel:703-680-3008"
+    className=" text-xs font-semibold sm:text-lg block"
+  >
+    703-680-3008
+  </Link>
+  <Link
+    href="mailto:a2zappliance1@gmail.com"
+    className="text-xs  sm:text-lg hover:text-green-700"
+  >
+     a2zappliance1@gmail.com
+  </Link>
+  <button
+    href="tel:703-680-3008"
+    className="bg-primary text-xs sm:text-lg block ml-auto text-white px-4 py-2 rounded mt-2"
+  >
+    Call Now
+  </button>
+</div>
+
+      </div>
+    </header>
+  );
 }
