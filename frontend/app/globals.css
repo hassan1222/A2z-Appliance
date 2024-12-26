@@ -5,14 +5,10 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --primary-color: #1F7359;
+  --bg-primary:var(--primary-color);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
 
 body {
   color: var(--foreground);
