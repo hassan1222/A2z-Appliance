@@ -6,7 +6,8 @@ import Image from "next/image";
 const ContactForm = () => {
   return (
     <div className="py-10 md:py-16 px-10 lg:min-h-screen lg:flex lg:items-center lg:justify-center">
-      <div className=" bg-white border-4 border-[#23643d] shadow-xl shadow-gray-500 rounded-md px-14 pt-8 max-w-6xl mx-auto flex flex-col  lg:flex-row gap-8 ">
+      <div className=" bg-white border-4 border-[#23643d] shadow-xl shadow-gray-500 rounded-md px-2 sm:px-14 pt-8 max-w-6xl mx-auto flex flex-col  lg:flex-row gap-8 "
+      style={{background: "radial-gradient(circle, rgba(245,253,250,1) 15%, rgba(255,255,255,1) 50%, rgba(245,253,250,1) 84%)"}}>
         <div className="flex-1 relative flex-col items-center lg:items-start text-center lg:text-left ">
           <h2 className="text-2xl font-bold mb-4">Contact Us</h2>
 
@@ -28,7 +29,7 @@ const ContactForm = () => {
           <Image src="/home/contact.png" alt="Contact" width={350} height={350}  className="lg:absolute lg:bottom-0 lg:left-[30%] lg:-translate-x-1/4 object-cover"/>
           </div>
         </div>
-        <div className="flex-1 pb-8 w-1/2 mx-auto lg:w-full ">
+        <div className="flex-1 pb-8 w-10/12 mx-auto lg:w-full ">
           <form className="space-y-3">
             <div className="flex flex-col lg:flex-row lg:gap-4 lg:justify-between">
               <div className="">

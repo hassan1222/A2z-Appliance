@@ -22,7 +22,7 @@ const ServiceCard = ({ image, icon, title, description, url }) => {
       </div>
       <div className="relative hidden group-hover:flex items-center justify-center text-center h-full">
         <Link href={url} className="bg-primary border-2 border-white text-white py-2 px-4 text-lg font-semibold">
-          Call Now
+          Learn More
         </Link>
       </div>
     </div>
