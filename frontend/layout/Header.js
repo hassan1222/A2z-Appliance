@@ -1,6 +1,8 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { FaPhone } from "react-icons/fa6";
+import { IoMail } from "react-icons/io5";
 
 export default function Header() {
   return (
@@ -53,13 +55,13 @@ export default function Header() {
     href="tel:703-680-3008"
     className=" text-xs font-semibold sm:text-lg block"
   >
-    703-680-3008
+   <FaPhone className="inline mr-1"/> 703-680-3008
   </Link>
   <Link
     href="mailto:a2zappliance1@gmail.com"
-    className="text-xs  sm:text-lg hover:text-green-700"
+    className="text-xs  sm:text-lg "
   >
-     a2zappliance1@gmail.com
+    <IoMail className="inline mr-1"/> a2zappliance1@gmail.com
   </Link>
   <button
     href="tel:703-680-3008"

@@ -8,10 +8,11 @@
   --primary-color: #1F7359;
   --bg-primary:var(--primary-color);
 }
-
-
 body {
   color: var(--foreground);
   background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+
