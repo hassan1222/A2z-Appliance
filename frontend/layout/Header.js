@@ -34,18 +34,18 @@ export default function Header() {
             </p>
           </div>
           <nav className=" space-x-6">
-            <a href="#home" className="lg:text-2xl hover:text-primary">
+            <Link href="/" className="lg:text-2xl hover:text-primary">
               Home
-            </a>
-            <a href="#about" className="lg:text-2xl  hover:text-primary">
+            </Link>
+            <Link href="/#about" className="lg:text-2xl  hover:text-primary">
               About Us
-            </a>
-            <a href="#services" className="lg:text-2xl hover:text-primary">
+            </Link>
+            <Link href="/#services" className="lg:text-2xl hover:text-primary">
               Services
-            </a>
-            <a href="#blogs" className="lg:text-2xl hover:text-primary">
+            </Link>
+            <Link href="/blogs" className="lg:text-2xl hover:text-primary">
               Blogs
-            </a>
+            </Link>
           </nav>
         </div>
 

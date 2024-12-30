@@ -3,7 +3,7 @@ import { FaRegCircleDot } from "react-icons/fa6";
 
 export default function AboutUs() {
   return (
-    <div className="bg-[#e6f7f2] ">
+    <div id="about" className="bg-[#e6f7f2] ">
       <h2 className="text-primary text-center py-5 sm:py-10 text-xl md:text-3xl font-bold">
         About Us
       </h2>

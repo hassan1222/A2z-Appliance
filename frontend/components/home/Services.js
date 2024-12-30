@@ -15,7 +15,7 @@ export default function Services() {
     ]
 
   return (
-    <div className="w-full mx-auto bg-[#e6f7f2] py-8 sm:py-16 pb-10">
+    <div className="w-full mx-auto bg-[#e6f7f2] py-8 sm:py-16 pb-10" id="services">
       <h2 className="text-black text-center py-5  sm:py-10 text-xl md:text-3xl font-bold">
       Fast Appliance Repair Service
       </h2>

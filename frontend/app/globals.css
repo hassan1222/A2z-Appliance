@@ -7,6 +7,7 @@
   --foreground: #171717;
   --primary-color: #1F7359;
   --bg-primary:var(--primary-color);
+
 }
 body {
   color: var(--foreground);

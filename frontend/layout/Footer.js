@@ -6,6 +6,7 @@ import { FaFacebookF } from "react-icons/fa";
 import { CiInstagram } from "react-icons/ci";
 import { FaLinkedinIn } from "react-icons/fa6";
 import { MdLocationPin } from "react-icons/md";
+import Link from "next/link";
 
 export default function Footer() {
   return (
@@ -19,24 +20,24 @@ export default function Footer() {
           A2Z Appliance Service Inc. has been a dependable option for appliance repair since 1995. We repair all major brands, so you can be sure your favorites receive the maintenance they require to function properly.
         </p>
         <div className="space-y-3 md:hidden">
-        <a href="#" className="rounded-full">  
+        <Link href="#" className="rounded-full cursor-pointer">  
             <span className="text-sm"><MdLocationPin className='inline h-5 w-5 '/> 16156 Radburn St., Woodbridge, Virginia, 22191</span>
-          </a>
-        <div className="flex items-center space-x-2">
+          </Link>
+        <Link href="#" className="flex items-center space-x-2 cursor-pointer">
           <span className="text-sm"><FaPhone className='inline '/> 703-680-3008</span>
-        </div>
-        <div className="flex items-center space-x-2">
+        </Link>
+        <Link href="#" className="flex items-center space-x-2 cursor-pointer">
           <span className="text-sm"> <IoMail className='inline '/> a2zappliance1@gmail.com</span>
-        </div>
+        </Link>
       </div>
         <div className="flex space-x-4">
-          <a href="#" className="bg-white p-2 rounded-full">
+          <a href="#" className="bg-white p-2 rounded-full cursor-pointer">
             <FaFacebookF className='text-primary'/>
           </a>
-          <a href="#" className="bg-white p-2 rounded-full">
+          <a href="#" className="bg-white p-2 rounded-full cursor-pointer">
             <CiInstagram className='text-primary'/>
           </a>
-          <a href="#" className="bg-white p-2 rounded-full">
+          <a href="#" className="bg-white p-2 rounded-full cursor-pointer">
           <FaLinkedinIn className='text-primary'/>
           </a>
         </div>
@@ -45,34 +46,34 @@ export default function Footer() {
       <div className="space-y-4 ml-[25%]  mt-10 hidden md:block">
         <h4 className="text-lg font-semibold">Services</h4>
         <ul className="text-sm space-y-2">
-          <li><a href="#" className="hover:underline">Refrigerator</a></li>
-          <li><a href="#" className="hover:underline">Washer and Dryer</a></li>
-          <li><a href="#" className="hover:underline">Dishwasher and Range</a></li>
-          <li><a href="#" className="hover:underline">Garbage Disposal & Microwave</a></li>
-          <li><a href="#" className="hover:underline">Heating and Air Condition System</a></li>
+          <li><Link href="/refrigerator-repairing" className="hover:underline">Refrigerator</Link></li>
+          <li><Link href="/washer-&-dryer-repair" className="hover:underline">Washer and Dryer</Link></li>
+          <li><Link href="/dishwasher-repair" className="hover:underline">Dishwasher and Range</Link></li>
+          <li><Link href="/garbage-disposal-repair" className="hover:underline">Garbage Disposal & Microwave</Link></li>
+          <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">Heating and Air Condition System</Link></li>
         </ul>
       </div>
   
       <div className="space-y-4 ml-[30%]  mt-10 hidden md:block">
         <h4 className="text-lg font-semibold">Pages</h4>
         <ul className="text-sm space-y-2">
-          <li><a href="#" className="hover:underline">Home</a></li>
-          <li><a href="#" className="hover:underline">Services</a></li>
-          <li><a href="#" className="hover:underline">About</a></li>
-          <li><a href="#" className="hover:underline">Blogs</a></li>
-          <li><a href="#" className="hover:underline">Testimonials</a></li>
+          <li><Link href="/" className="hover:underline">Home</Link></li>
+          <li><Link href="/#services" className="hover:underline">Services</Link></li>
+          <li><Link href="/#about" className="hover:underline">About</Link></li>
+          <li><Link href="/blogs" className="hover:underline">Blogs</Link></li>
+          <li><Link href="/#testimonials" className="hover:underline">Testimonials</Link></li>
         </ul>
       </div>
   
       <div className="space-y-4 mt-10 hidden md:block">
         <h4 className="text-lg font-semibold">Contact Info</h4>
         <p className="text-sm">16156 Radburn St., Woodbridge, Virginia, 22191</p>
-        <div className="flex items-center space-x-2">
+        <Link href="tel:703-680-3008" className="flex items-center space-x-2">
           <span className="text-sm"><FaPhone className='inline '/> 703-680-3008</span>
-        </div>
-        <div className="flex items-center space-x-2">
+        </Link>
+        <Link href="mailto:a2zappliance1@gmail.com" className="flex items-center space-x-2">
           <span className="text-sm"> <IoMail className='inline '/> a2zappliance1@gmail.com</span>
-        </div>
+        </Link>
       </div>
     </div>
   
