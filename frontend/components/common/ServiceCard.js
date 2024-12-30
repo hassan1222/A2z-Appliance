@@ -1,7 +1,8 @@
 
 import React from "react";
+import Link from "next/link";
 
-const ServiceCard = ({ image, icon, title, description }) => {
+const ServiceCard = ({ image, icon, title, description, url }) => {
   return (
     <div
       className="relative border-2 border-black overflow-hidden mx-auto max-w-[546px] w-full h-[400px] flex flex-col justify-center group"
@@ -20,9 +21,9 @@ const ServiceCard = ({ image, icon, title, description }) => {
         <p className="text-base md:text-lg text-white">{description}</p>
       </div>
       <div className="relative hidden group-hover:flex items-center justify-center text-center h-full">
-        <button className="bg-primary border-2 border-white text-white py-2 px-4 text-lg font-semibold">
+        <Link href={url} className="bg-primary border-2 border-white text-white py-2 px-4 text-lg font-semibold">
           Call Now
-        </button>
+        </Link>
       </div>
     </div>
   );
