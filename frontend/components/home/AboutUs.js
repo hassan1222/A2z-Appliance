@@ -1,15 +1,16 @@
 import React from "react";
 import { FaRegCircleDot } from "react-icons/fa6";
+import Link from "next/link";
 
 export default function AboutUs() {
   return (
     <div id="about" className="bg-[#e6f7f2] ">
-      <h2 className="text-primary text-center py-5 sm:py-10 text-xl md:text-3xl font-bold">
+      <h2 className="text-primary text-center pt-5 sm:py-10 text-xl md:text-3xl font-bold">
         About Us
       </h2>
       <div className="flex flex-col md:flex-row-reverse ">
         <div className="flex flex-col w-full  md:w-1/2 p-8 md:px-10">
-          <h3 className="text-primary text-2xl md:text-3xl font-bold leading-snug mb-6">
+          <h3 className="text-primary text-xl md:text-3xl font-bold leading-snug mb-6">
             Your Trusted Appliance Repair Experts Since 2009
           </h3>
           <p className="text-gray-600 leading-relaxed mb-6">
@@ -66,9 +67,9 @@ export default function AboutUs() {
               <p className="text-gray-600">Projects Done</p>
             </div>
           </div>
-          <button className=" bg-primary w-fit text-white px-7 py-2 rounded-md font-medium ">
+          <Link href="#contact" className=" bg-primary w-fit text-white px-7 py-2 rounded-md font-medium ">
             Call Now
-          </button>
+          </Link>
         </div>
         <div  className=" flex flex-col md:w-1/2">
         <div className="w-full h-full  relative">

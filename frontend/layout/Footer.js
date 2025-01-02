@@ -71,9 +71,9 @@ export default function Footer() {
         <Link href="tel:703-680-3008" className="flex items-center space-x-2">
           <span className="text-sm"><FaPhone className='inline '/> 703-680-3008</span>
         </Link>
-        <Link href="mailto:a2zappliance1@gmail.com" className="flex items-center space-x-2">
+        <button href="mailto:a2zappliance1@gmail.com" className="flex items-center space-x-2">
           <span className="text-sm"> <IoMail className='inline '/> a2zappliance1@gmail.com</span>
-        </Link>
+        </button>
       </div>
     </div>
   

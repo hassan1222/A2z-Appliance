@@ -18,7 +18,7 @@ export default function Home() {
       <Marquee/>
       <ContactForm/>
       <TestimonialSlider/>
-      <BlogSection/>
+      <BlogSection allblogs={false}/>
       <Feedback/>
       
     </div>
