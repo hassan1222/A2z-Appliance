@@ -31,7 +31,7 @@ const testimonials = [
 const PrevArrow = ({ onClick }) => (
   <button
     onClick={onClick}
-    className="absolute left-0 top-1/2 transform -translate-y-1/2 border-2 border-[#1f7359] text-primary rounded-full p-2 shadow-lg z-10"
+    className="absolute left-0 top-1/2 transform -translate-y-1/2 border-2 border-[#1f7359] text-primary rounded-full p-1 sm:p-2 shadow-lg z-10"
   >
     <GrFormPreviousLink size={20} />
   </button>
@@ -40,7 +40,7 @@ const PrevArrow = ({ onClick }) => (
 const NextArrow = ({ onClick }) => (
   <button
     onClick={onClick}
-    className="absolute right-0 top-1/2 transform -translate-y-1/2 border-2 border-[#1f7359]  text-primary rounded-full p-2 shadow-lg z-10"
+    className="absolute right-0 top-1/2 transform -translate-y-1/2 border-2 border-[#1f7359]  text-primary rounded-full p-1 sm:p-2 shadow-lg z-10"
   >
     <GrFormNextLink size={20} />
   </button>
@@ -61,54 +61,39 @@ const TestimonialSlider = () => {
   };
 
   return (
-    <section
-      id="testimonials"
-      className="py-8 md:py-14"
-      style={{
-        background:
-          "linear-gradient(90deg, rgba(255,255,255,1) 9%, rgba(245,253,250,1) 29%, rgba(248,254,251,1) 73%, rgba(255,255,255,1) 94%)",
-      }}
-    >
-      <div className=" mx-auto px-4">
-        <h2 className="text-3xl font-bold text-center text-primary">
-          Testimonials
-        </h2>
-        <p className="text-gray-600 text-center mt-2">
-          See what our clients have to say!
-        </p>
-        <div className=" w-3/5 mx-auto">
-          <Slider {...settings}>
-            {testimonials.map((testimonial) => (
-              <div key={testimonial.id} className=" md:p-8 lg:p-14 relative ">
-                <div className="test border-4 border-[#1f7359]  shadow-lg rounded-lg p-8 ">
-                  <div className="flex justify-between items-center ">
-                    <div className="w-4/5">
-                      <p className="text-gray-700 italic mb-4">
-                        "{testimonial.text}"
-                      </p>
-                      <div>
-                        <h4 className="text-lg font-bold">
-                          {testimonial.name}
-                        </h4>
-                        <p className="text-sm text-gray-500 mb-4">
-                          {testimonial.location}
-                        </p>
-                        <p className="text-primary text-lg">
-                          A2Z Appliance Service
-                        </p>
-                      </div>
-                    </div>
-                    <div>
-                      <span className="text-9xl font-extrabold text-primary">
-                        {testimonial.id}
-                      </span>
-                    </div>
-                  </div>
+    <section className="text-center py-10 h-[90vh] sm:h-screen bg-gradient-to-r from-white from-0% via-[#e8f8f3]">
+      <h2 className="text-xl md:text-3xl font-bold text-center text-primary">Testimonials</h2>
+      <p className="text-gray-600 text-center mt-2 sm:mb-8"  >
+        Find Out why our clients trust us with their needs!
+      </p>
+      <div className="w-[97%] lg:w-4/5 mx-auto ">
+      <Slider {...settings}>
+      {testimonials.map((testimonial) => (
+      <div key={testimonial.id} className="mx-auto h-40 mt-44 flex items-center justify-center">
+        <div className="relative flex items-center justify-center w-full">
+          <div className="absolute bg-white p-6 rounded-lg shadow-md border-4 border-[#1f7359] transform rotate-[10deg] sm:rotate-6 sm:translate-x-7  scale-104 z-[1] aspect-[5/2] w-full max-w-[75vw]  sm:max-w-lg md:max-w-xl lg:max-w-2xl"></div>
+          <div className="absolute bg-white p-6 rounded-lg shadow-md border-4 border-[#1f7359] transform rotate-[6deg] sm:rotate-3 sm:translate-x-2 scale-104 z-[1] aspect-[5/2] w-full max-w-[75vw] sm:max-w-lg md:max-w-xl lg:max-w-2xl"></div>
+          <div className="absolute bg-white p-2 lg:p-6 rounded-lg shadow-lg transform scale-100 z-[3] border-4 border-[#1f7359] aspect-[5/2] w-full max-w-[75vw] sm:max-w-lg md:max-w-xl  lg:max-w-2xl">
+            <div className="flex justify-between items-center ">
+              <div className=" md:w-3/5 mr-auto text-left space-y-2">
+                <p className="text-[2.5vw] sm:text-sm lg:text-base text-gray-700 italic sm:mb-4">
+                {testimonial.text}
+                </p>
+                <div>
+                  <h4 className="md:text-lg font-bold">{testimonial.name}</h4>
+                  <p className="text-[10px] md:text-sm text-gray-500 mb-1 sm:mb-4">{testimonial.location}</p>
+                  <p className="text-[15px] text-primary md:text-lg">A2Z Appliance Service</p>
                 </div>
               </div>
-            ))}
-          </Slider>
+              <div className="hidden sm:block">
+                <span className="sm:text-7xl lg:text-9xl font-extrabold text-primary">{testimonial.id}</span>
+              </div>
+            </div>
+          </div>
         </div>
+      </div>
+      ))}
+      </Slider>
       </div>
     </section>
   );

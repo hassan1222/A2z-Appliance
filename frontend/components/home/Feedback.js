@@ -9,7 +9,7 @@ export default function Feedback() {
     <div className=" bg-[#e6f7f2]">
       <div className=" p-12 rounded-lg w-[90%] m-auto   md:flex md:items-center md:justify-between">
         <div className="space-y-6 text-center md:text-left md:w-1/2">
-          <h2 className="text-3xl mb-8 font-semibold text-gray-800">
+          <h2 className="text-xl md:text-3xl mb-8 font-semibold text-gray-800">
             We Value Your Honest <br /> Feedback
           </h2>
           <div className="space-y-3">
@@ -42,7 +42,7 @@ export default function Feedback() {
               </div>
               <a
                 href="#"
-                className="text-left text-gray-700 text-md mb-10 md:mb0"
+                className="text-left text-gray-700 text-md"
               >
                 16156 Radburn St,
                 <br /> Woodbridge, Virginia, 22191

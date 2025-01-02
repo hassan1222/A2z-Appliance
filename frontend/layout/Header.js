@@ -65,7 +65,7 @@ export default function Header() {
   </Link>
   <button
     href="tel:703-680-3008"
-    className="bg-primary text-xs sm:text-lg block ml-auto text-white px-4 py-2 rounded mt-2"
+    className="bg-primary  text-xs sm:text-lg block ml-auto text-white px-4 py-2 rounded mt-2"
   >
     Call Now
   </button>
