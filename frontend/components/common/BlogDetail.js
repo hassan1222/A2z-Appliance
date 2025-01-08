@@ -5,7 +5,7 @@ import HeroSec from './HeroSec';
 import { useState, useEffect } from 'react';
 import { getSingleBlogs } from '@/api/blog';
 
-export default function BlogDetail() {
+export default function BlogDetail({id}) {
 
   // const [blog, setBlog] = useState(null);
   // const [isLoading, setIsLoading] = useState(true);
