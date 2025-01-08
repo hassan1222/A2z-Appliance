@@ -9,8 +9,12 @@ import "react-phone-input-2/lib/style.css";
 import { submitEmail } from "@/api/form";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import Link from "next/link";
 
 const ContactForm = () => {
+
+  const [loading, setLoading] = useState(false);
+
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
@@ -37,9 +41,8 @@ const ContactForm = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-
+    setLoading(true)
     const result = await submitEmail(formData);
-
     if (result.success) {
       toast.success("Email sent successfully!", { position: "top-right" });
       setFormData({
@@ -61,6 +64,7 @@ const ContactForm = () => {
         message: "",
       });
     }
+    setLoading(false)
   };
   return (
     <div
@@ -85,12 +89,12 @@ const ContactForm = () => {
             Need Any Urgent Help? Call us Anytime!
           </p>
           <div className="flex flex-col md:flex-row justify-center lg:justify-start gap-4">
-            <button className="flex items-center justify-center bg-[#23643d] text-white px-4 py-2 rounded-md shadow-md ">
+            <Link href="tel:705-608-9008" className="flex items-center justify-center bg-[#23643d] text-white px-4 py-2 rounded-md shadow-md ">
               <FiPhone className="mr-2" /> Call Now: 705-608-9008
-            </button>
-            <button className="flex items-center justify-center bg-[#23643d] text-white px-4 py-2 rounded-md shadow-md ">
+            </Link>
+            <Link href="tel:877-437-7795" className="flex items-center justify-center bg-[#23643d] text-white px-4 py-2 rounded-md shadow-md ">
               <MdOutlineMessage className="mr-2" /> Text: 877-437-7795
-            </button>
+            </Link>
           </div>
           <div className="flex justify-center">
             <Image
@@ -156,22 +160,18 @@ const ContactForm = () => {
             onChange={handlePhoneChange}
             placeholder={"Number"}
             containerClass="!w-full"
-            // inputStyle={{
-            //   width: '100%',
-            //   border: '1px solid #d1d5db', 
-            //   paddingLeft: '48px', 
-            //   fontSize: '1rem',
-            // }}
-            // buttonStyle={{
-            //   border: '1px solid #d1d5db', 
-            //   backgroundColor: 'white',
-            // }}
+            inputStyle={{
+              width: '100%',
+              border: '1px solid #d1d5db', 
+              paddingLeft: '48px', 
+              fontSize: '1rem',
+            }}
             inputProps={{
               name: 'phone',
               required: true,
               autoFocus: false,
               className:
-        'w-full border-2 shadow-lg border-gray-200 rounded-md px-4 py-2 focus:outline-none',
+        'w-full border-2 shadow-lg border-gray-200 rounded-md px-4 mr-20 py-2 focus:outline-none',
             }}
           />
               </div>
@@ -204,7 +204,7 @@ const ContactForm = () => {
               type="submit"
               className="w-full bg-[#23643d] text-white px-4 py-2 rounded-md"
             >
-              Send Message
+              {loading ? "Sending..." :"Send Message"}
             </button>
           </form>
         </div>

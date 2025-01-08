@@ -2,7 +2,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_API_URL;
 
 export const getAllBlogs = async (page, limit, searchQuery = "", language = "english") => {
   try {
-    const response = await fetch(`${BASE_URL}/api/blogs/blogs?page=${page}&limit=${limit}`);
+    const response = await fetch(`${BASE_URL}/api/blogs/blogs?page=${page}&limit=${limit}&search=${searchQuery}&language=${language}`);
     if (!response.ok) {
         throw new Error(`Failed to fetch blogs: ${response.statusText}`);
       }
@@ -16,10 +16,10 @@ export const getAllBlogs = async (page, limit, searchQuery = "", language = "eng
 };
 
 
-export const getFeatureBlogs = async (page = 1, limit = 3, searchQuery = "", language = "english") => {
+export const getFeatureBlogs = async (page = 1, limit = 3,) => {
     try {
       const response = await fetch(
-        `${BASE_URL}/api/blogs/blogs?page=${page}&limit=${limit}`
+        `${BASE_URL}/api/blogs/blogs`
       );
       if (!response.ok) {
         throw new Error(`Failed to fetch blogs: ${response.statusText}`);

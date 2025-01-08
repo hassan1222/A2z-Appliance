@@ -10,6 +10,7 @@ export default function Header() {
       <div className=" mx-auto flex items-center justify-between p-4">
         <div className="flex flex-col items-center space-x-4">
           <div>
+            <Link href="/">
             <Image
               src="/header/logo.png"
               height={500}
@@ -17,6 +18,7 @@ export default function Header() {
               alt="A2Z Logo"
               className="w-[66px] h-[61px] sm:h-36 sm:w-40"
             />
+            </Link>
           </div>
           <div className="block sm:hidden space-y-1 mt-1">
             <h1 className="text-primary text-xs font-bold">A2Z Appliance Service INC.</h1>
@@ -63,12 +65,12 @@ export default function Header() {
   >
     <IoMail className="inline mr-1"/> a2zappliance1@gmail.com
   </Link>
-  <button
+  <Link
     href="tel:703-680-3008"
-    className="bg-primary  text-xs sm:text-lg block ml-auto text-white px-4 py-2 rounded mt-2"
+    className="bg-primary w-fit  text-xs sm:text-lg block ml-auto text-white px-4 py-2 rounded mt-2"
   >
     Call Now
-  </button>
+  </Link>
 </div>
 
       </div>
