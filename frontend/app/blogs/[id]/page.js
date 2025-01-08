@@ -3,7 +3,7 @@ import BlogDetail from '@/components/common/BlogDetail';
 import { getSingleBlogs } from '@/api/blog';
 
 export default async function Page({ params }) {
-  const { blogId } = await params; 
+  const blogId = params.id;
   return (
     <>
       <BlogDetail id={blogId}/>
