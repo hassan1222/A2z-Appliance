@@ -18,7 +18,8 @@ export default function Feedback() {
                 <FaPhone className="text-white" />
               </div>
               <a
-                href="#"
+                href="tel:703-680-3008"
+                rel="noopener noreferrer"
                 className="text-left font-medium text-md text-gray-600 "
               >
                 Call Now <br /> 703-680-3008
@@ -29,19 +30,22 @@ export default function Feedback() {
                 <IoMail className="text-white" />
               </div>
               <a
-                href="#"
+                href="email: a2zappliance1@gmail.com"
+                rel="noopener noreferrer"
                 className="text-left font-medium text-md mr-0 text-gray-600 "
               >
                 Email Address
                 <br /> a2zappliance1@gmail.com
               </a>
             </div>
-            <div className="flex items-center  md:justify-start space-x-4">
+            <div className="flex items-center  md:justify-start space-x-4 mb-3 md:mb-0">
               <div className="bg-primary p-2 rounded-full">
                 <GiWorld className="text-white" />
               </div>
               <a
-                href="#"
+                href="https://www.google.com/maps/search/?api=1&query=16156+Radburn+St,+Woodbridge,+Virginia,+22191"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-left text-gray-700 text-md"
               >
                 16156 Radburn St,
@@ -63,12 +67,12 @@ export default function Feedback() {
             className="w-56 h-56 object-cover  mx-auto rounded-lg shadow-2xl shadow-primary border-[16px] border-[#1f7359]"
           />
           <h3 className="text-xl font-semibold text-gray-800">SCAN ME</h3>
-          <p className="text-sm text-gray-600">
+          <p className="text-sm text-gray-600 mt-0">
             Leave a review to get{" "}
             <span className="font-bold text-primary">10%</span>
             <br /> off on your next fix.
           </p>
-          <p className="text-gray-600">or</p>
+          <p className="text-gray-600 mt-0">or</p>
           <p>
             <span className="block text-gray-600 ">Click on the link:</span>
           </p>

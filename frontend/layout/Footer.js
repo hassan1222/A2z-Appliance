@@ -10,7 +10,7 @@ import Link from "next/link";
 
 export default function Footer() {
   return (
-    <footer className="bg-primary text-white py-10">
+    <footer className="bg-primary text-white pt-10">
     <div className=" mx-auto px-10 grid grid-cols-1 md:grid-cols-4 ">
       <div className="space-y-4   ">
         <div className="flex items-center space-x-2">
@@ -20,24 +20,24 @@ export default function Footer() {
           A2Z Appliance Service Inc. has been a dependable option for appliance repair since 1995. We repair all major brands, so you can be sure your favorites receive the maintenance they require to function properly.
         </p>
         <div className="space-y-3 md:hidden">
-        <Link href="#" className="rounded-full cursor-pointer">  
+        <Link href="https://www.google.com/maps/search/?api=1&query=16156+Radburn+St,+Woodbridge,+Virginia,+22191" rel='noopener noreferrer' className="rounded-full cursor-pointer">  
             <span className="text-sm"><MdLocationPin className='inline h-5 w-5 '/> 16156 Radburn St., Woodbridge, Virginia, 22191</span>
           </Link>
-        <Link href="#" className="flex items-center space-x-2 cursor-pointer">
+        <Link href="tel:703-680-3008" rel='noopener noreferrer' className="flex items-center space-x-2 cursor-pointer">
           <span className="text-sm"><FaPhone className='inline '/> 703-680-3008</span>
         </Link>
-        <Link href="#" className="flex items-center space-x-2 cursor-pointer">
+        <Link href="mailto: a2zappliance1@gmail.com" rel='noopener noreferrer' className="flex items-center space-x-2 cursor-pointer">
           <span className="text-sm"> <IoMail className='inline '/> a2zappliance1@gmail.com</span>
         </Link>
       </div>
         <div className="flex space-x-4">
-          <a href="#" className="bg-white p-2 rounded-full cursor-pointer">
+          <a href="https://www.facebook.com" target='_blank' rel='noopener noreferrer' className="bg-white p-2 rounded-full cursor-pointer">
             <FaFacebookF className='text-primary'/>
           </a>
-          <a href="#" className="bg-white p-2 rounded-full cursor-pointer">
+          <a href="https://www.instagram.com" rel='noopener noreferrer' target='_blank' className="bg-white p-2 rounded-full cursor-pointer">
             <CiInstagram className='text-primary'/>
           </a>
-          <a href="#" className="bg-white p-2 rounded-full cursor-pointer">
+          <a href="https://www.linkedin.com" target='_blank' rel='noopener noreferrer' className="bg-white p-2 rounded-full cursor-pointer">
           <FaLinkedinIn className='text-primary'/>
           </a>
         </div>
@@ -77,7 +77,7 @@ export default function Footer() {
       </div>
     </div>
   
-    <div className="border-t border-white mt-8 pt-4 text-center text-sm">
+    <div className="border-t border-white mt-8 py-4 text-center text-sm">
       © 2024 A2Z Appliance Service Inc. All Rights Reserved.
     </div>
   </footer>

@@ -71,9 +71,9 @@ const TestimonialSlider = () => {
       {testimonials.map((testimonial) => (
       <div key={testimonial.id} className="mx-auto h-40 mt-44 flex items-center justify-center">
         <div className="relative flex items-center justify-center w-full">
-          <div className="absolute bg-white p-6 rounded-lg shadow-md border-4 border-[#1f7359] transform rotate-[10deg] sm:rotate-6 sm:translate-x-7  scale-104 z-[1] aspect-[5/2] w-full max-w-[75vw]  sm:max-w-lg md:max-w-xl lg:max-w-2xl"></div>
-          <div className="absolute bg-white p-6 rounded-lg shadow-md border-4 border-[#1f7359] transform rotate-[6deg] sm:rotate-3 sm:translate-x-2 scale-104 z-[1] aspect-[5/2] w-full max-w-[75vw] sm:max-w-lg md:max-w-xl lg:max-w-2xl"></div>
-          <div className="absolute bg-white p-2 lg:p-6 rounded-lg shadow-lg transform scale-100 z-[3] border-4 border-[#1f7359] aspect-[5/2] w-full max-w-[75vw] sm:max-w-lg md:max-w-xl  lg:max-w-2xl">
+          <div className="absolute bg-white p-6 rounded-xl shadow-md border-4 border-[#1f7359] transform rotate-[10deg] sm:rotate-6 sm:translate-x-7  scale-104 z-[1] aspect-[5/2] w-full max-w-[75vw]  sm:max-w-lg md:max-w-xl lg:max-w-2xl"></div>
+          <div className="absolute bg-white p-6 rounded-xl shadow-md border-4 border-[#1f7359] transform rotate-[6deg] sm:rotate-3 sm:translate-x-2 scale-104 z-[1] aspect-[5/2] w-full max-w-[75vw] sm:max-w-lg md:max-w-xl lg:max-w-2xl"></div>
+          <div className="absolute bg-white p-2 lg:p-6 rounded-xl shadow-lg transform scale-100 z-[3] border-4 border-[#1f7359] aspect-[5/2] w-full max-w-[75vw] sm:max-w-lg md:max-w-xl  lg:max-w-2xl">
             <div className="flex justify-between items-center ">
               <div className=" md:w-3/5 mr-auto text-left space-y-2">
                 <p className="text-[2.5vw] sm:text-sm lg:text-base text-gray-700 italic sm:mb-4">

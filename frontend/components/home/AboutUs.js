@@ -1,6 +1,7 @@
 import React from "react";
 import { FaRegCircleDot } from "react-icons/fa6";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function AboutUs() {
   return (
@@ -73,8 +74,10 @@ export default function AboutUs() {
         </div>
         <div  className=" flex flex-col md:w-1/2">
         <div className="w-full h-full  relative">
-          <img
+          <Image
             src="/home/about.png"
+            height={500}
+            width={500}
             alt="Technicians"
             className="md:absolute md:left-1/3 md:bottom-1/4 z-10 w-3/5 object-cover mx-auto"
           />

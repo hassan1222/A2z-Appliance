@@ -2,23 +2,29 @@
 import React from "react";
 import BlogCard from "../common/BlogCard";
 import Link from "next/link";
-import { useState } from "react";
+import parse from "html-react-parser";
+import { useState, useEffect } from "react";
 import { RiArrowRightDoubleLine, RiArrowLeftDoubleFill  } from "react-icons/ri";
+import { getAllBlogs } from "@/api/blog";
 
 const blogs = [
   {
+
+    id: 1,
     image: "/blog/blog1.png",
     badge: "Dryer",
     title: "The Essential Guide to Refrigerators",
     description: "Refrigerators keep food fresh. This guide covers functions, issues, and repairs.",
   },
   {
+    id: 2,
     image: "/blog/blog2.png",
     badge: "Dryer",
     title: "The Ultimate Guide to Washers & Dryers",
     description: "Essential tips and repairs for maintaining washers and dryers efficiently.",
   },
   {
+    id: 3,
     image: "/blog/blog3.png",
     badge: "Dryer",
     title: "The Ultimate Guide to Garbage Disposals",
@@ -27,8 +33,28 @@ const blogs = [
 ];
 
 const BlogSection = ({allblogs}) => {
-  const [page, setPage] = useState(1);
-  const [totalPages, setTotalPages] = useState(5);
+  
+
+  // const [blogs, setBlogs] = useState([]);
+  // const [isLoading, setIsLoading] = useState(true);
+  // const [page, setPage] = useState(1);
+  // const [totalPages, setTotalPages] = useState(1);
+  // const limit = allblogs ? 9 : 3;
+  // useEffect(() => {
+  //   const fetchFeaturedBlogs = async () => {
+  //     try {
+  //       setIsLoading(true);
+  //       const result = await getAllBlogs(page, limit, searchQuery, language);
+  //       setBlogs(result.blogs);
+  //       setTotalPages(result.totalPages);
+  //     } catch (error) {
+  //     } finally {
+  //       setIsLoading(false);
+  //     }
+  //   };
+  //   fetchFeaturedBlogs();
+  // }, [page, limit,]);
+
   return (
     <section className="bg-[#e6f7f2] py-8 sm:py-16 ">
       <div className="container mx-auto px-10 lg:px-16">
@@ -39,8 +65,14 @@ const BlogSection = ({allblogs}) => {
           {blogs.map((blog, index) => (
             <BlogCard
               key={index}
-              image={blog.image}
+              // link={`/blogs/${blog._id}`}
+              // image={blog.headerImage}
+              // alt={parse(blog.title)}
+              // badge={blog.categories}
+              // title={parse(blog.title)}
+              link={`/blogs/${blog.id}`}
               badge={blog.badge}
+              image={blog.image}
               title={blog.title}
               description={blog.description}
             />
