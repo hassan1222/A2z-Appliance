@@ -3,7 +3,7 @@ import AboutUs from "@/components/home/AboutUs";
 import BlogSection from "@/components/home/BlogsSection";
 import ContactForm from "@/components/home/ContactUs";
 import Feedback from "@/components/home/Feedback";
-import Marquee from "@/components/home/Marquee";
+import Marquees from "@/components/home/Marquee";
 import Services from "@/components/home/Services";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
