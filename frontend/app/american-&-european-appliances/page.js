@@ -22,7 +22,7 @@ export default function page() {
 
   return (
     <div>
-      <HeroSec imageUrl="/home/appliances.png" title="All high-end American & European Appliances" subtitle="We Fix all Brands, From A to Z!"/>
+      <HeroSec imageUrl="/home/appliances.svg" title="All high-end American & European Appliances" subtitle="We Fix all Brands, From A to Z!"/>
       <ServiceContent {...data}/>
     </div>
   )

@@ -9,14 +9,14 @@ export default function Header() {
     <header className=" sm:py-6 px-4">
       <div className=" mx-auto flex items-center justify-between p-4">
         <div className="flex flex-col items-center space-x-4">
-          <div>
+          <div className="mr-auto sm:mr-0">
             <Link href="/">
             <Image
-              src="/header/logo.png"
+              src="/header/logo.svg"
               height={500}
               width={500}
               alt="A2Z Logo"
-              className="w-[66px] h-[61px] sm:h-36 sm:w-40"
+              className="w-[66px] h-[61px] max-h-[300px] sm:h-36 sm:w-40"
             />
             </Link>
           </div>
@@ -67,7 +67,7 @@ export default function Header() {
   </Link>
   <Link
     href="tel:703-680-3008"
-    className="bg-primary w-fit  text-xs sm:text-lg block ml-auto text-white px-4 py-2 rounded mt-2"
+    className="bg-primary w-fit  text-xs font-bold sm:text-lg block ml-auto text-white px-6 py-2 rounded mt-2"
   >
     Call Now
   </Link>

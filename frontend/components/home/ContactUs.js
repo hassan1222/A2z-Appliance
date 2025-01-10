@@ -81,11 +81,8 @@ const ContactForm = () => {
         <div className="flex-1 relative flex-col items-center lg:items-start text-center lg:text-left ">
           <h2 className="text-xl md:text-3xl font-bold mb-4">Contact Us</h2>
 
+          
           <p className="mb-2 text-gray-600">
-            There is a $99 service charge which is waived in the event of an
-            issue, and only the cost of the fix or repair will be applied.
-          </p>
-          <p className="mb-5 text-gray-600">
             Need Any Urgent Help? Call us Anytime!
           </p>
           <div className="flex flex-col md:flex-row justify-center lg:justify-start gap-4">
@@ -96,6 +93,9 @@ const ContactForm = () => {
               <MdOutlineMessage className="mr-2" /> Text: 877-437-7795
             </Link>
           </div>
+          <p className="mt-4 text-gray-600">
+          “There is a $99 service charge which is waived in the event of an issue, and only the cost of the fix or repair will be applied.”
+          </p>
           <div className="flex justify-center">
             <Image
               src="/home/contact.png"
@@ -138,6 +138,7 @@ const ContactForm = () => {
                 <input
                   type="email"
                   name="email"
+                  placeholder="example@anything.com"
                   value={formData.email}
                   onChange={handleChange}
                   required

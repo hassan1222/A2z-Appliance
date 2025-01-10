@@ -5,7 +5,7 @@ import BlogSection from '@/components/home/BlogsSection'
 export default function page() {
   return (
     <div>
-        <HeroSec imageUrl="/blog/blog.png" title="Our Latest News and Articles" subtitle="We Fix all Brands, From A to Z!"/>
+        <HeroSec imageUrl="/blog/blog.svg" title="Our Latest News and Articles" subtitle="We Fix all Brands, From A to Z!"/>
         <BlogSection allblogs={true}/>
         
     </div>

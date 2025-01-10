@@ -9,7 +9,7 @@ const BlogCard = ({ image, badge, title, description,alt, link }) => {
       <div className="flex justify-center w-full mx-auto max-w-[400px]">
         <div className="relative ">
         <img  src={image} alt={alt} className="object-cover object-center" />
-        <span className="absolute right-[3%] top-[3%] border-2 border-blue-500 text-xs  sm:text-sm  text-white bg-primary px-2 sm:px-3 py-1 rounded-sm uppercase font-semibold">
+        <span className="absolute right-[3%] top-[3%] border-2 border-[#082556] text-xs  sm:text-sm  text-white bg-primary px-2 sm:px-4 py-1 rounded-md uppercase font-semibold">
           {badge}
         </span>
         </div>
