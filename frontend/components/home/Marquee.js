@@ -23,80 +23,80 @@ const Marquees = () => {
       <div className="my-6 sm:my-8 w-full">
         <Marquee pauseOnHover={true} speed={200}>
           <div className="mx-16">
-            <img src="/home/marquee/Bosch.png" alt="Bosch" className="h-4 md:h-6" />
+            <img src="/home/marquee/Bosch.svg" alt="Bosch" className="h-4 md:h-6" />
           </div>
           <div className="mx-10">
-            <img src="/home/marquee/sharp.png" alt="Sharp" className="h-4 md:h-6" />
+            <img src="/home/marquee/sharp.svg" alt="Sharp" className="h-4 md:h-6" />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/panasonic.png"
+              src="/home/marquee/panasonic.svg"
               alt="Panasonic"
               className="h-10 md:h-6"
             />
           </div>
           <div className="mx-16">
-            <img src="/home/marquee/miele.png" alt="Miele" className="h-4 md:h-6" />
+            <img src="/home/marquee/miele.svg" alt="Miele" className="h-4 md:h-6" />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/kitchenaid.png"
+              src="/home/marquee/Kitchenaid.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/amana.png"
+              src="/home/marquee/amana.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/asko.png"
+              src="/home/marquee/asko.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/broan.png"
+              src="/home/marquee/broan.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/gaggenau.png"
+              src="/home/marquee/gaggenau.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/carrier.png"
+              src="/home/marquee/carrier.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/chef.png"
+              src="/home/marquee/chef.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/faber.png"
+              src="/home/marquee/faber.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/fisher.png"
+              src="/home/marquee/fisher.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
@@ -105,42 +105,42 @@ const Marquees = () => {
           
           <div className="mx-16">
             <img
-              src="/home/marquee/haier.png"
+              src="/home/marquee/haier.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/kwc.png"
+              src="/home/marquee/kwc.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/lg.png"
+              src="/home/marquee/lg.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/maytag.png"
+              src="/home/marquee/maytag.svg"
               alt="KitchenAid"
               className="h-10 md:h-10 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/frigidaire.png"
+              src="/home/marquee/frigidaire.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/pool.png"
+              src="/home/marquee/pool.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
@@ -148,14 +148,14 @@ const Marquees = () => {
           
           <div className="mx-16">
             <img
-              src="/home/marquee/thermador.png"
+              src="/home/marquee/thermador.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
           </div>
           <div className="mx-16">
             <img
-              src="/home/marquee/wolf.png"
+              src="/home/marquee/wolf.svg"
               alt="KitchenAid"
               className="h-10 md:h-6 object-cover"
             />
