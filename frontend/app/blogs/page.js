@@ -7,6 +7,7 @@ export default function page() {
     <div>
         <HeroSec imageUrl="/blog/blog.png" title="Our Latest News and Articles" subtitle="We Fix all Brands, From A to Z!"/>
         <BlogSection allblogs={true}/>
+        
     </div>
   )
 }
