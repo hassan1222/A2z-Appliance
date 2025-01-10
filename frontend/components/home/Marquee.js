@@ -1,35 +1,9 @@
 "use client";
 import React from "react";
 import Image from "next/image";
-import Slider from "react-slick";
+import Marquee from "react-fast-marquee";
 
-const Marquee = () => {
-  const settings = {
-    dots: false,
-    infinite: true,
-    speed: 1500,
-    slidesToShow: 5,
-    slidesToScroll: 1,
-    arrows: false,
-    autoplay: true,
-    autoplaySpeed: 0, // Continuous scrolling
-    cssEase: "linear", // Smooth linear animation
-    pauseOnHover: false, // Disable pause on hover
-    responsive: [
-      {
-        breakpoint: 768, 
-        settings: {
-          slidesToShow: 4, 
-        },
-      },
-      {
-        breakpoint: 640, 
-        settings: {
-          slidesToShow: 3, 
-        },
-      },
-    ],
-  };
+const Marquees = () => {
 
   return (
     <div
@@ -47,146 +21,146 @@ const Marquee = () => {
         }}
       ></div>
       <div className="my-6 sm:my-8 w-full">
-        <Slider {...settings}>
-          <div>
+        <Marquee pauseOnHover={true} speed={200}>
+          <div className="mx-16">
             <img src="/home/marquee/Bosch.png" alt="Bosch" className="h-4 md:h-6" />
           </div>
-          <div>
+          <div className="mx-10">
             <img src="/home/marquee/sharp.png" alt="Sharp" className="h-4 md:h-6" />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/panasonic.png"
               alt="Panasonic"
-              className="h-4 md:h-6"
+              className="h-10 md:h-6"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img src="/home/marquee/miele.png" alt="Miele" className="h-4 md:h-6" />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/kitchenaid.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/amana.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/asko.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/broan.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/gaggenau.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/carrier.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/chef.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/faber.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/fisher.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
           
           
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/haier.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/kwc.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/lg.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/maytag.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-10 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/frigidaire.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/pool.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
           
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/thermador.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-          <div>
+          <div className="mx-16">
             <img
               src="/home/marquee/wolf.png"
               alt="KitchenAid"
-              className="h-4 md:h-6 object-cover"
+              className="h-10 md:h-6 object-cover"
             />
           </div>
-        </Slider>
+        </Marquee>
       </div>
       <div
         className="md:block w-[90%] mx-auto  shadow-primary h-[2px]"
@@ -199,4 +173,4 @@ const Marquee = () => {
   );
 };
 
-export default Marquee;
+export default Marquees;

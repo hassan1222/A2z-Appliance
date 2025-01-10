@@ -14,11 +14,11 @@ const ServiceCard = ({ image, icon, title, description, url }) => {
       }}
     >
       <div className="absolute inset-0 bg-primary opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
-      <div className="relative bg-opacity-80 w-full flex flex-col items-center justify-center text-center px-6 py-4 group-hover:hidden">
-        <div className="bg-primary p-3 rounded-full mb-5">
+      <div className="relative  bg-opacity-80 w-full h-full flex flex-col items-center   text-center px-6 pt-4 group-hover:hidden">
+        <div className="bg-primary p-3 rounded-full mb-5 mt-32 border-2 border-white">
           <Image src={icon} height={100} width={100} alt={`${title} Icon`} className="w-8 h-8" />
         </div>
-        <h3 className="texl-xl md:text-2xl font-bold text-white">{title}</h3>
+        <h3 className="texl-xl md:text-3xl mb-2 font-bold text-white">{title}</h3>
         <p className="text-base md:text-lg text-white">{description}</p>
       </div>
       <div className="relative hidden group-hover:flex items-center justify-center text-center h-full">

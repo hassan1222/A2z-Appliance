@@ -56,7 +56,7 @@ const BlogSection = ({allblogs}) => {
   // }, [page, limit,]);
 
   return (
-    <section className="bg-[#e6f7f2] py-8 sm:py-16 ">
+    <section className="bg-gradient-to-b from-white to-[#E6F7F2] py-8 sm:py-16 " >
       <div className="container mx-auto px-10 lg:px-16">
         <h2 className="text-center text-xl   md:text-3xl font-bold text-primary mb-8">
           Our Latest News & Articles

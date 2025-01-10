@@ -76,18 +76,18 @@ export default function BlogDetail({id}) {
   return (
     <div>
       <HeroSec
-        imageUrl="/home/homeHero.png"
+        imageUrl="/blog/machine.svg"
         title={data.title}
         subtitle="We Fix all Brands, From A to Z!"
       />
       <div className="py-10 px-6 max-w-[87%] mx-auto lg:py-16 space-y-7">
-        <h2 className="text-2xl font-bold text-primary">The Ultimate Guide to Washers & Dryers</h2>
+        <h2 className="text-3xl md:text-4xl font-bold text-primary">The Ultimate Guide to Washers & Dryers</h2>
         <p className="text-gray-700 text-lg leading-relaxed">{data.description}</p>
 
         {data.sections.map((section, index) => (
-          <div key={index}>
+          <div key={index} className='mb-2'>
             <h3 className="text-xl font-medium text-primary">{section.subtitle}</h3>
-            <ul className="space-y-6 list-disc ml-4">
+            <ul className="space-y-2 list-disc ml-7">
               {section.listItems.map((item, i) => (
                 <li key={i} className="text-gray-700 text-base leading-relaxed">
                   {item}

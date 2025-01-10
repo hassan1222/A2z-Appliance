@@ -3,7 +3,7 @@ import Image from "next/image";
 import { FaPhone } from "react-icons/fa6";
 import { IoMail } from "react-icons/io5";
 import { FaFacebookF } from "react-icons/fa";
-import { CiInstagram } from "react-icons/ci";
+import { FaInstagram } from "react-icons/fa6";
 import { FaLinkedinIn } from "react-icons/fa6";
 import { MdLocationPin } from "react-icons/md";
 import Link from "next/link";
@@ -35,10 +35,10 @@ export default function Footer() {
             <FaFacebookF className='text-primary'/>
           </a>
           <a href="https://www.instagram.com" rel='noopener noreferrer' target='_blank' className="bg-white p-2 rounded-full cursor-pointer">
-            <CiInstagram className='text-primary'/>
+            <FaInstagram className='text-primary'/>
           </a>
           <a href="https://www.linkedin.com" target='_blank' rel='noopener noreferrer' className="bg-white p-2 rounded-full cursor-pointer">
-          <FaLinkedinIn className='text-primary'/>
+          <FaLinkedinIn className='text-primary font-semibold'/>
           </a>
         </div>
       </div>
