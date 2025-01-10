@@ -15,7 +15,7 @@ export default function Home() {
       <HeroSec imageUrl="/home/homeHero.svg" title="Same Day Appliance Repair with Warranty" subtitle="We Fix all Brands, From A to Z!"/>
       <AboutUs/>
       <Services/>
-      <Marquee/>
+      <Marquees/>
       <ContactForm/>
       <TestimonialSlider/>
       <BlogSection allblogs={false}/>
