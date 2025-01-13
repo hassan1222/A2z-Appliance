@@ -3,7 +3,7 @@ import Image from "next/image";
 import { FaPhone } from "react-icons/fa6";
 import { IoMail } from "react-icons/io5";
 import { FaFacebookF } from "react-icons/fa";
-import { FaInstagram } from "react-icons/fa6";
+import { AiFillInstagram } from "react-icons/ai";
 import { FaLinkedinIn } from "react-icons/fa6";
 import { MdLocationPin } from "react-icons/md";
 import Link from "next/link";
@@ -14,7 +14,7 @@ export default function Footer() {
     <div className=" mx-auto px-10 grid grid-cols-1 md:grid-cols-4 ">
       <div className="space-y-4   ">
         <div className="flex items-center space-x-2">
-          <Image src="/header/logo.png" alt="Logo" height={500} width={500} className="w-20 h-20" />
+          <Image src="/header/logo.svg" alt="Logo" height={500} width={500} className="w-20 h-20" />
         </div>
         <p className="text-sm leading-relaxed">
           A2Z Appliance Service Inc. has been a dependable option for appliance repair since 1995. We repair all major brands, so you can be sure your favorites receive the maintenance they require to function properly.
@@ -35,7 +35,7 @@ export default function Footer() {
             <FaFacebookF className='text-primary'/>
           </a>
           <a href="https://www.instagram.com" rel='noopener noreferrer' target='_blank' className="bg-white p-2 rounded-full cursor-pointer">
-            <FaInstagram className='text-primary'/>
+            <AiFillInstagram className='text-primary'/>
           </a>
           <a href="https://www.linkedin.com" target='_blank' rel='noopener noreferrer' className="bg-white p-2 rounded-full cursor-pointer">
           <FaLinkedinIn className='text-primary font-semibold'/>
@@ -67,7 +67,7 @@ export default function Footer() {
   
       <div className="space-y-4 mt-10 hidden md:block">
         <h4 className="text-lg font-semibold">Contact Info</h4>
-        <p className="text-sm">16156 Radburn St., Woodbridge, Virginia, 22191</p>
+        <p className="text-sm">16156 Radburn St, Woodbridge, Virginia, 22191</p>
         <Link href="tel:703-680-3008" className="flex items-center space-x-2">
           <span className="text-sm"><FaPhone className='inline '/> 703-680-3008</span>
         </Link>

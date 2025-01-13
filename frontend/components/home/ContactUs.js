@@ -98,7 +98,7 @@ const ContactForm = () => {
           </p>
           <div className="flex justify-center">
             <Image
-              src="/home/contact.png"
+              src="/home/contact.svg"
               alt="Contact"
               width={350}
               height={350}
