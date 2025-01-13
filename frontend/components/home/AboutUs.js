@@ -76,7 +76,7 @@ export default function AboutUs() {
         <div className="w-full  h-full  relative">
           <div className="max-h-[300]">
           <Image
-            src="/home/about.png"
+            src="/home/about.svg"
             height={500}
             width={500}
             alt="Technicians"

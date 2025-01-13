@@ -55,15 +55,10 @@ export default function Feedback() {
           </div>
         </div>
 
-        <div className=" md:block w-[100%] md:w-[2px]  mb-10  md:mb-0   h-[2px] md:h-96 bg-gradient-to-r md:bg-gradient-to-b from-[#e7f8f3] via-[#1f7359] to-[#e7f8f3]"
-        // style={{
-        //   background:
-        //     "linear-gradient(90deg, rgba(255,255,255,1) 0%, rgba(31,115,89,1) 19%, rgba(31,115,89,1) 80%, rgba(255,255,255,1) 100%)",
-        // }}
-        ></div>
+        <div className=" md:block w-[100%] md:w-[2px]  mb-10  md:mb-0   h-[2px] md:h-96 bg-gradient-to-r md:bg-gradient-to-b from-[#e7f8f3] via-[#1f7359] to-[#e7f8f3]"></div>
 
-
-        <div className="mt-8 md:mt-0 md:w-1/2 text-center space-y-4">
+        <div className="mt-8 md:mt-0 xl:flex ml-auto space-x-4 text-center space-y-4">
+          <div>
           <Image
             src="/home/qr.png"
             alt="QR Code"
@@ -71,8 +66,10 @@ export default function Feedback() {
             width={500}
             className="w-56 h-56 object-cover  mx-auto rounded-lg shadow-2xl shadow-primary border-[16px] border-[#1f7359]"
           />
+          
+          </div>
+          <div className="flex flex-col justify-center">
           <h3 className="text-xl font-semibold text-gray-800">SCAN ME</h3>
-          <div>
           <p className="text-sm text-gray-600 mt-0">
             Leave a review to get{" "}
             <span className="font-bold text-primary">10%</span>
