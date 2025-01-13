@@ -47,29 +47,29 @@ export default function Header() {
                 Services
               </Link>
               <div className="absolute hidden group-hover:block bg-white shadow-lg rounded-md py-2 w-56 z-50">
-                <Link href="/#refrigerator" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
+                <Link href="/refrigerator-repairing" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
                   Refrigerator Repair
                 </Link>
-                <Link href="/#washer" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
+                <Link href="/washer-&-dryer-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
                   Washer & Dryer Repair
                 </Link>
-                <Link href="/#dryer" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
+                <Link href="/microwave-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
                   Microwave Repair
                 </Link>
-                <Link href="/#dishwasher" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
+                <Link href="/dishwasher-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
                   Dishwashers Repair
                 </Link>
-                <Link href="/#oven" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
+                <Link href="/heating-&-air-conditioning-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
                   Heating & Air Conditioning
                 </Link>
-                <Link href="/#oven" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
+                <Link href="/american-&-european-appliances" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
                   All High End Appliances
                 </Link>
-                <Link href="/#oven" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
-                Garage Disposal
+                <Link href="/garbage-disposal-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
+                  Garbage Disposal
                 </Link>
-                <Link href="/#oven" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
-                Gas/Electric Ranges
+                <Link href="/cooking-range-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-primary hover:bg-gray-100">
+                  Gas/Electric Ranges
                 </Link>
               </div>
             </div>
