@@ -73,8 +73,8 @@ export default function Feedback() {
           />
           </div>
           <p className="text-md">
-            <span className="block text-gray-600 ">Scan the bar code or click on the link.
-              
+            <span className="block text-gray-600 ">Scan the barcode or, click the link
+
             </span>
           </p>
           <a
