@@ -57,7 +57,7 @@ export default function Feedback() {
 
         <div className=" md:block w-[100%] md:w-[2px]  mb-10  md:mb-0   h-[2px] md:h-96 bg-gradient-to-r md:bg-gradient-to-b from-[#e7f8f3] via-[#1f7359] to-[#e7f8f3]"></div>
 
-        <div className="mt-8 md:mt-0 xl:flex ml-auto space-x-4 text-center space-y-4">
+        <div className="mt-8 md:mt-0 xl:flex  space-x-4 text-center space-y-4">
           <div>
           <Image
             src="/home/qr.png"
@@ -70,18 +70,18 @@ export default function Feedback() {
           </div>
           <div className="flex flex-col justify-center">
           <h3 className="text-xl font-semibold text-gray-800">SCAN ME</h3>
-          <p className="text-sm text-gray-600 mt-0">
+          <p className="text-md text-gray-600 mt-0">
             Leave a review to get{" "}
             <span className="font-bold text-primary">10%</span>
             <br /> off on your next fix.
           </p>
           <p className="text-gray-600 m-0">or</p>
-          <p>
+          <p className="text-md">
             <span className="block text-gray-600 ">Click on the link:</span>
           </p>
           <a
             href="https://a2zapplianceservice.com"
-            className="text-blue-600 hover:underline text-sm"
+            className="text-blue-600 hover:underline text-md"
           >
             https://a2zapplianceservice.com
           </a>
