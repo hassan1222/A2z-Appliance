@@ -48,12 +48,12 @@ export default function Footer() {
         <ul className="text-sm space-y-2">
           <li><Link href="/refrigerator-repairing" className="hover:underline">Refrigerator </Link></li>
           <li><Link href="/washer-&-dryer-repair" className="hover:underline">Washer & Dryer </Link></li>
-          <li><Link href="/dishwasher-repair" className="hover:underline">Microwave </Link></li>
-          <li><Link href="/garbage-disposal-repair" className="hover:underline">Dishwashers </Link></li>
+          <li><Link href="/microwave-repair" className="hover:underline">Microwave </Link></li>
+          <li><Link href="/dishwasher-repair" className="hover:underline">Dishwashers </Link></li>
           <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">Heating & Air Conditioning</Link></li>
-          <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">All High End Appliances</Link></li>
-          <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">Garbage Disposal</Link></li>
-          <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">Gas/Electric Ranges</Link></li>
+          <li><Link href="/american-&-european-appliances" className="hover:underline">All High End Appliances</Link></li>
+          <li><Link href="/garbage-disposal-repair" className="hover:underline">Garbage Disposal</Link></li>
+          <li><Link href="/cooking-range-repair" className="hover:underline">Gas/Electric Ranges</Link></li>
         </ul>
       </div>
   
