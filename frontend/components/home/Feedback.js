@@ -73,7 +73,9 @@ export default function Feedback() {
           />
           </div>
           <p className="text-md">
-            <span className="block text-gray-600 ">Click on the link:</span>
+            <span className="block text-gray-600 ">Scan the bar code or click on the link.
+              
+            </span>
           </p>
           <a
             href="https://a2zapplianceservice.com"
