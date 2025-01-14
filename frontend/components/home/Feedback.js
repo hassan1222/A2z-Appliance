@@ -8,7 +8,7 @@ export default function Feedback() {
   return (
     <div className=" bg-[#e6f7f2]">
       <div className=" p-12 rounded-lg w-[90%] m-auto   md:flex md:items-center md:justify-between">
-        <div className="space-y-6 text-center md:text-left md:w-1/2 mb-8 md:mb-0">
+        <div className="space-y-6 text-center md:text-left -mt-3 md:w-1/2 mb-8 md:mb-0">
           <h2 className="text-xl md:text-3xl mb-8 font-semibold text-gray-800">
             We Value Your Honest <br /> Feedback
           </h2>
@@ -55,27 +55,23 @@ export default function Feedback() {
           </div>
         </div>
 
-        <div className=" md:block w-[100%] md:w-[2px]  mb-10  md:mb-0   h-[2px] md:h-96 bg-gradient-to-r md:bg-gradient-to-b from-[#e7f8f3] via-[#1f7359] to-[#e7f8f3]"></div>
+        <div className=" md:block w-[100%] md:w-[2px] mr-auto  mb-10  md:mb-0   h-[2px] md:h-96 bg-gradient-to-r md:bg-gradient-to-b from-[#e7f8f3] via-[#1f7359] to-[#e7f8f3]"></div>
 
-        <div className="mt-8 md:mt-0 xl:flex  space-x-4 text-center space-y-4">
+        <div className="mt-8  sm:mr-20    space-x-4 text-center space-y-4">
+          <p className="text-md text-gray-600 mt-0">
+            Leave a review to get{" "}
+            <span className="font-bold text-primary">10%</span>
+            <br /> off on your next fix.
+          </p>
           <div>
           <Image
             src="/home/qr.png"
             alt="QR Code"
             height={500}
             width={500}
-            className="w-56 h-56 object-cover  mx-auto rounded-lg shadow-2xl shadow-primary border-[16px] border-[#1f7359]"
+            className="w-40 h-40 object-cover  mx-auto rounded-lg shadow-2xl shadow-primary border-[16px] border-[#1f7359]"
           />
-          
           </div>
-          <div className="flex flex-col justify-center">
-          <h3 className="text-xl font-semibold text-gray-800">SCAN ME</h3>
-          <p className="text-md text-gray-600 mt-0">
-            Leave a review to get{" "}
-            <span className="font-bold text-primary">10%</span>
-            <br /> off on your next fix.
-          </p>
-          <p className="text-gray-600 m-0">or</p>
           <p className="text-md">
             <span className="block text-gray-600 ">Click on the link:</span>
           </p>
@@ -85,7 +81,6 @@ export default function Feedback() {
           >
             https://a2zapplianceservice.com
           </a>
-          </div>
         </div>
       </div>
     </div>

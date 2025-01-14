@@ -46,11 +46,14 @@ export default function Footer() {
       <div className="space-y-4 ml-[25%]  mt-10 hidden md:block">
         <h4 className="text-lg font-semibold">Services</h4>
         <ul className="text-sm space-y-2">
-          <li><Link href="/refrigerator-repairing" className="hover:underline">Refrigerator</Link></li>
-          <li><Link href="/washer-&-dryer-repair" className="hover:underline">Washer and Dryer</Link></li>
-          <li><Link href="/dishwasher-repair" className="hover:underline">Dishwasher and Range</Link></li>
-          <li><Link href="/garbage-disposal-repair" className="hover:underline">Garbage Disposal & Microwave</Link></li>
-          <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">Heating and Air Condition System</Link></li>
+          <li><Link href="/refrigerator-repairing" className="hover:underline">Refrigerator </Link></li>
+          <li><Link href="/washer-&-dryer-repair" className="hover:underline">Washer & Dryer </Link></li>
+          <li><Link href="/dishwasher-repair" className="hover:underline">Microwave </Link></li>
+          <li><Link href="/garbage-disposal-repair" className="hover:underline">Dishwashers </Link></li>
+          <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">Heating & Air Conditioning</Link></li>
+          <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">All High End Appliances</Link></li>
+          <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">Garbage Disposal</Link></li>
+          <li><Link href="/heating-&-air-conditioning-repair" className="hover:underline">Gas/Electric Ranges</Link></li>
         </ul>
       </div>
   

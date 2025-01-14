@@ -3,6 +3,8 @@ import React from "react";
 import Slider from "react-slick";
 import Image from "next/image";
 import { GrFormNextLink, GrFormPreviousLink } from "react-icons/gr";
+import { FaArrowRight } from "react-icons/fa";
+
 import Link from "next/link";
 
 const testimonials = [
@@ -169,7 +171,7 @@ const TestimonialSlider = () => {
                   <h4 className="md:text-lg font-bold">{testimonial.name}</h4>
                   <p className="text-[10px] md:text-sm text-gray-500 mb-1 sm:mb-4">{testimonial.location}</p>
                   <p className="text-[15px] text-primary md:text-lg mb-2">A2Z Appliance Service</p>
-                  <Link href="https://www.homeadvisor.com/rated.A2ZApplianceService.16125080.html" target="_blank">All Reviews</Link>
+                  <Link href="https://www.homeadvisor.com/rated.A2ZApplianceService.16125080.html" target="_blank">All Reviews <FaArrowRight className="inline ml-2"/></Link>
                 </div>
               </div>
               <div className="hidden md:block">
