@@ -5,7 +5,7 @@ import Link from "next/link";
 import parse from "html-react-parser";
 import { useState, useEffect } from "react";
 import { RiArrowRightDoubleLine, RiArrowLeftDoubleFill  } from "react-icons/ri";
-import { getAllBlogs } from "@/api/blog";
+import { getAllBlogs } from "../../api/blog";
 
 const blogs = [
   {
@@ -37,14 +37,14 @@ const BlogSection = ({allblogs}) => {
 
   // const [blogs, setBlogs] = useState([]);
   // const [isLoading, setIsLoading] = useState(true);
-  const [page, setPage] = useState(1);
-  const [totalPages, setTotalPages] = useState(1);
+  // const [page, setPage] = useState(1);
+  // const [totalPages, setTotalPages] = useState(1);
   // const limit = allblogs ? 9 : 3;
   // useEffect(() => {
   //   const fetchFeaturedBlogs = async () => {
   //     try {
   //       setIsLoading(true);
-  //       const result = await getAllBlogs(page, limit, searchQuery, language);
+  //       const result = await getAllBlogs(page, limit);
   //       setBlogs(result.blogs);
   //       setTotalPages(result.totalPages);
   //     } catch (error) {

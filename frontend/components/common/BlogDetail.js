@@ -3,7 +3,7 @@ import React from 'react';
 import HeroSec from './HeroSec';
 // import parse from "html-react-parser";
 import { useState, useEffect } from 'react';
-import { getSingleBlogs } from '@/api/blog';
+import { getSingleBlogs } from '../../api/blog';
 
 export default function BlogDetail({id}) {
 

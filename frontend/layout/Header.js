@@ -6,7 +6,7 @@ import { IoMail } from "react-icons/io5";
 
 export default function Header() {
   return (
-    <header className=" sm:py-6 px-4">
+    <header className="fixed top-0 left-0 right-0 bg-white z-50 sm:py-6 px-4">
       <div className=" mx-auto flex items-center justify-between p-4">
         <div className="flex flex-col items-center space-x-4">
           <div className="mr-auto sm:mr-0">
