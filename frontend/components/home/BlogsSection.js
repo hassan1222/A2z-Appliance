@@ -37,8 +37,8 @@ const BlogSection = ({allblogs}) => {
 
   // const [blogs, setBlogs] = useState([]);
   // const [isLoading, setIsLoading] = useState(true);
-  // const [page, setPage] = useState(1);
-  // const [totalPages, setTotalPages] = useState(1);
+  const [page, setPage] = useState(1);
+  const [totalPages, setTotalPages] = useState(1);
   // const limit = allblogs ? 9 : 3;
   // useEffect(() => {
   //   const fetchFeaturedBlogs = async () => {
