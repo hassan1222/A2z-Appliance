@@ -12,7 +12,7 @@ import TestimonialSlider from "@/components/home/TestimonialSlider";
 export default function Home() {
   return (
     <div>
-      <HeroSec imageUrl="/home/homeHero.svg" title="Same Day Appliance Repair with Warranty" subtitle="We Fix all Brands, From A to Z!"/>
+      <HeroSec imageUrl="https://medivo-app.s3.us-east-2.amazonaws.com/images/homeHero.svg" title="Same Day Appliance Repair with Warranty" subtitle="We Fix all Brands, From A to Z!"/>
       <AboutUs/>
       <Services/>
       <Marquees/>
