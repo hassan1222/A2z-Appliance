@@ -6,8 +6,8 @@ import { IoMail } from "react-icons/io5";
 
 export default function Header() {
   return (
-    <header className="fixed top-0 left-0 right-0 bg-white z-50 sm:py-6 px-4">
-      <div className=" mx-auto flex items-center justify-between p-4">
+    <header className="fixed top-0 left-0 right-0 bg-white z-50 sm:pt-6 ">
+      <div className=" mx-auto flex items-center justify-between p-4 px-4">
         <div className="flex flex-col items-center space-x-4">
           <div className="mr-auto sm:mr-0">
             <Link href="/">
@@ -35,7 +35,7 @@ export default function Header() {
               We Fix all Brands, From A to Z!
             </p>
           </div>
-          <nav className=" space-x-6">
+          {/* <nav className=" space-x-6">
             <Link href="/" className="lg:text-2xl hover:text-primary">
               Home
             </Link>
@@ -76,7 +76,7 @@ export default function Header() {
             <Link href="/blogs" className="lg:text-2xl hover:text-primary">
               Blogs
             </Link>
-          </nav>
+          </nav> */}
         </div>
 
         <div className="text-right">
@@ -101,6 +101,50 @@ export default function Header() {
   </Link>
 </div>
 
+      </div>
+      <div className=" justify-center  bg-primary py-4 hidden md:flex">
+      <nav className=" space-x-6 ">
+            <Link href="/" className="lg:text-2xl hover:text-white ">
+              Home
+            </Link>
+            <Link href="/#about" className="lg:text-2xl  hover:text-white">
+              About Us
+            </Link>
+            <div className="relative group inline-block">
+              <Link href="/#services" className="lg:text-2xl hover:text-white">
+                Services
+              </Link>
+              <div className="absolute hidden group-hover:block bg-white shadow-lg rounded-md py-2 w-56 z-50">
+                <Link href="/refrigerator-repairing" className="block text-left px-4 py-2 text-gray-800 hover:text-green-800 hover:bg-gray-100">
+                  Refrigerator Repair
+                </Link>
+                <Link href="/washer-&-dryer-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-green-800 hover:bg-gray-100">
+                  Washer & Dryer Repair
+                </Link>
+                <Link href="/microwave-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-green-800 hover:bg-gray-100">
+                  Microwave Repair
+                </Link>
+                <Link href="/dishwasher-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-green-800 hover:bg-gray-100">
+                  Dishwashers Repair
+                </Link>
+                <Link href="/heating-&-air-conditioning-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-green-800 hover:bg-gray-100">
+                  Heating & Air Conditioning
+                </Link>
+                <Link href="/american-&-european-appliances" className="block text-left px-4 py-2 text-gray-800 hover:text-green-800 hover:bg-gray-100">
+                  All High End Appliances
+                </Link>
+                <Link href="/garbage-disposal-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-green-800 hover:bg-gray-100">
+                  Garbage Disposal
+                </Link>
+                <Link href="/cooking-range-repair" className="block text-left px-4 py-2 text-gray-800 hover:text-green-800 hover:bg-gray-100">
+                  Gas/Electric Ranges
+                </Link>
+              </div>
+            </div>
+            <Link href="/blogs" className="lg:text-2xl hover:text-white">
+              Blogs
+            </Link>
+          </nav>
       </div>
     </header>
   );

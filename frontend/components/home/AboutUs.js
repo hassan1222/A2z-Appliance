@@ -76,7 +76,8 @@ export default function AboutUs() {
         <div className="w-full  h-full  relative">
           <div className="max-h-[300]">
           <Image
-            src="/home/about.svg"
+            // src="/home/about.svg"
+            src="https://medivo-app.s3.us-east-2.amazonaws.com/images/about.svg"
             height={500}
             width={500}
             alt="Technicians"

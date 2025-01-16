@@ -14,6 +14,7 @@ const ServiceCard = ({ image, icon, title, description, url }) => {
       }}
     >
       <div className="absolute inset-0 bg-primary opacity-0 group-hover:opacity-30 transition-opacity duration-300"></div>
+      <div className="absolute inset-0 bg-gradient-to-b from-white via-[#44695d] to-[#022d1f] opacity-40 "></div>
       <div className="relative  bg-opacity-80 w-full h-full flex flex-col items-center   text-center px-6 pt-4 group-hover:hidden">
         <div className="bg-primary p-3 rounded-full mb-5 mt-32 border-2 border-white">
           <Image src={icon} height={100} width={100} alt={`${title} Icon`} className="w-8 h-8" />

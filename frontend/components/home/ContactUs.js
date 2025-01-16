@@ -95,7 +95,8 @@ const ContactForm = () => {
           </div>
           <div className="flex justify-center">
             <Image
-              src="/home/contact.svg"
+              // src="/home/contact.svg"
+              src="https://medivo-app.s3.us-east-2.amazonaws.com/images/contact.svg"
               alt="Contact"
               width={350}
               height={350}
