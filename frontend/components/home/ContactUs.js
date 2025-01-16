@@ -87,15 +87,12 @@ const ContactForm = () => {
           </p>
           <div className="flex flex-col md:flex-row justify-center lg:justify-start gap-4">
             <Link href="tel:705-608-9008" className="flex items-center justify-center bg-[#23643d] text-white px-4 py-2 rounded-md shadow-md ">
-              <FiPhone className="mr-2" /> Call Now: 705-608-9008
+              <FiPhone className="mr-2" /> Call Now: 703-680-3008
             </Link>
             <Link href="tel:877-437-7795" className="flex items-center justify-center bg-[#23643d] text-white px-4 py-2 rounded-md shadow-md ">
-              <MdOutlineMessage className="mr-2" /> Text: 877-437-7795
+              <MdOutlineMessage className="mr-2" /> Text: 571-437-7195
             </Link>
           </div>
-          <p className="mt-4 text-gray-600">
-          “There is a $99 service charge which is waived in the event of an issue, and only the cost of the fix or repair will be applied.”
-          </p>
           <div className="flex justify-center">
             <Image
               src="/home/contact.svg"

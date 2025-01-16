@@ -16,7 +16,9 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <Header/>
+        <div className="mt-56">
         {children}
+        </div>
         <Footer/>
       </body>
     </html>

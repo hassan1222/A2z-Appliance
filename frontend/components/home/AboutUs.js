@@ -80,6 +80,8 @@ export default function AboutUs() {
             height={500}
             width={500}
             alt="Technicians"
+            priority={true} 
+            quality={75}
             className="md:absolute md:left-1/3 md:bottom-1/4 z-10 w-3/5 2xl:w-[42%] object-cover   mx-auto"
           />
           </div>
