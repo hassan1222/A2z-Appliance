@@ -47,14 +47,14 @@ const ContactForm = () => {
       toast.success("Email sent successfully!", { position: "top-right", style: {
         top: "40px"
       } });
-      // setFormData({
-      //   firstName: "",
-      //   lastName: "",
-      //   email: "",
-      //   phone: "",
-      //   address: "",
-      //   message: "",
-      // });
+      setFormData({
+        firstName: "",
+        lastName: "",
+        email: "",
+        phone: "",
+        address: "",
+        message: "",
+      });
     } else {
       toast.error("Error in sending email", { position: "top-right", style: {
         top: "40px"
