@@ -16,9 +16,10 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <Header/>
-        {/* <div className="mt-32 sm:mt-48 md:mt-20"> */}
+        <div className="relative z-10">
         {children}
-        {/* </div> */}
+        </div>
+        
         <Footer/>
       </body>
     </html>
