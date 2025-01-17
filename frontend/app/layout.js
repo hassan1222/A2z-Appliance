@@ -16,9 +16,9 @@ export default function RootLayout({ children }) {
     <html lang="en">
       <body>
         <Header/>
-        <div className="mt-32 sm:mt-48 md:mt-64">
+        {/* <div className="mt-32 sm:mt-48 md:mt-20"> */}
         {children}
-        </div>
+        {/* </div> */}
         <Footer/>
       </body>
     </html>
