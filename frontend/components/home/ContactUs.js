@@ -44,17 +44,21 @@ const ContactForm = () => {
     setLoading(true)
     const result = await submitEmail(formData);
     if (result.success) {
-      toast.success("Email sent successfully!", { position: "top-right" });
-      setFormData({
-        firstName: "",
-        lastName: "",
-        email: "",
-        phone: "",
-        address: "",
-        message: "",
-      });
+      toast.success("Email sent successfully!", { position: "top-right", style: {
+        top: "40px"
+      } });
+      // setFormData({
+      //   firstName: "",
+      //   lastName: "",
+      //   email: "",
+      //   phone: "",
+      //   address: "",
+      //   message: "",
+      // });
     } else {
-      toast.error("Error in sending email", { position: "top-right" });
+      toast.error("Error in sending email", { position: "top-right", style: {
+        top: "40px"
+      }  });
       setFormData({
         firstName: "",
         lastName: "",

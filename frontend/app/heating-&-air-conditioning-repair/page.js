@@ -21,7 +21,7 @@ export default function page() {
 
   return (
     <div>
-      <HeroSec imageUrl="/home/heating.svg" title="Heating and Air Conditioning Systems Repair" subtitle="We Fix all Brands, From A to Z!"/>
+      <HeroSec imageUrl="/home/heating2.png" title="Heating and Air Conditioning Systems Repair" subtitle="We Fix all Brands, From A to Z!"/>
       <ServiceContent {...data}/>
     </div>
   )

@@ -21,7 +21,7 @@ export default function page() {
 
   return (
     <div>
-      <HeroSec imageUrl="/home/oven.svg" title="Microwave Repair Service" subtitle="We Fix all Brands, From A to Z!"/>
+      <HeroSec imageUrl="/home/oven2.png" title="Microwave Repair Service" subtitle="We Fix all Brands, From A to Z!"/>
       <ServiceContent {...data}/>
     </div>
   )

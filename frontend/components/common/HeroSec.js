@@ -2,7 +2,7 @@ import React from "react";
 import Image from "next/image";
 const HeroSec = ({ imageUrl, title, subtitle }) => {
     return (
-      <div className="relative" >
+      <div className="relative  z-10" >
         <div >
         <Image height={500} width={500}  src={imageUrl} alt="Image" priority={true} quality={75} className=" object-cover object-center w-full h-[90%]  sm:h-screen" />
         </div>

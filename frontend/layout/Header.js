@@ -24,7 +24,7 @@ export default function Header() {
   }, []);
 
   return (
-    <header className=" bg-white sm:pt-1 ">
+    <header  className=" bg-white sm:pt-1 relative z-50">
       <div id="top-section" className=" mx-auto flex items-center justify-between p-4 pt-1 px-4">
         <div className="flex flex-col items-center space-x-4">
           <div className="mr-auto sm:mr-0">
@@ -45,7 +45,7 @@ export default function Header() {
             <p className="text-[10px] ">We Fix all Brands, From A to Z!</p>
           </div>
         </div>
-        <div className="hidden md:flex flex-col items-center justify-center text-center ml-20 space-y-4">
+        <div className="hidden md:flex flex-col items-center justify-center text-center ml-20  space-y-4">
           <div className="space-y-2">
             <h1 className="lg:text-3xl text-primary font-bold">
               A2Z Appliance Service INC.
@@ -68,41 +68,31 @@ export default function Header() {
           >
             <IoMail className="inline mr-1" /> a2zappliance1@gmail.com
           </Link>
-          <Link
-            href="tel:703-680-3008"
-            className="bg-primary w-fit  text-xs font-bold sm:text-lg block ml-auto text-white px-6 py-2 rounded mt-2"
-          >
-            Call Now
-          </Link>
+          
         </div>
       </div>
       {isScrolled && <div className="h-[61px] hidden md:block" />}
-      <div
-        // className=" justify-center bg-primary py-4 hidden md:flex transition-all duration-300"
-        // className={`w-full justify-center bg-primary py-4 hidden md:flex transition-all duration-300 ${
-        //   isScrolled ? 'fixed top-0 left-0 right-0 z-50' : ''
-        // }`}
-        className={`w-full justify-center bg-primary py-4 hidden md:flex transition-all duration-300 ${
+      <div className={`w-full  justify-center items-center bg-[#082556] py-2 hidden md:flex  transition-all duration-300 ${
           isScrolled 
-            ? 'fixed top-0 left-0 right-0 z-50 animate-slideDown' 
-            : 'translate-y-0'
+            ? 'fixed top-0 left-0 right-0 z-[1000] animate-slideDown' 
+            : 'translate-y-0 z-[1000]'
         }`}
       >
-        <nav className="space-x-6">
-          <Link href="/" className="lg:text-2xl hover:text-white">
+        <nav className="space-x-6 ml-auto -mr-32">
+          <Link href="/" className="lg:text-2xl text-white hover:text-white">
             Home
           </Link>
-          <Link href="/#about" className="lg:text-2xl hover:text-white">
+          <Link href="/#about" className="lg:text-2xl  text-white hover:text-white">
             About Us
           </Link>
           <div className="relative group inline-block">
-            <Link href="/#services" className="lg:text-2xl hover:text-white">
+            <Link href="/#services" className="lg:text-2xl  text-white hover:text-white">
               Services
             </Link>
             <div className="absolute hidden group-hover:block bg-white shadow-lg rounded-md py-2 w-56 z-50">
               <Link
                 href="/refrigerator-repairing"
-                className="block text-left px-4 py-2 text-gray-800 hover:text-green-800 hover:bg-gray-100"
+                className="block text-left px-4 py-2 z-50 text-gray-800 hover:text-green-800 hover:bg-gray-100"
               >
                 Refrigerator Repair
               </Link>
@@ -150,10 +140,18 @@ export default function Header() {
               </Link>
             </div>
           </div>
-          <Link href="/blogs" className="lg:text-2xl hover:text-white">
+          <Link href="/blogs" className="lg:text-2xl  text-white hover:text-white">
             Blogs
           </Link>
+          
         </nav>
+        <Link
+            href="tel:703-680-3008"
+            className="bg-red-600 w-fit  text-xs font-bold sm:text-lg  ml-auto mr-3 text-white px-6 py-1 rounded"
+          >
+            Call Now
+          </Link>
+        
       </div>
     </header>
   );
