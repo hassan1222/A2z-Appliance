@@ -30,7 +30,7 @@ export default function Footer() {
           <span className="text-sm"> <IoMail className='inline '/> a2zappliance1@gmail.com</span>
         </Link>
       </div>
-        <div className="flex space-x-4">
+        {/* <div className="flex space-x-4">
           <a href="https://www.facebook.com" target='_blank' rel='noopener noreferrer' className="bg-white p-2 rounded-full cursor-pointer">
             <FaFacebookF className='text-primary'/>
           </a>
@@ -40,7 +40,7 @@ export default function Footer() {
           <a href="https://www.linkedin.com" target='_blank' rel='noopener noreferrer' className="bg-white p-2 rounded-full cursor-pointer">
           <FaLinkedinIn className='text-primary font-semibold'/>
           </a>
-        </div>
+        </div> */}
       </div>
   
       <div className="space-y-4 ml-[25%]  mt-10 hidden md:block">

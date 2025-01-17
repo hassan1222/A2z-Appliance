@@ -1,9 +1,9 @@
-const backendURL = process.env.REACT_APP_BackendURL 
+const BASE_URL = process.env.NEXT_PUBLIC_API_URL;
 
 export const submitEmail = async (formData) => {
   try {
     // send emal
-    const emailResponse = await fetch(`${backendURL}/api/send-email`, {
+    const emailResponse = await fetch(`${BASE_URL}/api/send-email`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -15,7 +15,7 @@ export const submitEmail = async (formData) => {
       throw new Error("Failed to send email");
     }
 
-    const saveResponse = await fetch(`${backendURL}/api/send`, {
+    const saveResponse = await fetch(`${BASE_URL}/api/send`, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
