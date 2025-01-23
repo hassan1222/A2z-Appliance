@@ -158,7 +158,7 @@ const TestimonialSlider = () => {
       <div className="w-[97%] h-[full]  mx-auto ">
       <Slider {...settings} >
       {reviews.map((testimonial) => (
-      <div key={testimonial.index} className="mx-auto sm:h-56  h-44 mt-28 sm:mt-44 flex items-center justify-center">
+      <div key={testimonial.id} className="mx-auto sm:h-56  h-44 mt-28 sm:mt-44 flex items-center justify-center">
         <div className="relative flex items-center justify-center w-full mt-8">
           <div className="absolute bg-white p-6 rounded-xl shadow-md border-4 border-[#1f7359] transform rotate-[12deg] sm:rotate-6 sm:translate-x-7  scale-104 z-[1] aspect-[5/2] w-full max-w-[75vw]  sm:max-w-lg md:max-w-xl lg:max-w-3xl"></div>
           <div className="absolute bg-white p-6 rounded-xl shadow-md border-4 border-[#1f7359] transform rotate-[6deg] sm:rotate-3 sm:translate-x-2 scale-104 z-[1] aspect-[5/2] w-full max-w-[75vw] sm:max-w-lg md:max-w-xl lg:max-w-3xl"></div>

@@ -10,7 +10,7 @@ export default function Services() {
         {id:4, url:"/dishwasher-repair", icon:"/home/icons/service4.png", image:"/home/dishwasher.png", title:"Dishwashers Repair", desc:"A2Z Appliance Service provides expert Dishwasher repair, ensuring your Dishwasher is cleaning dishes properly."},
         {id:5, url:"/heating-&-air-conditioning-repair", icon:"/home/icons/service5.png", image:"/home/heating.png", title:"Heating & Air Conditioning", desc:"Our highly professional and certified HVAC technicians are capable of fixing your heating and air conditioning systems."},
         {id:6, url:"/american-&-european-appliances", icon:"/home/icons/service6.png", image:"/home/appliances.png", title:"All high-end American & European Appliance", desc:"We repair all  American and European high-end appliances including Miele, Bosch, Sub-Zero, Thermador, Viking, Samsung, L-G, and more."},
-        {id:7, url:"/garbage-disposal-repair", icon:"/home/icons/service7.png", image:"/home/disposal.png", title:"Garbage Disposal", desc:"For all your disposal repair/replacement needs, A2Z appliance service is the right choice."},
+        {id:7, url:"/garbage-disposal-repair", icon:"/home/icons/service7.png", image:"/home/disposal.jpg", title:"Garbage Disposal", desc:"For all your disposal repair/replacement needs, A2Z appliance service is the right choice."},
         {id:8, url:"/cooking-range-repair", icon:"/home/icons/service8.png", image:"/home/electric.png", title:"Gas/Electric Ranges", desc:"A2Z Appliance Repair is committed in getting the job done, especially once it comes to the repair of cooking ranges, wall ovens and cook tops. You can count on our trained and professional technicians. professional."},
     ]
 

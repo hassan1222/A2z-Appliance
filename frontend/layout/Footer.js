@@ -17,7 +17,7 @@ export default function Footer() {
           <Image src="/header/logo.svg" alt="Logo" height={500} width={500} className="w-20 h-20" />
         </div>
         <p className="text-sm leading-relaxed">
-          A2Z Appliance Service Inc. has been a dependable option for appliance repair since 1995. We repair all major brands, so you can be sure your favorites receive the maintenance they require to function properly.
+          A2Z Appliance Service Inc. has been a dependable option for appliance repair since 2009. We repair all major brands, so you can be sure your favorites receive the maintenance they require to function properly.
         </p>
         <div className="space-y-3 md:hidden">
         <Link href="https://www.google.com/maps/search/?api=1&query=16156+Radburn+St,+Woodbridge,+Virginia,+22191" rel='noopener noreferrer' className="rounded-full cursor-pointer">  
