@@ -1,72 +1,123 @@
-// 'use client'
-// import { useState, useEffect, useRef } from "react";
+'use client'
+import { useState, useEffect, useRef } from "react";
 
-// export default function AssetLoader({ children }) {
-//   const [isLoading, setIsLoading] = useState(true);
-//   const videoRef = useRef(null);
-//   const [videoLoaded, setVideoLoaded] = useState(false);
+export default function AssetLoader({ children }) {
+  const [isLoading, setIsLoading] = useState(true);
+  const videoRef = useRef(null);
+  const [heroImageLoaded, setHeroImageLoaded] = useState(false);
+  const [videoStarted, setVideoStarted] = useState(false);
+  const heroImageChecked = useRef(false);
 
-//   useEffect(() => {
-//     const checkAssetsLoaded = () => {
-//       const images = document.querySelectorAll('img');
-//       const imagePromises = Array.from(images).map(img => {
-//         if (img.complete) {
-//           return Promise.resolve();
-//         } else {
-//           return new Promise(resolve => {
-//             img.onload = resolve;
-//             img.onerror = resolve; // Handle error cases as well
-//           });
-//         }
-//       });
-
-//       Promise.all(imagePromises)
-//         .then(() => {
-//           setIsLoading(false);
-//         })
-//         .catch(() => {
-//           // If some images fail to load, still hide loader after timeout
-//           setTimeout(() => setIsLoading(false), 5000);
-//         });
-//     };
-
-//     // Start checking only after video is loaded
-//     if (videoLoaded) {
-//       checkAssetsLoaded();
-//     }
-//   }, [videoLoaded]);
-
-//   // Handle video loading
-//   useEffect(() => {
-//     if (videoRef.current) {
-//       videoRef.current.play().catch(() => {
-//         // Fallback if autoplay fails
-//         setVideoLoaded(true);
-//       });
-//     }
-//   }, []);
-
-//   return (
-//     <>
-//       {isLoading && (
-//         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black">
-//           <video 
-//             ref={videoRef}
-//             autoPlay 
-//             loop 
-//             muted 
-//             playsInline 
-//             onCanPlay={() => setVideoLoaded(true)}
-//             className="w-full h-full object-cover opacity-50"
-//           >
-//             <source src="/home/logo.mp4" type="video/mp4" />
-//           </video>
-//         </div>
-//       )}
+  // Check for hero image loading
+  useEffect(() => {
+    const checkHeroImage = () => {
+      if (heroImageChecked.current) return;
       
-//       <div style={{ visibility: isLoading ? 'hidden' : 'visible' }}>
-//         {children}
-//       </div>
-//     </>
-//   );
-// }
+      const heroImage = document.querySelector('.relative.z-10 img[sizes="100vw"]');
+      
+      if (!heroImage) {
+        // If no hero image found after 2 attempts, continue anyway
+        if (heroImageChecked.current) {
+          setHeroImageLoaded(true);
+        }
+        return;
+      }
+
+      heroImageChecked.current = true;
+
+      if (heroImage.complete && heroImage.naturalWidth !== 0) {
+        setHeroImageLoaded(true);
+      } else {
+        heroImage.onload = () => setHeroImageLoaded(true);
+        heroImage.onerror = () => {
+          console.error('Hero image failed to load');
+          setHeroImageLoaded(true);
+        };
+      }
+    };
+
+    // Check immediately
+    checkHeroImage();
+
+    // Check again after a brief moment to catch any dynamic rendering
+    const timeoutId = setTimeout(checkHeroImage, 100);
+
+    // Fallback timeout in case something goes wrong
+    const fallbackId = setTimeout(() => {
+      if (!heroImageLoaded) {
+        console.warn('Hero image load timed out');
+        setHeroImageLoaded(true);
+      }
+    }, 5000);
+
+    return () => {
+      clearTimeout(timeoutId);
+      clearTimeout(fallbackId);
+    };
+  }, [heroImageLoaded]);
+
+  // Handle video loading
+  useEffect(() => {
+    if (!videoRef.current) {
+      setVideoStarted(true);
+      return;
+    }
+
+    const handleVideoStart = () => setVideoStarted(true);
+    const handleVideoError = () => {
+      console.error('Video loading failed');
+      setVideoStarted(true);
+    };
+
+    videoRef.current.addEventListener('playing', handleVideoStart);
+    videoRef.current.addEventListener('error', handleVideoError);
+
+    // Preload the video
+    videoRef.current.preload = 'auto';
+    
+    const playVideo = async () => {
+      try {
+        await videoRef.current.play();
+      } catch (error) {
+        console.error('Video autoplay failed:', error);
+        setVideoStarted(true);
+      }
+    };
+    
+    playVideo();
+
+    return () => {
+      if (videoRef.current) {
+        videoRef.current.removeEventListener('playing', handleVideoStart);
+        videoRef.current.removeEventListener('error', handleVideoError);
+      }
+    };
+  }, []);
+
+  useEffect(() => {
+    if (heroImageLoaded && videoStarted) {
+      setIsLoading(false);
+    }
+  }, [heroImageLoaded, videoStarted]);
+
+  return (
+    <>
+      {isLoading && (
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center bg-white">
+          <video 
+            ref={videoRef}
+            muted 
+            playsInline
+            preload="auto"
+            className="w-full h-full object-cover"
+          >
+            <source src="/home/logo.mp4" type="video/mp4" />
+          </video>
+        </div>
+      )}
+      <div className={isLoading ? 'hidden' : 'block'}>
+        {children}
+      </div>
+    </>
+  );
+}
