@@ -20,7 +20,7 @@ export default function page() {
 
   return (
     <div>
-      <HeroSec imageUrl="/home/frizer2.png" title="Refrigerator Repair Service" subtitle="We Fix all Brands, From A to Z!"/>
+      <HeroSec imageUrl="/home/frizer.svg" title="Refrigerator Repair Service" subtitle="We Fix all Brands, From A to Z!"/>
       <ServiceContent {...data}/>
     </div>
   )
