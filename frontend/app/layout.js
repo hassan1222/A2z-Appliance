@@ -2,7 +2,7 @@
 import "./globals.css";
 import Header from "@/layout/Header";
 import Footer from "@/layout/Footer";
-import AssetLoader from "@/components/common/AssetLoader";
+// import AssetLoader from "@/components/common/AssetLoader";
 
 
 
@@ -17,13 +17,13 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-      <AssetLoader>
+      {/* <AssetLoader> */}
         <Header/>
         <div className="relative z-10">
         {children}
         </div>
         <Footer/>
-        </AssetLoader>
+        {/* </AssetLoader> */}
       </body>
     </html>
   );
