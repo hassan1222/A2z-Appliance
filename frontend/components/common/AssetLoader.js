@@ -6,6 +6,7 @@ export default function AssetLoader({ children }) {
   const videoRef = useRef(null);
   const [heroImageLoaded, setHeroImageLoaded] = useState(false);
   const [videoStarted, setVideoStarted] = useState(false);
+  const [minimumTimeElapsed, setMinimumTimeElapsed] = useState(false);
   const heroImageChecked = useRef(false);
 
   // Check for hero image loading
@@ -56,7 +57,7 @@ export default function AssetLoader({ children }) {
     };
   }, [heroImageLoaded]);
 
-  // Handle video loading
+  // Handle video loading and minimum time
   useEffect(() => {
     if (!videoRef.current) {
       setVideoStarted(true);
@@ -71,6 +72,11 @@ export default function AssetLoader({ children }) {
 
     videoRef.current.addEventListener('playing', handleVideoStart);
     videoRef.current.addEventListener('error', handleVideoError);
+
+    // Set minimum time elapsed after 7 seconds
+    const minimumTimeTimeout = setTimeout(() => {
+      setMinimumTimeElapsed(true);
+    }, 7000);
 
     // Preload the video
     videoRef.current.preload = 'auto';
@@ -91,14 +97,16 @@ export default function AssetLoader({ children }) {
         videoRef.current.removeEventListener('playing', handleVideoStart);
         videoRef.current.removeEventListener('error', handleVideoError);
       }
+      clearTimeout(minimumTimeTimeout);
     };
   }, []);
 
+  // Only hide loader when all conditions are met
   useEffect(() => {
-    if (heroImageLoaded && videoStarted) {
+    if (heroImageLoaded && videoStarted && minimumTimeElapsed) {
       setIsLoading(false);
     }
-  }, [heroImageLoaded, videoStarted]);
+  }, [heroImageLoaded, videoStarted, minimumTimeElapsed]);
 
   return (
     <>
