@@ -14,13 +14,13 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body>
-      {/* <AssetLoader> */}
+      <AssetLoader>
         <Header/>
         <div className="relative z-10">
         {children}
         </div>
         <Footer/>
-        {/* </AssetLoader> */}
+        </AssetLoader>
       </body>
     </html>
   );
