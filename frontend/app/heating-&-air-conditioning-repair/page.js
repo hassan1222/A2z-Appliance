@@ -26,3 +26,13 @@ export default function page() {
     </div>
   )
 }
+
+
+export async function generateMetadata() {
+  return {
+    title: "Heating & Air Conditioning Repair | A2Z Appliance Service",
+    description:
+      "Stay comfortable year-round with A2Z’s HVAC repairs. From AC tune-ups to furnace fixes, we offer same-day service in Northern VA, MD, & DC.",
+    keywords:"HVAC repair, Heating and air conditioning repair, AC repair near me, Furnace repair, HVAC maintenance"
+    };
+}

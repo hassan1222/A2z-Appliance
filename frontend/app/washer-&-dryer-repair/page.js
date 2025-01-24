@@ -25,3 +25,12 @@ export default function page() {
     </div>
   )
 }
+
+export async function generateMetadata() {
+  return {
+    title: "Washer & Dryer Repair | A2Z Appliance Service",
+    description:
+      "Extend the life of your laundry appliances with A2Z’s same-day washer & dryer repair. We fix LG, Samsung, and all major brands. Call now!",
+    keywords:"Washer and dryer repair,Washing machine repair,Dryer repair near me,Washer not spinning,Dryer not heating"
+    };
+}

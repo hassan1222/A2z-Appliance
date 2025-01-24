@@ -26,3 +26,12 @@ export default function page() {
     </div>
   )
 }
+
+
+export async function generateMetadata() {
+  return {
+    title: "Appliance & HVAC Repair in Northern VA, MD, DC | A2Z Appliance Service",
+  description: "A2Z Appliance Service provides fast same-day repair for refrigerators, washers, dryers, HVAC & more across Northern VA, MD, and DC. Call now!",
+    keywords:"Oven repair,Gas range repair,Electric range repair,Wall oven repair,Oven not heating"
+    };
+}

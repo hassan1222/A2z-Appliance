@@ -143,6 +143,9 @@ export default function Header() {
           <Link href="/blogs" className="lg:text-2xl  text-white hover:text-white">
             Blogs
           </Link>
+          <Link href="/reviews" className="lg:text-2xl  text-white hover:text-white">
+            Reviews
+          </Link>
           
         </nav>
         <Link

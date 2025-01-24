@@ -25,3 +25,12 @@ export default function page() {
     </div>
   )
 }
+
+export async function generateMetadata() {
+  return {
+    title: "Refrigerator Repair Services | A2Z Appliance Service",
+    description:
+      "Need a fast fridge fix? Get same-day refrigerator repair from A2Z Appliance Service.We handle Sub-Zero, Samsung, LG & more. Call now!",
+    keywords:"Refrigerator repair,Fridge repair near me,Refrigerator not cooling,Same-day refrigerator repair,Sub-Zero refrigerator repair"
+    };
+}

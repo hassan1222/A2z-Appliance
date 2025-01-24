@@ -27,3 +27,13 @@ export default function page() {
     </div>
   )
 }
+
+
+export async function generateMetadata() {
+  return {
+    title: "Dishwasher Repair Service | A2Z Appliance Service",
+    description:
+      "Leaky or noisy dishwasher? A2Z offers fast, professional dishwasher repair. We service Bosch, Miele, and all major brands in VA, MD, & DC!",
+    keywords:"Dishwasher repair, Dishwasher repair near me, Dishwasher not draining, Bosch dishwasher repair, Miele dishwasher repair"
+    };
+}
