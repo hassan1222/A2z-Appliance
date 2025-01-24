@@ -83,7 +83,7 @@ export default function AssetLoader({ children }) {
     return () => clearTimeout(timeoutId);
   }, [heroImageLoaded]);
 
-  // Handle video loading and minimum time
+  // Modified video handling effect
   useEffect(() => {
     if (!videoRef.current) {
       setVideoStarted(true);
@@ -96,9 +96,18 @@ export default function AssetLoader({ children }) {
       setVideoStarted(true);
     };
 
+    // Handle video loop
+    const handleVideoEnded = () => {
+      if (isLoading) {
+        videoRef.current.play(); // Replay if still loading
+      }
+    };
+
     videoRef.current.addEventListener('playing', handleVideoStart);
     videoRef.current.addEventListener('error', handleVideoError);
+    videoRef.current.addEventListener('ended', handleVideoEnded);
 
+    // Set minimum time
     const minimumTimeTimeout = setTimeout(() => {
       setMinimumTimeElapsed(true);
     }, 7000);
@@ -120,10 +129,11 @@ export default function AssetLoader({ children }) {
       if (videoRef.current) {
         videoRef.current.removeEventListener('playing', handleVideoStart);
         videoRef.current.removeEventListener('error', handleVideoError);
+        videoRef.current.removeEventListener('ended', handleVideoEnded);
       }
       clearTimeout(minimumTimeTimeout);
     };
-  }, []);
+  }, [isLoading]); // Added isLoading dependency
 
   // Only hide loader when all conditions are met
   useEffect(() => {
@@ -140,6 +150,7 @@ export default function AssetLoader({ children }) {
             ref={videoRef}
             muted 
             playsInline
+            loop={true} // Added loop attribute
             preload="auto"
             className="w-full h-full object-cover"
           >
