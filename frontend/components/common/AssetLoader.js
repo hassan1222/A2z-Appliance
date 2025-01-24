@@ -1,13 +1,51 @@
 'use client'
 import { useState, useEffect, useRef } from "react";
 
+const PRELOAD_IMAGES = [
+  '/home/about.svg',
+  '/home/appliance.svg',
+  '/home/dishwasher.svg',
+  '/home/disposal.svg',
+  '/home/electric.svg',
+  '/home/frizer.svg',
+  '/home/heating.svg',
+  '/home/homeHero.svg',
+  '/home/oven.svg',
+  '/home/washer.svg'
+];
+
 export default function AssetLoader({ children }) {
   const [isLoading, setIsLoading] = useState(true);
   const videoRef = useRef(null);
   const [heroImageLoaded, setHeroImageLoaded] = useState(false);
+  const [preloadedImages, setPreloadedImages] = useState(false);
   const [videoStarted, setVideoStarted] = useState(false);
   const [minimumTimeElapsed, setMinimumTimeElapsed] = useState(false);
   const heroImageChecked = useRef(false);
+
+  // Preload all specified SVG images
+  useEffect(() => {
+    const preloadImages = async () => {
+      try {
+        const imagePromises = PRELOAD_IMAGES.map(src => {
+          return new Promise((resolve, reject) => {
+            const img = new Image();
+            img.onload = resolve;
+            img.onerror = resolve; // Still continue if one fails
+            img.src = src;
+          });
+        });
+
+        await Promise.all(imagePromises);
+        setPreloadedImages(true);
+      } catch (error) {
+        console.error('Error preloading images:', error);
+        setPreloadedImages(true); // Continue even if there's an error
+      }
+    };
+
+    preloadImages();
+  }, []);
 
   // Check for hero image loading
   useEffect(() => {
@@ -17,7 +55,6 @@ export default function AssetLoader({ children }) {
       const heroImage = document.querySelector('.relative.z-10 img[sizes="100vw"]');
       
       if (!heroImage) {
-        // If no hero image found after 2 attempts, continue anyway
         if (heroImageChecked.current) {
           setHeroImageLoaded(true);
         }
@@ -37,24 +74,10 @@ export default function AssetLoader({ children }) {
       }
     };
 
-    // Check immediately
     checkHeroImage();
-
-    // Check again after a brief moment to catch any dynamic rendering
     const timeoutId = setTimeout(checkHeroImage, 100);
 
-    // Fallback timeout in case something goes wrong
-    const fallbackId = setTimeout(() => {
-      if (!heroImageLoaded) {
-        console.warn('Hero image load timed out');
-        setHeroImageLoaded(true);
-      }
-    }, 5000);
-
-    return () => {
-      clearTimeout(timeoutId);
-      clearTimeout(fallbackId);
-    };
+    return () => clearTimeout(timeoutId);
   }, [heroImageLoaded]);
 
   // Handle video loading and minimum time
@@ -73,12 +96,10 @@ export default function AssetLoader({ children }) {
     videoRef.current.addEventListener('playing', handleVideoStart);
     videoRef.current.addEventListener('error', handleVideoError);
 
-    // Set minimum time elapsed after 7 seconds
     const minimumTimeTimeout = setTimeout(() => {
       setMinimumTimeElapsed(true);
     }, 7000);
 
-    // Preload the video
     videoRef.current.preload = 'auto';
     
     const playVideo = async () => {
@@ -103,10 +124,10 @@ export default function AssetLoader({ children }) {
 
   // Only hide loader when all conditions are met
   useEffect(() => {
-    if (heroImageLoaded && videoStarted && minimumTimeElapsed) {
+    if (heroImageLoaded && videoStarted && minimumTimeElapsed && preloadedImages) {
       setIsLoading(false);
     }
-  }, [heroImageLoaded, videoStarted, minimumTimeElapsed]);
+  }, [heroImageLoaded, videoStarted, minimumTimeElapsed, preloadedImages]);
 
   return (
     <>
