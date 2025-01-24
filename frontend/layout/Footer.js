@@ -64,7 +64,7 @@ export default function Footer() {
           <li><Link href="/#services" className="hover:underline">Services</Link></li>
           <li><Link href="/#about" className="hover:underline">About</Link></li>
           <li><Link href="/blogs" className="hover:underline">Blogs</Link></li>
-          <li><Link href="/#testimonials" className="hover:underline">Testimonials</Link></li>
+          <li><Link href="/reviews" className="hover:underline">Reviews</Link></li>
         </ul>
       </div>
   

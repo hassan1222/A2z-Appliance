@@ -4,6 +4,8 @@ import { useState,useEffect } from "react";
 
 export default function AssetLoader({ children }) {
     const [isLoading, setIsLoading] = useState(true);
+
+    const [videoError, setVideoError] = useState(false);
   
     useEffect(() => {
       const checkAssetsLoaded = () => {
@@ -36,9 +38,11 @@ export default function AssetLoader({ children }) {
               muted 
               playsInline 
               className="w-full h-full object-cover opacity-50"
+              onError={() => setVideoError(true)} 
             >
               <source src="/home/logo.mp4" type="video/mp4" />
             </video>
+            {videoError && <div className="text-white">Video failed to load.</div>}
           </div>
         ) : null}
         

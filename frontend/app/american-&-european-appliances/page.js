@@ -27,3 +27,13 @@ export default function page() {
     </div>
   )
 }
+
+
+export async function generateMetadata() {
+  return {
+    title: "High-End Appliance Repair | A2Z Appliance Service",
+    description:
+      "A2Z specializes in high-end American & European appliance repairs. Trust us for Sub-Zero, Thermador, Bosch, Miele, LG, Samsung & more.",
+    keywords:"High-end appliance repair, European appliance repair, Sub-Zero repair service, Thermador appliance repair, Bosch appliance repair"
+    };
+}

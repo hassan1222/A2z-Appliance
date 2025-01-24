@@ -27,3 +27,13 @@ export default function page() {
     </div>
   )
 }
+
+
+export async function generateMetadata() {
+  return {
+    title: "Garbage Disposal Repair | A2Z Appliance Service",
+    description:
+      "Is your garbage disposal jammed or leaking? A2Z provides quick, same-day garbage disposal repair. Get expert help now in VA, MD, & DC!",
+    keywords:"Garbage disposal repair,Garbage disposal clogged,Fix garbage disposal jam,Garbage disposal leaking,Garbage disposal replacement"
+    };
+}
