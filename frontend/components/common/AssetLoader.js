@@ -14,7 +14,9 @@ const PRELOAD_IMAGES = [
   '/home/heating.svg',
   '/home/homeHero.svg',
   '/home/oven.svg',
-  '/home/washer.svg'
+  '/home/washer.svg',
+  '/home/blog.svg',
+  '/home/review.svg',
 ];
 
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || '';
