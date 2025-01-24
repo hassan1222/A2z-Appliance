@@ -19,6 +19,11 @@ export default function Reviews() {
   const filteredAndSortedReviews = useMemo(() => {
     let processedReviews = [...reviews];
 
+    // Filter for 5-star ratings by default
+    if (currentFilter === "all") {
+      processedReviews = processedReviews.filter(review => review.rating === 5.0);
+    }
+
     // Apply sorting for "newest"
     if (currentFilter === "newest") {
       processedReviews.sort((a, b) => {

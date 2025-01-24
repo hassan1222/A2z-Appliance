@@ -1,5 +1,5 @@
 "use client";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { PiQuotesLight } from "react-icons/pi";
 import Image from "next/image";
 import Link from "next/link";
@@ -7,48 +7,50 @@ import Link from "next/link";
 const reviews = [
   {
     id: 1,
-    name: "George Williams",
-    location: "Washington, DC",
-    description:
-      "They called immediately after we sent the request, called again to verify time of arrival, arrived precisely on time and completed the job successfully.",
-    rating: 5.0,
-  },
-  {
-    id: 2,
-    name: "Jane Doe",
-    location: "Arlington, VA",
-    description:
-      "Technician was prompt, courteous, and knowledgable. Dispatcher gave a 1 hour window for arrival so I didn't have to wait all day and I got same day service. My washing machine is working fine now. I am a satisfied customer.",
-    rating: 5.0,
+    description: "They were extremely prompt in replying to the request and very polite. The technician who came was on time, curteous and efficient. He quickly gave a diagnosis (motor dead) and a quote to fix the problem if we did not replace the dryer. We did replace the dryer but we only because of the age of the machine.",
+    name: "Kathlee F.",
+    location: "Silver Spring, MD",
+    rating: 5.0
+  },{
+  id: 2,
+  description: "The company showed up as scheduled, got the symptoms of the problem and quickly diagnosed the problem. He told me up front how much it would cost to fix the problem, depending on what was wrong. He was very professional and showed me what was going on as he was diagnosing the problem. After he finished, he cleaned up the area and was on his way.",
+    name: "Andrew O.",
+    location: "Woodbridge, VA",
+    rating: 5.0
   },
   {
     id: 3,
-    name: "John Smith",
-    location: "Bethesda, MD",
-    description:
-      "Technician was prompt, courteous, and knowledgable. Dispatcher gave a 1 hour window for arrival so I didn't have to wait all day and I got same day service. My washing machine is working fine now. I am a satisfied customer.",
-    rating: 5.0,
+    description: "Very professional. Delivered proper diagnostic in less than 10 minutes with my washing machine. (The previous repairman from a large repair company in Virginia that I had picked out off the yellow pages was there 1 hour and misdiagnosed the problem). A2Z did a great job and I know where to go in the future.",
+    name: "Eliane A.",
+    location: "Springfield, VA",
+    rating: 5.0
   },
   {
     id: 4,
-    name: "Emily Johnson",
-    location: "Silver Spring, MD",
-    description:
-      "Technician was prompt, courteous, and knowledgable. Dispatcher gave a 1 hour window for arrival so I didn't have to wait all day and I got same day service. My washing machine is working fine now. I am a satisfied customer.",
-    rating: 5.0,
+    description : "Technician was prompt, courteous, and knowledgable. Dispatcher gave a 1 hour window for arrival so I didn't have to wait all day and I got same day service. My washing machine is working fine now. I am a satisfied customer.",
+    name: "Lin D.",
+    location: "Washington, DC",
+    rating: 5.0
   },
   {
     id: 5,
-    name: "Michael Brown",
-    location: "Falls Church, VA",
-    description:
-      "Technician was prompt, courteous, and knowledgable. Dispatcher gave a 1 hour window for arrival so I didn't have to wait all day and I got same day service. My washing machine is working fine now. I am a satisfied customer.",
-    rating: 4.0,
+    description: "They were very prompt; kept me advised of what they were doing. Diagnosed the problem with my dishwasher immediately; had the part on their truck and were done in an hour.",
+    name: "Linda S.",
+    location: "Annandale, VA",
+    rating: 5.0
   },
 ];
 
 export default function Reviews() {
   const [currentIndex, setCurrentIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setCurrentIndex((prevIndex) => (prevIndex + 1) % reviews.length);
+    }, 5000); 
+
+    return () => clearInterval(interval); 
+  }, [reviews.length]);
 
   const nextReview = () => {
     setCurrentIndex((prevIndex) => (prevIndex + 1) % reviews.length);
