@@ -1,6 +1,9 @@
 'use client'
 import { useState, useEffect, useRef } from "react";
 
+// Create a global cache to store preloaded images
+export const preloadedImageCache = new Map();
+
 const PRELOAD_IMAGES = [
   '/home/about.svg',
   '/home/appliance.svg',
@@ -13,6 +16,8 @@ const PRELOAD_IMAGES = [
   '/home/oven.svg',
   '/home/washer.svg'
 ];
+
+const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || '';
 
 export default function AssetLoader({ children }) {
   const [isLoading, setIsLoading] = useState(true);
@@ -27,20 +32,18 @@ export default function AssetLoader({ children }) {
   useEffect(() => {
     const preloadImages = async () => {
       try {
-        const imagePromises = PRELOAD_IMAGES.map(src => {
-          return new Promise((resolve, reject) => {
-            const img = new Image();
-            img.onload = resolve;
-            img.onerror = resolve; // Still continue if one fails
-            img.src = src;
-          });
+        const imagePromises = PRELOAD_IMAGES.map(async (src) => {
+          const fullUrl = `${baseUrl}${src}`;
+          const response = await fetch(fullUrl);
+          const blob = await response.blob();
+          preloadedImageCache.set(src, blob);
         });
 
         await Promise.all(imagePromises);
         setPreloadedImages(true);
       } catch (error) {
         console.error('Error preloading images:', error);
-        setPreloadedImages(true); // Continue even if there's an error
+        setPreloadedImages(true);
       }
     };
 

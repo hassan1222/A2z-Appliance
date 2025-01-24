@@ -1,13 +1,22 @@
 "use client";
 import React from "react";
 import Image from "next/image";
+import { preloadedImageCache } from './AssetLoader';
 
 const HeroSec = ({ imageUrl, title, subtitle }) => {
+  // Get the base URL depending on environment
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || ''; // Will be empty in dev, full URL in prod
+
+  // Create object URL from preloaded image if available
+  const imageSrc = preloadedImageCache.has(imageUrl) 
+    ? URL.createObjectURL(preloadedImageCache.get(imageUrl)) 
+    : `${baseUrl}${imageUrl}`; // Prepend base URL in production
+
   return (
     <div className="relative z-10">
       <div className="relative w-full h-[90vh]">
         <Image
-          src={imageUrl}
+          src={imageSrc}
           alt="Hero Image"
           fill
           priority={true}
