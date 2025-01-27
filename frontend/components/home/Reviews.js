@@ -70,7 +70,7 @@ export default function Reviews() {
       <p className="text-gray-600 text-center mt-2 sm:mb-6">
         Find Out why our clients trust us with their needs!
       </p>
-      <div className="py-10  px-10">
+      <div className="py-10 px-6 sm:px-10">
         <div className=" bg-white border-4 border-[#23643d] shadow-xl shadow-gray-500 rounded-md px-2 sm:px-14 py-8 max-w-6xl mx-auto flex flex-col  lg:flex-row gap-8 bg-gradient-to-b from-white via-[#E6F7F2] to-white ">
           <div className="w-full">
             <div className="overflow-hidden">
@@ -80,7 +80,7 @@ export default function Reviews() {
               >
                 {reviews.map((review) => (
                   <div key={review.id} className="flex-none w-full p-4">
-                    <div className="flex justify-between lg:justify-normal gap-28 items-center p-6">
+                    <div className="flex justify-between lg:justify-normal gap-28 items-center p-1 sm:p-6">
                       <div className="hidden lg:block">
                         <Image
                           width={500}

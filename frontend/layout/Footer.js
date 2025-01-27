@@ -80,8 +80,8 @@ export default function Footer() {
       </div>
     </div>
   
-    <div className="border-t border-white mt-8 py-4 text-center text-sm">
-      © 2024 A2Z Appliance Service Inc. All Rights Reserved.
+    <div className="border-t border-white mt-8 py-4 text-center text-xs sm:text-sm">
+      © 2025 A2Z Appliance Service Inc. All Rights Reserved.
     </div>
   </footer>
   

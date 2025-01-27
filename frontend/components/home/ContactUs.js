@@ -73,7 +73,7 @@ const ContactForm = () => {
   return (
     <div
       id="contact"
-      className="py-10 md:py-16 px-10 lg:min-h-screen lg:flex lg:items-center lg:justify-center"
+      className="py-10 md:py-16 px-6 sm:px-10 lg:min-h-screen lg:flex lg:items-center lg:justify-center"
     >
       <div
         className=" bg-white border-4 border-[#23643d] shadow-xl shadow-gray-500 rounded-md px-2 sm:px-14 pt-8 max-w-6xl mx-auto flex flex-col  lg:flex-row gap-8 "

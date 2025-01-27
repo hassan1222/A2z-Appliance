@@ -14,7 +14,7 @@ const HeroSec = ({ imageUrl, title, subtitle }) => {
 
   return (
     <div className="relative z-10">
-      <div className="relative w-full h-[90vh]">
+      <div className="w-full h-[52vh] sm:h-[90vh]">
         <Image
           src={imageSrc}
           alt="Hero Image"

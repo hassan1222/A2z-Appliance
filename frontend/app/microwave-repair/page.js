@@ -30,8 +30,8 @@ export default function page() {
 
 export async function generateMetadata() {
   return {
-    title: "Appliance & HVAC Repair in Northern VA, MD, DC | A2Z Appliance Service",
-  description: "A2Z Appliance Service provides fast same-day repair for refrigerators, washers, dryers, HVAC & more across Northern VA, MD, and DC. Call now!",
-    keywords:"Oven repair,Gas range repair,Electric range repair,Wall oven repair,Oven not heating"
+    title: "Expert Microwave Repair in VA, MD & DC | A2Z Appliance",
+  description: "Is your microwave not heating or sparking? Trust A2Z for same-day repairs on all major brands in Northern VA, Maryland, and DC.Schedule your service today!",
+    keywords:"Microwave repair, Microwave repair near me,Over-the-range microwave repair,Built-in microwave repair, Microwave not heating, Microwave sparking inside, LG microwave repair, Samsung microwave repair, Whirlpool microwave repair, Commercial microwave repair"
     };
 }
