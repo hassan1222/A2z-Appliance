@@ -1,6 +1,8 @@
 import React from 'react';
 import HeroSec from '@/components/common/HeroSec';
 import ServiceContent from '@/components/common/ServiceContent';
+import faqData from '../../faqs/faqData'
+import FAQ from '@/components/common/FAQ';
 
 export default function page() {
   const data = {
@@ -136,6 +138,7 @@ export default function page() {
     <div>
       <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="We Fix all Brands, From A to Z!" />
       <ServiceContent {...data} />
+      <FAQ faqData={faqData.highEndAppliances} />
     </div>
   );
 }
