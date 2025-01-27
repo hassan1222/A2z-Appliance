@@ -91,7 +91,7 @@ export default function Reviews() {
       </div>
       <div className="bg-gradient-to-b from-white via-[#BFD7C8] to-white">
         <div className="py-6 max-w-[90%] mx-auto ">
-          <div className="container mx-auto px-10 ">
+          <div className="container mx-auto sm:px-10 ">
             <div className="flex justify-end items-center mb-4">
               <label className="mr-2">Sort By</label>
               <select
@@ -120,7 +120,7 @@ export default function Reviews() {
           </div>
         </div>
       </div>
-      <div className="flex justify-center items-center my-8 space-x-4">
+      <div className="flex justify-center items-center my-8 space-x-1 sm:space-x-4">
         <button
           onClick={() => paginate(currentPage - 1)}
           disabled={currentPage === 1}

@@ -18,7 +18,7 @@ const ReviewCard = ({ date, name, location, message, reviews }) => {
               {location}
             </p>
           </div>
-          <p className="text-gray-500">{date}</p>
+          {/* <p className="text-gray-500">{date}</p> */}
         </div>
         <div className="mt-4">
           <PiQuotesLight
