@@ -1,39 +1,150 @@
-import React from 'react'
-import HeroSec from '@/components/common/HeroSec'
-import ServiceContent from '@/components/common/ServiceContent'
+import React from 'react';
+import HeroSec from '@/components/common/HeroSec';
+import ServiceContent from '@/components/common/ServiceContent';
 
 export default function page() {
-
   const data = {
     title: "All high-end American & European Appliances",
-    description:
-      "Welcome to A2Z Appliance Service, your premier destination for expert repair services for all high-end American and European appliances. With years of experience and a team of trained technicians, we specialize in servicing a wide range of top-of-the-line appliances from leading brands such as Sub-Zero, Thermador, Bosch, LG, Samsung, Wolf, Miele, Viking, and more.",
-    subtitle: "Our Services for High-End American and European Appliances:",
-    listItems: [
-      "Diagnostic Services: Our technicians are trained to diagnose and troubleshoot issues with all types of high-end appliances, including refrigerators, ovens, cooktops, dishwashers, washing machines, dryers, and more. We use advanced diagnostic tools and techniques to quickly identify the root cause of the problem and provide accurate solutions.",
-      "Comprehensive Repairs: From repairing complex refrigeration systems to troubleshooting sophisticated electronic controls, our team has the expertise to handle the most challenging repairs for high-end appliances. We use only genuine replacement parts sourced directly from manufacturers to ensure the quality and reliability.",
-      "Preventive Maintenance: In addition to repairs, we offer preventive maintenance services to help extend the lifespan of your high-end appliances and prevent future issues. Our maintenance services include cleaning coils, inspecting seals and gaskets, lubricating moving parts, and performing tune-ups to keep your appliances running smoothly.",
-      "Professional Service: At A2Z Appliance Service, we are committed to providing professional and courteous service to every customer. Our technicians are knowledgeable, experienced, and dedicated to delivering exceptional technical service from start to finish.",
-    ],
-    highlightText:
-      "Don’t trust your high-end appliances to just anyone. Trust the experts at A2Z Appliance Service to provide reliable and efficient repair solutions for all your high-end American and European appliances. Contact us today to schedule a service appointment or learn more about our repair services.",
+    description: (
+      <>
+        <p className="text-gray-700 text-lg leading-relaxed">
+          High-end appliances are more than just tools—they’re an investment in quality,
+          style, and performance. When these appliances need repair, you don’t trust
+          them to just anyone. At <strong>A2Z Appliance Service</strong>, we specialize in servicing <strong>luxury
+          American and European brands</strong>, offering the expertise and care they deserve.
+        </p>
+        <p className="text-gray-700 text-lg leading-relaxed mt-2">
+          Whether it’s a <strong>Sub-Zero refrigerator</strong> or a <strong>Miele dishwasher</strong>, our technicians have the
+          specialized training to ensure your appliances are repaired to perfection. With local
+          coverage across <strong>Northern Virginia, Maryland, and Washington DC</strong>, we’re here to keep your
+          home running smoothly.
+        </p>
+        <div className="mt-6">
+          <h2 className="text-xl font-medium text-primary">
+            What Brands We Cover
+          </h2>
+          <p className="text-gray-700 text-lg leading-relaxed my-3">
+            Our team is equipped to handle repairs for the most prestigious appliance brands, including:
+          </p>
+          <ul className="space-y-4 list-disc ml-10">
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Sub-Zero</strong>
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Thermador</strong>
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Bosch</strong>
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Miele</strong>
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Viking</strong>
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Wolf</strong>
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Samsung</strong>
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>LG</strong>
+            </li>
+          </ul>
+          <p className="text-gray-700 text-lg leading-relaxed my-3">
+            We’re proud to have technicians with <strong>brand-specific certifications</strong> and advanced training, ensuring your appliance is in the best possible hands.
+          </p>
+        </div>
+        <div className="mt-6">
+          <h2 className="text-xl font-medium text-primary">
+            Our Repair & Maintenance Approach
+          </h2>
+          <p className="text-gray-700 text-lg leading-relaxed my-3">
+            High-end appliances require <strong>precise care and attention</strong>, and we take that responsibility seriously:
+          </p>
+          <ul className="space-y-4 list-decimal ml-10">
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Comprehensive Diagnostics:</strong> We start with a thorough assessment to identify the root cause of the issue.
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>OEM Parts Only:</strong> We use <strong>Original Equipment Manufacturer (OEM)</strong> parts to maintain the integrity of your appliance.
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Specialized Expertise:</strong> From luxury refrigerators to state-of-the-art ovens, we’re trained to handle even the most complex systems.
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Top-Tier Workmanship:</strong> Our goal is not just to fix the issue but to restore your appliance to like-new performance.
+            </li>
+          </ul>
+          <p className="text-gray-700 text-lg leading-relaxed my-3">
+            Looking for proactive care? We also offer <strong>preventive maintenance</strong> plans tailored to high-end appliances.
+          </p>
+        </div>
+        <div className="mt-6">
+          <h2 className="text-xl font-medium text-primary">
+            Why Choose A2Z?
+          </h2>
+          <p className="text-gray-700 text-lg leading-relaxed my-3">
+            Here’s why homeowners trust <strong>A2Z Appliance Service</strong> for their luxury appliances:
+          </p>
+          <ul className="space-y-4 list-disc ml-10">
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Specialized Training:</strong> Our technicians are skilled in repairing premium American and European brands.
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Proven Experience:</strong> We’ve worked with high-end appliances for years, so no problem is too complex for us.
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Warranty Protection:</strong> We back our repairs with warranties on both parts and labor.
+            </li>
+            <li className="text-gray-700 text-base leading-relaxed">
+              <strong>Local Service You Can Trust:</strong> With coverage across VA, MD, and DC, we’re always nearby when you need us.
+            </li>
+          </ul>
+        </div>
+        <div className="mt-8">
+          <h2 className="text-xl font-medium text-primary my-4">
+            Frequently Asked Questions
+          </h2>
+          <h3 className="text-xl font-medium text-primary">
+            How often should I service high-end appliances?
+          </h3>
+          <p className="text-gray-700 text-lg leading-relaxed my-2">
+            We recommend scheduling maintenance at least once a year to keep your luxury appliances running smoothly and extend their lifespan.
+          </p>
+          <h3 className="text-xl font-medium text-primary">
+            Do you offer maintenance plans for luxury brands?
+          </h3>
+          <p className="text-gray-700 text-lg leading-relaxed my-2">
+            Yes, we provide customized maintenance plans specifically designed for high-end American and European appliances.
+          </p>
+        </div>
+        <div className="mt-8">
+          <h2 className="text-xl font-medium text-primary my-4">
+            Ready to Fix Your Luxury Appliance? Book Now
+          </h2>
+          <p className="text-gray-700 text-lg leading-relaxed">
+            Your high-end appliances deserve the best care. Call <strong>A2Z Appliance Service</strong> today for expert repairs or click below to schedule your service appointment online.
+          </p>
+        </div>
+      </>
+    ),
   };
-  
 
   return (
     <div>
-      <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="We Fix all Brands, From A to Z!"/>
-      <ServiceContent {...data}/>
+      <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="We Fix all Brands, From A to Z!" />
+      <ServiceContent {...data} />
     </div>
-  )
+  );
 }
-
 
 export async function generateMetadata() {
   return {
     title: "High-End Appliance Repair | A2Z Appliance Service",
     description:
       "A2Z specializes in high-end American & European appliance repairs. Trust us for Sub-Zero, Thermador, Bosch, Miele, LG, Samsung & more.",
-    keywords:"High-end appliance repair, European appliance repair, Sub-Zero repair service, Thermador appliance repair, Bosch appliance repair"
-    };
+    keywords: "High-end appliance repair, European appliance repair, Sub-Zero repair service, Thermador appliance repair, Bosch appliance repair",
+  };
 }
