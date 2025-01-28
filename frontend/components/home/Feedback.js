@@ -65,7 +65,7 @@ export default function Feedback() {
           <div>
           <Image
             src="/home/qr.png"
-            alt="QR Code"
+            alt="Appliance repair"
             height={500}
             width={500}
             className="w-40 h-40 object-cover  mx-auto rounded-lg shadow-2xl shadow-primary border-[16px] border-[#1f7359]"

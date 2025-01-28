@@ -103,7 +103,7 @@ export default function page() {
 
   return (
     <div>
-      <HeroSec imageUrl="/home/electric.svg" title="Range & Wall Oven Repair | Proudly Serving VA, MD & DC" subtitle="We Fix all Brands, From A to Z!" />
+      <HeroSec imageUrl="/home/electric.svg" title="Gas/Electric Ranges and Wall Ovens Repair Services" subtitle="Gas range repair" />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.refrigeratorRepair} />

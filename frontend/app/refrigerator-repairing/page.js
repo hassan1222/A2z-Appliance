@@ -131,7 +131,7 @@ export default function page() {
   const reviewIndices = [1, 2];
   return (
     <div>
-      <HeroSec imageUrl="/home/frizer.svg" title="Fast Refrigerator Repair Service | A2Z Appliance Experts" subtitle="We Fix all Brands, From A to Z!" />
+      <HeroSec imageUrl="/home/frizer.svg" title="Refrigerator Repair Service" subtitle="Refrigerator repair" />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.refrigeratorRepair} />

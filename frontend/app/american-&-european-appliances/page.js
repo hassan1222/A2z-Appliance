@@ -120,7 +120,8 @@ export default function page() {
   const reviewIndices = [12, 19];
   return (
     <div>
-      <HeroSec imageUrl="/home/appliance.svg" title="High-End Appliance Repair | A2Z Appliance Service" subtitle="We Fix all Brands, From A to Z!" />
+
+      <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="High-end appliance repair" />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.highEndAppliances} />

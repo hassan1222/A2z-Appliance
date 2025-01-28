@@ -1,4 +1,5 @@
 import React from "react";
+import Link from "next/link";
 
 const ServiceContent = ({
   title,
@@ -12,7 +13,10 @@ const ServiceContent = ({
             href="tel:703-680-3008"
             className="bg-primary w-fit  text-xs font-bold sm:text-lg mt-10 ml-auto mr-3 text-white px-6 py-1 rounded"
           >
+            {/* <Link href="tel:703-680-3008"> */}
             Call Now
+            {/* </Link> */}
+            
           </button>
       </div>
     </div>

@@ -102,7 +102,7 @@ export default function page() {
   const reviewIndices = [205, 206];
   return (
     <div>
-      <HeroSec imageUrl="/home/dishwasher.svg" title="Dishwasher Repair Service Done Right | Powered by A2Z" subtitle="We Fix all Brands, From A to Z!"/>
+      <HeroSec imageUrl="/home/dishwasher.svg" title="Dishwasher Repair Service Done Right | Powered by A2Z" subtitle="Dishwasher repair"/>
       <ServiceContent {...data}/>
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.dishwashersRepair} />

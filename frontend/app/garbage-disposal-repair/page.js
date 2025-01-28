@@ -108,7 +108,7 @@ export default function page() {
 
   return (
     <div>
-      <HeroSec imageUrl="/home/disposal.svg" title="Garbage Disposal Repair Services" subtitle="We Fix all Brands, From A to Z!"/>
+      <HeroSec imageUrl="/home/disposal.svg" title="Garbage Disposal Repair | A2Z Appliance Service" subtitle="Garbage disposal repair"/>
       <ServiceContent {...data}/>
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.garbageDisposalRepair} />
