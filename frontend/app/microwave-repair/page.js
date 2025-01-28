@@ -84,23 +84,6 @@ export default function page() {
         </div>
         <div className="mt-8">
           <h2 className="text-xl font-medium text-primary my-4">
-          Frequently Asked Questions
-          </h2>
-          <h3 className="text-xl font-medium text-primary ">
-          Is it worth repairing my older microwave?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-          If it’s a quality model, repair is often a smarter choice than replacing—plus, we’ll help you decide.
-          </p>
-          <h3 className="text-xl font-medium text-primary ">
-          How can I prevent my microwave from sparking?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-          Avoid using metal containers and keep the interior clean to prevent damage to the waveguide cover.
-          </p>
-        </div>
-        <div className="mt-8">
-          <h2 className="text-xl font-medium text-primary my-4">
             Service Areas
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed my-2">
@@ -132,7 +115,7 @@ export default function page() {
   const reviewIndices = [7,8];
   return (
     <div>
-      <HeroSec imageUrl="/home/oven.svg" title="Microwave Repair Service" subtitle="We Fix all Brands, From A to Z!"/>
+      <HeroSec imageUrl="/home/oven.svg" title="Microwave Repairing Service" subtitle="We Fix all Brands, From A to Z!"/>
       <ServiceContent {...data}/>
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.microwaveRepair} />

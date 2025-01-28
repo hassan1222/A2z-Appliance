@@ -30,7 +30,7 @@ const HeroSec = ({ imageUrl, title, subtitle }) => {
         />
       </div>
       <div className="absolute bottom-[10%] w-full z-10 text-white px-8 py-5 sm:py-8 bg-opacity-50 bg-green-900">
-        <h2 className="md:text-3xl lg:3xl sm:w-2/5 lg:w-2/4 font-extrabold">
+        <h2 className="md:text-5xl lg:3xl sm:w-2/5 lg:w-[80%]">
           {title}
         </h2>
       </div>
