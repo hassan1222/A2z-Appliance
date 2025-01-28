@@ -1,6 +1,6 @@
-import React from 'react'
-import HeroSec from '@/components/common/HeroSec'
-import ServiceContent from '@/components/common/ServiceContent'
+import React from "react";
+import HeroSec from "@/components/common/HeroSec";
+import ServiceContent from "@/components/common/ServiceContent";
 
 export default function page() {
   const data = {
@@ -14,7 +14,7 @@ export default function page() {
           washer and dryer with expert repairs you can trust.
         </p>
         <p className="text-gray-700 text-lg leading-relaxed mt-2">
-          From frustrating error codes to appliances that won&apos;t spin, drain,
+          From frustrating error codes to appliances that won't spin, drain,
           heat, or tumble, we have the expertise and experience to repair
           everything. Serving <strong>Northern Virginia, Maryland, and Washington DC!</strong>
           We’re here to bring that all-American efficiency with our <strong>same-day
@@ -127,10 +127,14 @@ export default function page() {
 
   return (
     <div>
-      <HeroSec imageUrl="/home/washer.svg" title="Washer & Dryer Repair Services" subtitle="We Fix all Brands, From A to Z!"/>
-      <ServiceContent {...data}/>
+      <HeroSec
+        imageUrl="/home/washer.svg"
+        title="Quick Washer & Dryer Repair | A2Z Appliance Service"
+        subtitle="We Fix all Brands, From A to Z!"
+      />
+      <ServiceContent {...data} />
     </div>
-  )
+  );
 }
 
 export async function generateMetadata() {
@@ -138,6 +142,7 @@ export async function generateMetadata() {
     title: "Washer & Dryer Repair | A2Z Appliance Service",
     description:
       "Extend the life of your laundry appliances with A2Z’s same-day washer & dryer repair. We fix LG, Samsung, and all major brands. Call now!",
-    keywords:"Washer and dryer repair,Washing machine repair,Dryer repair near me,Washer not spinning,Dryer not heating"
-    };
+    keywords:
+      "Washer and dryer repair,Washing machine repair,Dryer repair near me,Washer not spinning,Dryer not heating",
+  };
 }
