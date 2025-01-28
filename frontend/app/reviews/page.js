@@ -141,7 +141,7 @@ export default function Reviews() {
       <div className="py-10 px-6 max-w-[90%] mx-auto">
         <p className="text-primary text-lg font-bold leading-relaxed">
           Our glowing reviews on HomeAdvisor speak for themselves—real
-          customers, real satisfaction. At A2Z Appliance Services, we're
+          customers, real satisfaction. At A2Z Appliance Services, we&apos;re
           committed to delivering impeccable repairs you can count on every
           time! View these reviews on <Link className="underline" href="https://www.homeadvisor.com/rated.A2ZApplianceService.16125080.html" target="_blank">HomeAdvisor</Link>
         </p>

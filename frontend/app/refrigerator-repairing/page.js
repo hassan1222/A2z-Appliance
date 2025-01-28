@@ -1,6 +1,9 @@
 import React from 'react';
 import HeroSec from '@/components/common/HeroSec';
 import ServiceContent from '@/components/common/ServiceContent';
+import ReviewSection from '@/components/common/ReviewSection';
+import FAQ from '@/components/common/FAQ';
+import faqData from '../../faqs/faqData'
 
 export default function page() {
   const data = {
@@ -97,23 +100,6 @@ export default function page() {
         </div>
         <div className="mt-8">
           <h2 className="text-xl font-medium text-primary my-4">
-            Frequently Asked Questions
-          </h2>
-          <h3 className="text-xl font-medium text-primary ">
-            How do I know if my fridge needs professional repair?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-            If your fridge isn’t cooling, making strange noises, or showing leaks, it’s time to call a professional. Ignoring the issue could lead to bigger (and more expensive) problems.
-          </p>
-          <h3 className="text-xl font-medium text-primary ">
-            Do you offer emergency or weekend refrigerator repair?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-            Yes! We offer emergency and weekend services to ensure your fridge is back in working order when needed.
-          </p>
-        </div>
-        <div className="mt-8">
-          <h2 className="text-xl font-medium text-primary my-4">
             Service Areas
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed my-2">
@@ -130,25 +116,25 @@ export default function page() {
             Wherever you are, we’re just a call away for <strong>refrigerator repair</strong>.
           </p>
         </div>
-        <div className="mt-8">
+        <div className="mt-8 to-white w-full">
           <h2 className="text-xl font-medium text-primary my-4">
             Ready for Expert Refrigerator Repair?
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed">
             Don’t let a broken fridge ruin your day! Call <strong>A2Z Appliance Service</strong> now for <strong>same-day refrigerator repair</strong> or click below to request service online.
           </p>
-          <p className="text-gray-700 text-lg leading-relaxed">
-            <strong>Call Now</strong> or <strong>Request Service Online</strong>
-          </p>
         </div>
       </>
     ),
   };
 
+  const reviewIndices = [0, 1];
   return (
     <div>
       <HeroSec imageUrl="/home/frizer.svg" title="Refrigerator Repair Service" subtitle="We Fix all Brands, From A to Z!" />
       <ServiceContent {...data} />
+      <ReviewSection reviewIndices={reviewIndices} />
+      <FAQ faqData={faqData.refrigeratorRepair} />
     </div>
   );
 }

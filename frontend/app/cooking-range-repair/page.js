@@ -1,6 +1,9 @@
 import React from 'react';
 import HeroSec from '@/components/common/HeroSec';
 import ServiceContent from '@/components/common/ServiceContent';
+import ReviewSection from '@/components/common/ReviewSection';
+import FAQ from '@/components/common/FAQ';
+import faqData from '../../faqs/faqData'
 
 export default function page() {
   const data = {
@@ -113,10 +116,14 @@ export default function page() {
     )
   };
 
+  const reviewIndices = [95, 96];  
+
   return (
     <div>
       <HeroSec imageUrl="/home/electric.svg" title="Gas/Electric Ranges and Wall Ovens Repair Services" subtitle="We Fix all Brands, From A to Z!" />
       <ServiceContent {...data} />
+      <ReviewSection reviewIndices={reviewIndices} />
+      <FAQ faqData={faqData.refrigeratorRepair} />
     </div>
   );
 }

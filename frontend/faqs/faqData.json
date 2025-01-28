@@ -1,0 +1,82 @@
+{
+  "refrigeratorRepair": [
+    {
+      "question": "How do I know if my fridge needs professional repair?",
+      "answer": "If your fridge isn’t cooling, making strange noises, or showing leaks, it’s time to call a professional. Ignoring the issue could lead to bigger (and more expensive) problems."
+    },
+    {
+      "question": "Do you offer emergency or weekend refrigerator repair?",
+      "answer": "Yes! We offer emergency and weekend services to ensure your fridge is back in working order when needed."
+    }
+  ],
+  "washerAndDryerRepair":[
+    {
+      "question": "How often should I clean my dryer lint filter?",
+      "answer": "Every load! A clean filter improves drying efficiency and reduces the risk of fires."
+    },
+    {
+      "question": "Is it better to repair or replace a broken washer/dryer?",
+      "answer": "In most cases, repairs are much cheaper than replacing your appliance. Call us, and we’ll help you decide based on the issue."
+    }
+  ],
+  "microwaveRepair":[
+    {
+      "question": "Is it worth repairing my older microwave?",
+      "answer": "If it’s a quality model, repair is often a smarter choice than replacing—plus, we’ll help you decide."
+    },
+    {
+      "question": "How can I prevent my microwave from sparking?",
+      "answer": "Avoid using metal containers and keep the interior clean to prevent damage to the waveguide cover."
+    }
+  ],
+  "dishwashersRepair":[
+    {
+      "question": "How often should I clean my dishwasher filter?",
+      "answer": "You should clean the filter at least once a month to prevent clogs and maintain optimal performance."
+    },
+    {
+      "question": "Are replacement parts covered by warranty?",
+      "answer": "Yes, all replacement parts and our repair work are covered by warranty for your peace of mind."
+    }
+  ],
+  "HVAC": [
+    {
+      "question": "How often should I schedule HVAC maintenance?",
+      "answer": "We recommend a tune-up at least twice a year—once before the cooling season and again before the heating season."
+    },
+    {
+      "question": "Do you offer emergency HVAC repair on weekends?",
+      "answer": "Yes! We provide emergency services to ensure your comfort anytime, including on weekends."
+    }
+  ],
+  "highEndAppliances": [
+    {
+      "question": "How often should I service high-end appliances?",
+      "answer": "We recommend scheduling maintenance at least once a year to keep your luxury appliances running smoothly and extend their lifespan."
+    },
+    {
+      "question": "Do you offer maintenance plans for luxury brands?",
+      "answer": "Yes, we provide customized maintenance plans specifically designed for high-end American and European appliances."
+    }
+  ],
+  "garbageDisposalRepair": [
+    {
+      "question": "How can I prevent frequent clogs in my garbage disposal?",
+      "answer": "Avoid putting large food scraps, grease, or fibrous materials (like celery) down the disposal. Always run cold water while using it to flush debris properly."
+    },
+    {
+      "question": "When should I replace my garbage disposal instead of repairing it?",
+      "answer": "If your disposal is more than 8–10 years old, has extensive internal damage, or frequently malfunctions, it may be more cost-effective to replace it."
+    }
+  ],
+  "ovenRepair": [
+    {
+      "question": "How do I know if my oven’s heating element is broken?",
+      "answer": "If your oven is not reaching the desired temperature or cooking unevenly, it’s a sign that the heating element may need replacement. We can quickly identify and fix the problem!"
+    },
+    {
+      "question": "Are gas stove repairs safe to do myself?",
+      "answer": "Gas appliances require special care. Always hire a professional—our team is trained to handle gas safely and efficiently."
+    }
+  ]
+}
