@@ -111,14 +111,14 @@ export default function page() {
   const reviews = [
     {
       id: 1,
-    text: "Came the same day and changed the faulty heating coil in my dryer. Worked quickly and efficiently.",
-    description: "Elizabeth D.",
+      description: "Came the same day and changed the faulty heating coil in my dryer. Worked quickly and efficiently.",
+    name: "Elizabeth D.",
     location: "Washington, DC",
     rating: 5.0
     },{
     id: 2,
-    text: "I don't give 5 stars but their service was good. They called me right away and scheduled a repairperson to be at my house the same day. He arrived as scheduled and repaired my washer. I am not sure how much a repair like this would normally cost but I recommend A2Z Appliance Repair and will call them again when I need this type of service.",
-    description: "Barbara M.",
+    description: "I don't give 5 stars but their service was good. They called me right away and scheduled a repairperson to be at my house the same day. He arrived as scheduled and repaired my washer. I am not sure how much a repair like this would normally cost but I recommend A2Z Appliance Repair and will call them again when I need this type of service.",
+    name: "Barbara M.",
       location: "Woodbridge, VA",
       rating: 5.0
     },
