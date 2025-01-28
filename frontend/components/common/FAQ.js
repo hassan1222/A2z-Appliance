@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 
-export default function FAQ({ faqData }) {  // Accept dynamic data as a prop
+export default function FAQ({ faqData }) {  
   const [openIndex, setOpenIndex] = useState(null);
 
   const toggleFAQ = (index) => {
@@ -9,18 +9,18 @@ export default function FAQ({ faqData }) {  // Accept dynamic data as a prop
   };
 
   return (
-    <div className="p-6 bg-green-50 rounded-lg">
-      <h2 className="text-4xl font-bold text-center mb-6 text-primary">
+    <div className="p-6 bg-[#E6F7F2] flex flex-col items-center rounded-lg">
+      <h2 className="text-4xl font-bold text-center mb-16 mt-10 text-primary">
         (FAQ) Frequently Asked Questions
       </h2>
-      <div className="m-6 divide-y divide-gray-300 mt-10">
+      <div className="m-6 divide-y divide-gray-300  w-[90%] mt-10 mb-20">
         {faqData.map((faq, index) => (
           <div key={index} className="py-4">
             <button
               className="w-full text-left flex justify-between items-center text-primary font-medium focus:outline-none"
               onClick={() => toggleFAQ(index)}
             >
-              <span className="text-gray-800 text-xl">{faq.question}</span>
+              <span className="text-gray-800 text-xl mt-5">{faq.question}</span>
               <span className="text-primary text-xl">
                 {openIndex === index ? "-" : "+"}
               </span>

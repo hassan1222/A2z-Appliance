@@ -3,16 +3,16 @@ import React from "react";
 import ReviewCard from "@/components/common/ReviewCard";
 import reviews from "../../reviews/reviews";
 
-export default function ReviewSection() {
-  const displayReviews = reviews.slice(0, 2);
+export default function ReviewSection({ reviewIndices = [] }) {
+  const displayReviews = reviewIndices.map(index => reviews[index]).filter(Boolean);
 
   return (
-    <div className="py-10 px-6 flex flex-col">
-      <h2 className="text-2xl lg:text-4xl text-center font-bold text-primary mb-10">
+    <div className="bg-[#E6F7F2] py-10 px-6 flex flex-col">
+      <h2 className="text-2xl lg:text-4xl text-center font-bold text-primary mb-14">
         Reviews
       </h2>
 
-      <div className="bg-gradient-to-b from-white via-[#BFD7C8] to-white py-6">
+      <div className="py-6">
         <div className="container mx-auto sm:px-10">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6">
             {displayReviews.map((item, index) => (
@@ -28,7 +28,6 @@ export default function ReviewSection() {
           </div>
         </div>
       </div>
-
     </div>
   );
 }
