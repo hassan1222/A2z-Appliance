@@ -106,7 +106,7 @@ export default function page() {
       <HeroSec imageUrl="/home/electric.svg" title="Gas/Electric Ranges and Wall Ovens Repair Services" subtitle="Gas range repair" />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />
-      <FAQ faqData={faqData.refrigeratorRepair} />
+      <FAQ faqData={faqData.ovenRepair} />
     </div>
   );
 }

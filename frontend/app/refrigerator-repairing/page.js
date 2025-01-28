@@ -91,7 +91,7 @@ export default function page() {
               <strong>Certified Technicians:</strong> We’re trained to repair all major brands, including premium models.
             </li>
             <li className="text-gray-700 text-base leading-relaxed">
-              <strong>Senior & Military Discounts:</strong> Supporting our community with special pricing
+              <strong>Senior & Military Discounts:</strong> Supporting our community with special pricing.
             </li>
             <li className="text-gray-700 text-base leading-relaxed">
               <strong>Local Coverage:</strong> Serving Northern Virginia, Maryland, and Washington DC neighborhoods.
@@ -131,7 +131,7 @@ export default function page() {
   const reviewIndices = [1, 2];
   return (
     <div>
-      <HeroSec imageUrl="/home/frizer.svg" title="Refrigerator Repair Service" subtitle="Refrigerator repair" />
+      <HeroSec imageUrl="/home/frizer.svg" title="Fast Refrigerator Repair Service | A2Z Appliance Experts" subtitle="Refrigerator repair" />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.refrigeratorRepair} />

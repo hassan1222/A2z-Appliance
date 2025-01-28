@@ -102,10 +102,6 @@ export default function page() {
           <p className="text-gray-700 text-lg leading-relaxed my-2">
           Don’t waste time with a broken washer or dryer. Call <strong>A2Z Appliance Service</strong>A2Z Appliance Service now for <strong>same-day repairs</strong>, or click below to schedule a service online!
           </p>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-          Call now or book our services today!
-          </p>
-          
         </div>
       </>
     ),

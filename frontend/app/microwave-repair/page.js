@@ -8,7 +8,7 @@ import faqData from '../../faqs/faqData'
 export default function page() {
 
   const data = {
-    title: "Microwave Repair Service",
+    title: "Professional Microwave Repair in VA, MD & DC",
     description: (<>
     <p className="text-gray-700 text-lg leading-relaxed">
     Your microwave isn’t just an appliance—it’s your quick-cooking lifesaver. From late-night leftovers to busy weekday dinners, a functional microwave keeps your routine on track. So when it breaks down, we know it’s more than a small inconvenience. At A2Z Appliance Service, we’re here to bring the heat back to your kitchen with fast, reliable repairs across Northern Virginia, Maryland, and Washington DC.
@@ -34,7 +34,7 @@ export default function page() {
             <strong>Faulty Display or Touchpad: </strong> Buttons not responding? We’ve got the solution.
             </li>
             <li className="text-gray-700 text-base leading-relaxed">
-            <strong>Turntable Not Rotating:</strong> No spinning? No problem..
+            <strong>Turntable Not Rotating:</strong> No spinning? No problem.
             </li>
           </ul>
         </div>
@@ -57,7 +57,7 @@ export default function page() {
             </li>
           </ul>
           <p className="text-gray-700 text-lg leading-relaxed my-3">
-            Same-day or next-day appointments to get your kitchen running ASAP.          
+            Your microwave deserves precision care, and we’re here to deliver just that.         
             </p>
         </div>
         <div className="mt-6">
@@ -65,7 +65,7 @@ export default function page() {
           Why Choose A2Z?
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed my-3">
-          What makes us truly unique? 
+          We’re not just repair experts we’re your neighbors, committed to keeping your home humming. Here’s why customers trust us:
           </p>
           <ul className="space-y-4 list-disc ml-10 ">
             <li className="text-gray-700 text-base leading-relaxed">
@@ -115,7 +115,7 @@ export default function page() {
   const reviewIndices = [7,8];
   return (
     <div>
-      <HeroSec imageUrl="/home/oven.svg" title="Microwave Repair Service" subtitle="Microwave repair"/>
+      <HeroSec imageUrl="/home/oven.svg" title="Ready to Cook Again? Schedule Your Range/Oven Repair!" subtitle="Microwave repair"/>
       <ServiceContent {...data}/>
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.microwaveRepair} />
