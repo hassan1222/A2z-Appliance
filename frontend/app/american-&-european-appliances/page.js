@@ -7,7 +7,7 @@ import ReviewSection from '@/components/common/ReviewSection';
 
 export default function page() {
   const data = {
-    title: "All high-end American & European Appliances",
+    title: "Expert Repair for High-End American & European Appliances",
     description: (
       <>
         <p className="text-gray-700 text-lg leading-relaxed">
@@ -120,6 +120,7 @@ export default function page() {
   const reviewIndices = [12, 19];
   return (
     <div>
+
       <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="High-end appliance repair" />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />

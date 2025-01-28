@@ -7,7 +7,7 @@ import faqData from '../../faqs/faqData'
 
 export default function page() {
   const data = {
-    title: "Gas/Electric Ranges and Wall Ovens Repair Services",
+    title: "Expert Gas & Electric Range and Wall Oven Repair",
     description: (
       <>
         <p className="text-gray-700 text-lg leading-relaxed">
