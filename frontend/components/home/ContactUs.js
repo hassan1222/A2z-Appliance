@@ -148,24 +148,17 @@ const ContactForm = () => {
               </div>
               <div className="flex-1">
                 <label htmlFor="phone">Phone</label>
-                {/* <input
-                  type="tel"
-                  name="phone"
-                  value={formData.phone}
-                  onChange={handleChange}
-                  required
-                  className="w-full border-2 shadow-lg border-gray-200 rounded-md px-4 py-2 focus:outline-none"
-                /> */}
+                
                 <PhoneInput
             country={'us'}
             value={formData.phone}
             onChange={handlePhoneChange}
             placeholder={"Number"}
-            containerClass="!w-full"
+            containerClass="w-full"
             inputStyle={{
               width: '100%',
               border: '1px solid #d1d5db', 
-              paddingLeft: '48px', 
+              // paddingLeft: '48px', 
               fontSize: '1rem',
             }}
             inputProps={{
@@ -173,7 +166,7 @@ const ContactForm = () => {
               required: true,
               autoFocus: false,
               className:
-        'w-full border-2 shadow-lg border-gray-200 rounded-md px-4 mr-20 py-2 focus:outline-none',
+        'w-full border-2 shadow-lg border-gray-200 rounded-md px-4  py-2 focus:outline-none',
             }}
           />
               </div>

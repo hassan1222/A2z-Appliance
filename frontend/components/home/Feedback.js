@@ -57,7 +57,7 @@ export default function Feedback() {
 
         <div className=" md:block w-[100%] md:w-[2px] mr-auto  mb-10  md:mb-0   h-[2px] md:h-96 bg-gradient-to-r md:bg-gradient-to-b from-[#e7f8f3] via-[#1f7359] to-[#e7f8f3]"></div>
 
-        <div className="-mt-5  sm:mr-20    space-x-4 text-center space-y-4">
+        <div className="-mt-5  sm:mr-20    space-x-1 text-center space-y-4">
           <p className="text-md text-center ml-3 text-gray-600 mt-0">
             Leave a review to get{" "}
             <span className="font-bold text-primary">10%</span> off

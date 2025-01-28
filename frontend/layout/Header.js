@@ -38,12 +38,6 @@ export default function Header() {
               />
             </Link>
           </div>
-          {/* <div className="block sm:hidden space-y-1 mt-1">
-            <h1 className="text-primary text-xs font-bold">
-              A2Z Appliance Service INC.
-            </h1>
-            <p className="text-[10px] ">We Fix all Brands, From A to Z!</p>
-          </div> */}
         </div>
         <div className="hidden md:flex flex-col items-center justify-center text-center ml-20  space-y-4">
           <div className="space-y-2">
@@ -78,13 +72,13 @@ export default function Header() {
             <p className="text-md ">We Fix all Brands, From A to Z!</p>
           </div>
       {isScrolled && <div className="h-[61px] hidden md:block" />}
-      <div className={`w-full  justify-center items-center bg-[#082556] py-2 flex  transition-all duration-300 ${
+      <div className={`max-w-[100vw] w-full  justify-center items-center bg-[#082556] py-2 flex  transition-all duration-300 ${
           isScrolled 
             ? 'fixed top-0 left-0 right-0 z-[1000] animate-slideDown' 
             : 'translate-y-0 z-[1000]'
         }`}
       >
-        <nav className="space-x-3 sm:space-x-6 sm:ml-auto sm:-mr-32">
+        <nav className="space-x-2 sm:space-x-6 sm:ml-auto sm:-mr-32">
           <Link href="/" className="lg:text-2xl text-white hover:text-white">
             Home
           </Link>
