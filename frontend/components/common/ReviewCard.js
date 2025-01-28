@@ -73,7 +73,7 @@ const ReviewCard = ({ date, name, location, message, reviews }) => {
               ✕
             </button>
             <h2 className="text-xl font-bold mb-4 text-primary">
-              {name}'s Review
+              {name}&apos;s Review
             </h2>
             <p className="text-gray-700">{message}</p>
           </div>
