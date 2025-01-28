@@ -8,7 +8,7 @@ export default function ReviewSection({ reviewIndices = [] }) {
 
   return (
     <div className="bg-[#E6F7F2] py-10 px-6 flex flex-col">
-      <h2 className="text-2xl lg:text-4xl text-center font-bold text-primary mb-14">
+      <h2 className="text-2xl lg:text-3xl text-center font-bold text-primary mb-8 md:mb-14">
         Reviews
       </h2>
 

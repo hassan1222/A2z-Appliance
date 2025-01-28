@@ -89,23 +89,6 @@ export default function page() {
         </div>
         <div className="mt-8">
           <h2 className="text-xl font-medium text-primary my-4">
-            Frequently Asked Questions
-          </h2>
-          <h3 className="text-xl font-medium text-primary">
-            How do I know if my oven’s heating element is broken?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-            If your oven is not reaching the desired temperature or cooking unevenly, it’s a sign that the heating element may need replacement. We can quickly identify and fix the problem!
-          </p>
-          <h3 className="text-xl font-medium text-primary">
-            Are gas stove repairs safe to do myself?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-            Gas appliances require special care. Always hire a professional—our team is trained to handle gas safely and efficiently.
-          </p>
-        </div>
-        <div className="mt-8">
-          <h2 className="text-xl font-medium text-primary my-4">
             Ready to Cook Again? Schedule Your Range/Oven Repair!
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed">

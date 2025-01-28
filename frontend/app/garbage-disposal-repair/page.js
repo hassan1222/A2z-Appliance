@@ -1,6 +1,9 @@
 import React from 'react'
 import HeroSec from '@/components/common/HeroSec'
 import ServiceContent from '@/components/common/ServiceContent'
+import FAQ from '@/components/common/FAQ';
+import ReviewSection from '@/components/common/ReviewSection';
+import faqData from '../../faqs/faqData' 
 
 export default function page() {
 
@@ -89,23 +92,6 @@ export default function page() {
         </div>
         <div className="mt-8">
           <h2 className="text-xl font-medium text-primary my-4">
-          Frequently Asked Questions
-          </h2>
-          <h3 className="text-xl font-medium text-primary ">
-          How can I prevent frequent clogs in my garbage disposal?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-          Avoid putting large food scraps, grease, or fibrous materials (like celery) down the disposal. Always run cold water while using it to flush debris properly.
-          </p>
-          <h3 className="text-xl font-medium text-primary ">
-          When should I replace my garbage disposal instead of repairing it?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-          If your disposal is more than 8–10 years old, has extensive internal damage, or frequently malfunctions, it may be more cost-effective to replace it.
-          </p>
-        </div>
-        <div className="mt-8">
-          <h2 className="text-xl font-medium text-primary my-4">
           Stop the Leak—Schedule Garbage Disposal Repair Today!
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed my-2">
@@ -118,11 +104,14 @@ export default function page() {
       </>
     ),};
   
+    const reviewIndices = [205, 8];
 
   return (
     <div>
       <HeroSec imageUrl="/home/disposal.svg" title="Garbage Disposal Repair Services" subtitle="We Fix all Brands, From A to Z!"/>
       <ServiceContent {...data}/>
+      <ReviewSection reviewIndices={reviewIndices} />
+      <FAQ faqData={faqData.garbageDisposalRepair} />
     </div>
   )
 }

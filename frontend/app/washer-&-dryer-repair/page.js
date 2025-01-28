@@ -1,6 +1,9 @@
 import React from "react";
 import HeroSec from "@/components/common/HeroSec";
 import ServiceContent from "@/components/common/ServiceContent";
+import ReviewSection from "@/components/common/ReviewSection";
+import FAQ from "@/components/common/FAQ";
+import faqData from '../../faqs/faqData' 
 
 export default function page() {
   const data = {
@@ -94,23 +97,6 @@ export default function page() {
         </div>
         <div className="mt-8">
           <h2 className="text-xl font-medium text-primary my-4">
-          Frequently Asked Questions
-          </h2>
-          <h3 className="text-xl font-medium text-primary ">
-          How often should I clean my dryer lint filter?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-          Every load! A clean filter improves drying efficiency and reduces the risk of fires.
-          </p>
-          <h3 className="text-xl font-medium text-primary ">
-          Is it better to repair or replace a broken washer/dryer?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-          In most cases, repairs are much cheaper than replacing your appliance. Call us, and we’ll help you decide based on the issue.
-          </p>
-        </div>
-        <div className="mt-8">
-          <h2 className="text-xl font-medium text-primary my-4">
           Need Fast Washer or Dryer Repair?
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed my-2">
@@ -125,6 +111,8 @@ export default function page() {
     ),
   };
 
+  const reviewIndices = [8, 10];
+
   return (
     <div>
       <HeroSec
@@ -133,6 +121,8 @@ export default function page() {
         subtitle="We Fix all Brands, From A to Z!"
       />
       <ServiceContent {...data} />
+      <ReviewSection reviewIndices={reviewIndices} />
+      <FAQ faqData={faqData.washerAndDryerRepair} />
     </div>
   );
 }
