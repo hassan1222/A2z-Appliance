@@ -108,23 +108,6 @@ export default function page() {
         </div>
         <div className="mt-8">
           <h2 className="text-xl font-medium text-primary my-4">
-            Frequently Asked Questions
-          </h2>
-          <h3 className="text-xl font-medium text-primary">
-            How often should I service high-end appliances?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-            We recommend scheduling maintenance at least once a year to keep your luxury appliances running smoothly and extend their lifespan.
-          </p>
-          <h3 className="text-xl font-medium text-primary">
-            Do you offer maintenance plans for luxury brands?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-            Yes, we provide customized maintenance plans specifically designed for high-end American and European appliances.
-          </p>
-        </div>
-        <div className="mt-8">
-          <h2 className="text-xl font-medium text-primary my-4">
             Ready to Fix Your Luxury Appliance? Book Now
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed">
@@ -137,7 +120,7 @@ export default function page() {
   const reviewIndices = [12, 19];
   return (
     <div>
-      <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="We Fix all Brands, From A to Z!" />
+      <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="High-end appliance repair" />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.highEndAppliances} />

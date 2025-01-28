@@ -135,7 +135,7 @@ export default function page() {
       <HeroSec
         imageUrl="/home/heating.svg"
         title="Expert HVAC Repair Services | A2Z Heating & Cooling Pros"
-        subtitle="We Fix all Brands, From A to Z!"
+        subtitle="Heating and air conditioning repair"
       />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />

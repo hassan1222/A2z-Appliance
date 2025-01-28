@@ -10,7 +10,7 @@ import Reviews from "@/components/home/Reviews"
 export default function Home() {
   return (
     <div>
-      <HeroSec imageUrl="/home/homeHero.svg" title="Same Day Appliance Repair with Warranty" subtitle="We Fix all Brands, From A to Z!"/>
+      <HeroSec imageUrl="/home/homeHero.svg" title="Same Day Appliance Repair with Warranty" subtitle="Appliance repair"/>
       <AboutUs/>
       <Services/>
       <Marquees/>

@@ -17,7 +17,7 @@ const HeroSec = ({ imageUrl, title, subtitle }) => {
       <div className="w-full h-[52vh] sm:h-[90vh]">
         <Image
           src={imageSrc}
-          alt="Hero Image"
+          alt={subtitle}
           fill
           priority={true}
           quality={75}

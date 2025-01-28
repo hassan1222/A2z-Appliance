@@ -79,7 +79,7 @@ export default function AboutUs() {
             src="/home/about.svg"
             height={500}
             width={500}
-            alt="Technicians"
+            alt="Appliance repair"
             priority={true} 
             quality={75}
             className="md:absolute md:left-1/3 md:bottom-1/4 z-10 w-3/5 2xl:w-[42%] object-cover   mx-auto"

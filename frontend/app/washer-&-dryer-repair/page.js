@@ -118,7 +118,7 @@ export default function page() {
       <HeroSec
         imageUrl="/home/washer.svg"
         title="Quick Washer & Dryer Repair | A2Z Appliance Service"
-        subtitle="We Fix all Brands, From A to Z!"
+        subtitle="Washer and dryer repair"
       />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />

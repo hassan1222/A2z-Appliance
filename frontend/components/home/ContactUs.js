@@ -100,7 +100,7 @@ const ContactForm = () => {
           <div className="flex justify-center">
             <Image
               src="/home/contact.svg"
-              alt="Contact"
+              alt="Appliance repair"
               width={350}
               height={350}
               className="lg:absolute lg:bottom-0 lg:left-[30%] lg:-translate-x-1/4 object-cover"
