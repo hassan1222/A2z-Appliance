@@ -7,7 +7,7 @@ import faqData from '../../faqs/faqData'
 
 export default function page() {
   const data = {
-    title: "Gas/Electric Ranges and Wall Ovens Repair Services",
+    title: "Expert Gas & Electric Range and Wall Oven Repair",
     description: (
       <>
         <p className="text-gray-700 text-lg leading-relaxed">
@@ -103,7 +103,7 @@ export default function page() {
 
   return (
     <div>
-      <HeroSec imageUrl="/home/electric.svg" title="Gas/Electric Ranges and Wall Ovens Repair Services" subtitle="We Fix all Brands, From A to Z!" />
+      <HeroSec imageUrl="/home/electric.svg" title="Range & Wall Oven Repair | Proudly Serving VA, MD & DC" subtitle="We Fix all Brands, From A to Z!" />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.refrigeratorRepair} />

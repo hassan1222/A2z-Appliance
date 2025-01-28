@@ -7,7 +7,7 @@ import faqData from '../../faqs/faqData'
 
 export default function page() {
   const data = {
-    title: "Refrigerator Repair Services",
+    title: "Serving VA, MD & DC with Honest, Reliable Fridge Repair Service!",
     description: (
       <>
         <p className="text-gray-700 text-lg leading-relaxed">
@@ -131,7 +131,7 @@ export default function page() {
   const reviewIndices = [1, 2];
   return (
     <div>
-      <HeroSec imageUrl="/home/frizer.svg" title="Refrigerator Repair Service" subtitle="We Fix all Brands, From A to Z!" />
+      <HeroSec imageUrl="/home/frizer.svg" title="Fast Refrigerator Repair Service | A2Z Appliance Experts" subtitle="We Fix all Brands, From A to Z!" />
       <ServiceContent {...data} />
       <ReviewSection reviewIndices={reviewIndices} />
       <FAQ faqData={faqData.refrigeratorRepair} />
