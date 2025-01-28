@@ -36,7 +36,7 @@ export default function page() {
           <ul className="space-y-4 list-disc ml-10 ">
             <li className="text-gray-700 text-base leading-relaxed">
               <strong>AC Not Cooling or Furnace Not Heating:</strong> Your home
-              deserves the right temperature all year round
+              deserves the right temperature all year round.
             </li>
             <li className="text-gray-700 text-base leading-relaxed">
               <strong>Strange Odors or Noises:</strong> If your HVAC smells
