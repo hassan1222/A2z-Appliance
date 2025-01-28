@@ -4,6 +4,7 @@ import ServiceContent from '@/components/common/ServiceContent';
 import ReviewSection from '@/components/common/ReviewSection';
 import FAQ from '@/components/common/FAQ';
 import faqData from '../../faqs/faqData'
+import Reviews from '@/components/home/Reviews';
 
 export default function page() {
   const data = {
@@ -99,13 +100,51 @@ export default function page() {
     )
   };
 
+  const reviews = [
+    {
+      id: 1,
+      description: "Great follow up before the appointment and detailed explanation of charges",
+    name: "Satish K.",
+    location: "Reston, VA",
+      rating: 5.0
+    },{
+    id: 2,
+    description: "Repairs are always more expensive than we expect or want them to be. That said, the work was done efficiently, the technicians were friendly and quite knowledgeable, and now my oven is working fine again. So, yes, it was more money than I wanted to spend, but the job was done quickly and right -- would have cost a lot more if I had had to replace the stove.",
+    name: "Janice R.",
+    location: "Washington, DC",
+      rating: 5.0
+    },
+    {
+      id: 3,
+      description: "One appliance was not able to be repaired but, they cleaned the vent for the new appliance to come later. I asked about another fixture I needed. They promptly checked for the model number called it in and placed the order. They came back the next week and installed it. Very pleased with the work and now I have a new stove top. Thanks.",
+    name: "Norma H.",
+    location: "Washington, DC",
+      rating: 5.0
+    },
+    {
+      id: 4,
+      description: "This is a wonderful service, prompt, courteous and neat!!",
+    name: "Madeline R.",
+    location: "Washington, DC",
+      rating: 5.0
+    },
+    {
+      id: 5,
+      description: "The work was done on time and professionally.",
+    name: "Marcus T.",
+    location: "Washington, DC",
+      rating: 5.0
+    },
+  ];
+
   const reviewIndices = [9, 10];  
 
   return (
     <div>
       <HeroSec imageUrl="/home/electric.svg" title="Gas/Electric Ranges and Wall Ovens Repair Services" subtitle="Gas range repair" />
       <ServiceContent {...data} />
-      <ReviewSection reviewIndices={reviewIndices} />
+      {/* <ReviewSection reviewIndices={reviewIndices} /> */}
+      <Reviews reviews={reviews}/>
       <FAQ faqData={faqData.ovenRepair} />
     </div>
   );

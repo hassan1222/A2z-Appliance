@@ -4,8 +4,11 @@ import ServiceContent from "@/components/common/ServiceContent";
 import FAQ from "@/components/common/FAQ";
 import ReviewSection from "@/components/common/ReviewSection";
 import faqData from "../../faqs/faqData";
+import Reviews from "@/components/home/Reviews";
+
 
 export default function page() {
+
   const data = {
     title: "Expert HVAC Repair Services for VA, MD & DC Homes",
     description: (
@@ -129,6 +132,44 @@ export default function page() {
       </>
     ),
   };
+
+  const reviews = [
+    {
+      id: 1,
+      description: "Service Magic did terrific job setting us up with this vendor. A2Z arrived early, did a good job, at a very reasonable rate. The problem was fixed much more quickly than i expected.",
+    name: "David G.",
+    location: "Fairfax, VA",
+      rating: 5.0
+    },{
+    id: 2,
+    description: "The technician was great. Explained what he was doing and why. The cost was stated up front and the technicians personality was awesome. I would recommend this company to my family and friends.",
+    name: "Kevin B.",
+    location: "Alexandria, VA",
+      rating: 5.0
+    },
+    {
+      id: 3,
+      description: "A2Z came directly in and diagnosed the problem and fixed it. A2Z stayed technician conducted himself in a professional manner during his visit to fix my appliance.",
+    name: "Carol N.",
+    location: "Washington, DC",
+      rating: 5.0
+    },
+    {
+      id: 4,
+      description: "Mr Quraish and his colleague did a great job. They called to confirm their appointment, were on-time, quickly identified the problem and quickly repaired the problem. They were very professional and very clean during their visit. I will use their services again and would recommend them to my friends.",
+    name: "James T.",
+    location: "Alexandria, VA",
+      rating: 5.0
+    },
+    {
+      id: 5,
+      description: "I am a building engineer and deal with contractors everyday and I can tell you with out a doubt that he is very professional and he understands great service and knows his trade very well. Thanks",
+    name: "Barry D.",
+    location: "Woodbridge, VA",
+      rating: 5.0
+    },
+  ];
+
   const reviewIndices = [8, 10];
   return (
     <div>
@@ -138,7 +179,8 @@ export default function page() {
         subtitle="Heating and air conditioning repair"
       />
       <ServiceContent {...data} />
-      <ReviewSection reviewIndices={reviewIndices} />
+      {/* <ReviewSection reviewIndices={reviewIndices} /> */}
+      <Reviews reviews={reviews}/>
       <FAQ faqData={faqData.HVAC} />
     </div>
   );

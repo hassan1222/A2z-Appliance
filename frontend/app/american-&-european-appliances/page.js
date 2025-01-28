@@ -4,6 +4,7 @@ import ServiceContent from '@/components/common/ServiceContent';
 import faqData from '../../faqs/faqData'
 import FAQ from '@/components/common/FAQ';
 import ReviewSection from '@/components/common/ReviewSection';
+import Reviews from '@/components/home/Reviews';
 
 export default function page() {
   const data = {
@@ -117,13 +118,51 @@ export default function page() {
       </>
     ),
   };
+
+  const reviews = [
+    {
+      id: 1,
+      description: "Fast, Courteous. and Reliable. Repairman called right away after selecting appointment. Responsive to email. Availability on a weekend which I was glad to have had since I didn't want to miss a day a work. Repairman diagnosed, made some recommendations and replaced my ice maker within 30 minutes. Highly recommend. Fast and reliable.",
+    name: "Paul P.",
+    location: "Washington, DC",
+      rating: 5.0
+    },{
+    id: 2,
+    description: "Quarish brought a plumber with him to repair our ice-maker. They were prompt, swift, knowledgeable, friendly and extremely professional. I will not only hire them again, I will recommend them to my real estate clients!",
+    name :"Janet V.",
+    location: "Vienna, VA",
+      rating: 5.0
+    },
+    {
+      id: 3,
+      description: "They responded quickly and replaced my icemaker. Unfortunately they had to return to replace an additional part to complete the job. The repair was fairly expensive, but it was completed satisfactory.",
+      name: "Mitch M.",
+    location: "Burke, VA",
+      rating: 5.0
+    },
+    {
+      id: 4,
+      description: "Prompt same day service to my broken ice maker. The two man team addressed the issues, thoroughly explained the issue and repaired.",
+    name: "Doug M.",
+    location: "Vienna, VA",
+      rating: 5.0
+    },
+    {
+      id: 5,
+      description: "Very professional excellent choice for landlords with repair needs on appliances old and new.",
+    name: "Queen A.",
+    location: "Washington, DC",
+      rating: 5.0
+    },
+  ];
   const reviewIndices = [12, 19];
   return (
     <div>
 
       <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="High-end appliance repair" />
       <ServiceContent {...data} />
-      <ReviewSection reviewIndices={reviewIndices} />
+      {/* <ReviewSection reviewIndices={reviewIndices} /> */}
+      <Reviews reviews={reviews}/>
       <FAQ faqData={faqData.highEndAppliances} />
     </div>
   );
