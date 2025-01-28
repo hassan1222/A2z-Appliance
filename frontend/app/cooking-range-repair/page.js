@@ -116,7 +116,7 @@ export default function page() {
     )
   };
 
-  const reviewIndices = [95, 96];  
+  const reviewIndices = [9, 10];  
 
   return (
     <div>

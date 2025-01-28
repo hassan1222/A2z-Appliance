@@ -128,7 +128,7 @@ export default function page() {
     ),
   };
 
-  const reviewIndices = [0, 1];
+  const reviewIndices = [1, 2];
   return (
     <div>
       <HeroSec imageUrl="/home/frizer.svg" title="Refrigerator Repair Service" subtitle="We Fix all Brands, From A to Z!" />

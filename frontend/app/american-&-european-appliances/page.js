@@ -134,7 +134,7 @@ export default function page() {
       </>
     ),
   };
-  const reviewIndices = [95, 96];
+  const reviewIndices = [12, 19];
   return (
     <div>
       <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="We Fix all Brands, From A to Z!" />
