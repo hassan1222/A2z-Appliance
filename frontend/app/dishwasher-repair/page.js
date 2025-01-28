@@ -1,6 +1,9 @@
 import React from 'react'
 import HeroSec from '@/components/common/HeroSec'
 import ServiceContent from '@/components/common/ServiceContent'
+import FAQ from '@/components/common/FAQ';
+import ReviewSection from '@/components/common/ReviewSection';
+import faqData from '../../faqs/faqData' 
 
 export default function page() {
 
@@ -86,23 +89,6 @@ export default function page() {
         </div>
         <div className="mt-8">
           <h2 className="text-xl font-medium text-primary my-4">
-          Frequently Asked Questions
-          </h2>
-          <h3 className="text-xl font-medium text-primary ">
-          How often should I clean my dishwasher filter?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-          You should clean the filter at least once a month to prevent clogs and maintain optimal performance.
-          </p>
-          <h3 className="text-xl font-medium text-primary ">
-          Are replacement parts covered by warranty?
-          </h3>
-          <p className="text-gray-700 text-lg leading-relaxed my-2">
-          Yes, all replacement parts and our repair work are covered by warranty for your peace of mind.
-          </p>
-        </div>
-        <div className="mt-8">
-          <h2 className="text-xl font-medium text-primary my-4">
           Revive Your Dishwasher Today—Contact Us Now for a Quick Fix!
           </h2>
           <p className="text-gray-700 text-lg leading-relaxed my-2">
@@ -113,11 +99,13 @@ export default function page() {
     ),
   };
   
-
+  const reviewIndices = [205, 206];
   return (
     <div>
       <HeroSec imageUrl="/home/dishwasher.svg" title="Dishwasher Repair Service Done Right | Powered by A2Z" subtitle="We Fix all Brands, From A to Z!"/>
       <ServiceContent {...data}/>
+      <ReviewSection reviewIndices={reviewIndices} />
+      <FAQ faqData={faqData.dishwashersRepair} />
     </div>
   )
 }
