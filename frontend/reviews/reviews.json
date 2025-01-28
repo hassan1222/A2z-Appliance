@@ -1,1991 +1,1964 @@
 [
   {
-    "id": 1,
-    "text": "Took the time to talk through the problem and resolve it.",
-    "name": "Christina B.",
-    "date": "6/14/2017",
-    "location": "Rockville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 2,
-    "text": "Very professional excellent choice for landlords with repair needs on appliances old and new.",
-    "name": "Queen A.",
-    "date": "9/29/2016",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 3,
-    "text": "good job not great",
-    "name": "Darryl R.",
-    "date": "9/4/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 4,
-    "text": "Extremely prompt and showed up when they said. Kept me informed of what was going on. I am an absentee landlord. Told me that they would email me a receipt. I've not received it yet, work was done yesterday late afternoon. It was determined that the refrig. was not repairable and I was told I needed to buy a new one. A photo of the situation was sent to me. I had a little difficulty with understanding the phone conversations due to accents. Thought the service charge was very reasonable.",
-    "name": "Carol B.",
-    "date": "8/8/2015",
-    "location": "Herndon, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 5,
-    "text": "Did a good job. Came back to double check the repair and did not charge extra.",
-    "name": "John D.",
-    "date": "7/19/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 6,
-    "text": "I placed the service request and they were very quick to respond, went to site as they stated, and kept me well informed during the entire project. Unfortunately, it is a day later and I am still waiting the invoice for the paid receipt and written description for the work performed.",
-    "name": "Bruce B.",
-    "date": "7/15/2015",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 7,
-    "text": "Came the same day and changed the faulty heating coil in my dryer. Worked quickly and efficiently.",
-    "name": "Elizabeth D.",
-    "date": "7/9/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 8,
-    "text": "Charles and Q came out and replaced my disposal in record time. i",
-    "name": "Stephine A.",
-    "date": "7/4/2015",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 9,
-    "text": "Fast, Courteous. and Reliable. Repairman called right away after selecting appointment. Responsive to email. Availability on a weekend which I was glad to have had since I didn't want to miss a day a work. Repairman diagnosed, made some recommendations and replaced my ice maker within 30 minutes. Highly recommend. Fast and reliable.",
-    "name": "Paul P.",
-    "date": "6/1/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 10,
-    "text": "Great follow up before the appointment and detailed explanation of charges",
-    "name": "Satish K.",
-    "date": "5/26/2015",
-    "location": "Reston, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 11,
-    "text": "They came right in and fixed the problem, they replaced the parts that needed to be replaced. They were very professional and very courteous. Qucik response would use them again.",
-    "name": "Linda L.",
-    "date": "5/19/2015",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 12,
-    "text": "A2Z Appliance quickly returned my call, set up a meeting for the next morning and was right on time. The service technician was courteous, answering questions I had, and was very professional.",
-    "name": "Christie G.",
-    "date": "5/15/2015",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 13,
-    "text": "This is a wonderful service, prompt, courteous and neat!!",
-    "name": "Madeline R.",
-    "date": "4/13/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 14,
-    "text": "The work was done on time and professionally.",
-    "name": "Marcus T.",
-    "date": "2/27/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 15,
-    "text": "No problem with the technician or the service for my convection microwave. The cost to repair was high but the repair was necessary. I did appreciate that the tech came the next day and had the necessary part on his truck -- did not have to wait for a parts order as had been the case with other companies in the past.",
-    "name": "Cheryl S.",
-    "date": "2/26/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 16,
-    "text": "They were vary courteous and were there very late to finish the work and educated us as well",
-    "name": "Erwin L.",
-    "date": "2/20/2015",
-    "location": "Clifton, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 17,
-    "text": "Was not entirely clear on the price at the beginning but they did great work and pleased with the results!",
-    "name": "Chris B.",
-    "date": "2/13/2015",
-    "location": "Mc Lean, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 18,
-    "text": "I don't give 5 stars but their service was good. They called me right away and scheduled a repairperson to be at my house the same day. He arrived as scheduled and repaired my washer. I am not sure how much a repair like this would normally cost but I recommend A2Z Appliance Repair and will call them again when I need this type of service.",
-    "name": "Barbara M.",
-    "date": "2/12/2015",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 19,
-    "text": "Repairs are always more expensive than we expect or want them to be. That said, the work was done efficiently, the technicians were friendly and quite knowledgeable, and now my oven is working fine again. So, yes, it was more money than I wanted to spend, but the job was done quickly and right -- would have cost a lot more if I had had to replace the stove.",
-    "name": "Janice R.",
-    "date": "1/26/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 20,
-    "text": "A2Z reached out to me while I was researching pros on the Home Advisor site. They were willing to come out the same day within 2 hours of the call. We agreed on the next day. They were on time, addressed the problem and were very courteous, professional and provided good information to me regarding the issue being addressed. They were a little pricey however, and I think charged me a little more than probably what the service cost. However, I am very satisfied with the work and being that they were able to come out promptly and address the problem is worth me paying a little bit more. I highly recommend.",
-    "name": "Roland M.",
-    "date": "1/9/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 21,
-    "text": "He came om a Sunday to repair a refrigerator that was above 50 degrees F.",
-    "name": "Victor H.",
-    "date": "1/7/2015",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 22,
-    "text": "Prompt professional services on extremely short notice. Would call them again.",
-    "name": "David J.",
-    "date": "1/5/2015",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 23,
-    "text": "Exceptionally professional work, prompt even on a holiday.",
-    "name": "Missy L.",
-    "date": "1/5/2015",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 24,
-    "text": "Very nice, very professional.",
-    "name": "Elizabeth C.",
-    "date": "12/24/2014",
-    "location": "Clifton, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 25,
-    "text": "Responded quickly and scheduled for following day. Discovered a more serious problem than the one I called about. Performed work quickly and thoroughly. Pleased with result.",
-    "name": "Francine P.",
-    "date": "12/16/2014",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 26,
-    "text": "They were very responsive, helpful, and timely. I have used them a few times and have found them to be very candid about the scope of the needed repair vs replacement.",
-    "name": "Aj C.",
-    "date": "12/14/2014",
-    "location": "Mclean, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 27,
-    "text": "they were great came in took care of buisness and was gone in mins",
-    "name": "Doris B.",
-    "date": "11/24/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 28,
-    "text": "I had a dishwasher that was not functioning properly and needed to be examined. Not a big job, but my experience with A2Z was great. A2Z called me immediately after I submitted my request. The booking agent was friendly and courteous. The booking agent was was also very communicative about where the technician was and what time they would be by home. The Repair Technician (Farid), was also very professional and courteous. Farid did not push a repair on me, rather he walked me through the estimated cost for the two parts and the labor and we agreed that given the age of the machine it was probably not cost effective to repair the machine. The cost for the service call was very reasonable.",
-    "name": "Bennett G.",
-    "date": "11/5/2014",
-    "location": "Bethesda, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 29,
-    "text": "This entire interaction was pleasant and effective. The booking agent was professional and helpful re service timing. Her sympathy for the problem was appreciated. The service technician was on time, called before arriving and efficient. Costs seem to be a floating notion, but we agreed on what seemed to me to be a reasonable price.",
-    "name": "Lynn C.",
-    "date": "11/4/2014",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 30,
-    "text": "Que called immediately and got my refrigerator up and running ASAP!",
-    "name": "Jeannie C.",
-    "date": "11/4/2014",
-    "location": "Reston, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 31,
-    "text": "They called right away, and fixed my unit right away",
-    "name": "Tracy S.",
-    "date": "10/29/2014",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 32,
-    "text": "Very pleased with the work.",
-    "name": "Alex S.",
-    "date": "10/23/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 33,
-    "text": "Fast service, got the job done, good communication",
-    "name": "Bill M.",
-    "date": "10/22/2014",
-    "location": "Reston, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 34,
-    "text": "Very good experience . Would use again for my repairs.",
-    "name": "James P.",
-    "date": "10/19/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 35,
-    "text": "They did a great job!",
-    "name": "Chris J.",
-    "date": "10/7/2014",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 36,
-    "text": "They were very professional. They will be the one and only company that I will use in the future. Luis",
-    "name": "Luis R.",
-    "date": "10/6/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 37,
-    "text": "I would say that HomeAdvisor is hands-down better than Angie's List",
-    "name": "Warner B.",
-    "date": "10/1/2014",
-    "location": "Burke, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 38,
-    "text": "my problem involved leaking water and they were very responsive, showing up within a couple hours on a Sunday.",
-    "name": "Aj C.",
-    "date": "9/29/2014",
-    "location": "Mclean, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 39,
-    "text": "did a quick job, fair price, and got repair in a timely manor.",
-    "name": "Stephanie M.",
-    "date": "9/18/2014",
-    "location": "Centreville, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 40,
-    "text": "Seemed expensive for what they did, but they got it fixed and quickly.",
-    "name": "Kevin/adrienne E.",
-    "date": "9/18/2014",
-    "location": "Centreville, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 41,
-    "text": "Very fast, completed the next day and they did a great job!",
-    "name": "Jodi L.",
-    "date": "9/15/2014",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 42,
-    "text": "Responded quickly. Called in advance to say when they would arrive. Identified the problem, had the parts with them and fixed it right away. Cleaned up when work was done.",
-    "name": "Beth T.",
-    "date": "9/9/2014",
-    "location": "Clifton, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 43,
-    "text": "Just need to work on scheduling. Fridge is running great.",
-    "name": "Audra S.",
-    "date": "9/5/2014",
-    "location": "Manassas, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 44,
-    "text": "They responded the very next morning, and were very courteous and professional. The price for repairing the icemaker in my refrigerator ($254.00) was pretty high, but they did excellent work.",
-    "name": "Douglas H.",
-    "date": "8/15/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 45,
-    "text": "Explanation for problem appeared to be rational. Rather quick response when contracted.",
-    "name": "Jim L.",
-    "date": "8/15/2014",
-    "location": "Reston, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 46,
-    "text": "No high level selling. Told me problem, life expectancy of appliance and cost. Liked style",
-    "name": "Ian H.",
-    "date": "8/15/2014",
-    "location": "Oakton, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 47,
-    "text": "Prompt and professional! Did what he said he was going to do!",
-    "name": "Cornel H.",
-    "date": "8/12/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 48,
-    "text": "Great service.",
-    "name": "Richard T.",
-    "date": "8/12/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 49,
-    "text": "Explained the problem, fixed the problem and clean the area when finish. Presented a Pleasant attitude in knowing and caring about his job.",
-    "name": "Lillian C.",
-    "date": "8/11/2014",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 50,
-    "text": "There was a flat rate for the repairs that did not specify the cost of parts or labor. I was told by the repairman that this was their standard and that all the work was guaranteed. The technician was polite and friendly and competent.",
-    "name": "Mary S.",
-    "date": "8/11/2014",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 51,
-    "text": "Excellent same day service. Received a call within minutes of placing the request in Home Advisor. Office manager provided excellent customer service. Overall a very pleasant experience.",
-    "name": "Juan R.",
-    "date": "8/10/2014",
-    "location": "Centreville, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 52,
-    "text": "Repaired problem fast. Showed up late.",
-    "name": "Tom K.",
-    "date": "7/25/2014",
-    "location": "Fairfax Station, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 53,
-    "text": "Carefully explained what was involved in each repair and the price before proceeding. Great job and done neatly.",
-    "name": "Sherry D.",
-    "date": "7/19/2014",
-    "location": "Centreville, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 54,
-    "text": "They were quick to respond and honest.",
-    "name": "D D.",
-    "date": "7/18/2014",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 55,
-    "text": "Returned my call same day with appointment in under one hour. Excellent service. Highly recommend.",
-    "name": "Alice C.",
-    "date": "7/8/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 56,
-    "text": "Quite happy with the experience. Super prompt call from Pat to set up an appointment and excellent delivery of service. Technicians were timely, professional and courteous. Problem needed a second visit to bring another part, but we were not charged a second labor fee. Excellent value!",
-    "name": "Justina F.",
-    "date": "6/13/2014",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 57,
-    "text": "nothing",
-    "name": "Anne U.",
-    "date": "6/9/2014",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 58,
-    "text": "Very happy with the service, timeliness, and price. They responded to my request (almost immediately) and was at my house for repairs at the time agreed upon. They even called 15 min prior to let me know they were on the way. Once one site, they went straight to works, had all the knowledge and parts to repair my LG washer within about one hour. Very happy with the service.",
-    "name": "David L.",
-    "date": "6/5/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 59,
-    "text": "The technician was knowledgeable and pleasant. He gave advice about what else I could do to make my dryer more efficient and last longer. He was polite and pleasant and I felt comfortable having him in the house. I thought the cost was high but I am on a very low budget and everything seems expensive to me!",
-    "name": "Joan L.",
-    "date": "5/19/2014",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 60,
-    "text": "They were professional, responded quickly, and did a great job!",
-    "name": "Kristin C.",
-    "date": "5/13/2014",
-    "location": "Centreville, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 61,
-    "text": "Very prompt, very courteous, knowledgable, friendly and fast.",
-    "name": "Daniel B.",
-    "date": "5/7/2014",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 62,
-    "text": "Technicians were extremely courteous and knowledgeable. They diagnosed my refrigerator problem right away, ordered the part, and had my refrigerator fixed in 48 hours. Would definitely do business with A2Z Appliances again!",
-    "name": "Nick O.",
-    "date": "4/16/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 63,
-    "text": "Responded to my Home Advisor request almost instantaneously. Had used them before and was very satisfied with their service. Came out the next day. Had two problems: fixed one; other needed part, still waiting for callback re: price. Very pleasant, knowledgeable and offered detailed explanation of problem and how to prevent it in the future. Cost was fair and reasonable, neither expensive nor inexpensive.",
-    "name": "Michael D.",
-    "date": "4/14/2014",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 64,
-    "text": "One appliance was not able to be repaired but, they cleaned the vent for the new appliance to come later. I asked about another fixture I needed. They promptly checked for the model number called it in and placed the order. They came back the next week and installed it. Very pleased with the work and now I have a new stove top. Thanks.",
-    "name": "Norma H.",
-    "date": "3/28/2014",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 65,
-    "text": "excellent and very timely service",
-    "name": "Brian T.",
-    "date": "3/17/2014",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 66,
-    "text": "Minor mixup, but they came on time and did an excellent job for the price",
-    "name": "Chris P.",
-    "date": "3/16/2014",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 67,
-    "text": "Did a great job will call again.",
-    "name": "Michael G.",
-    "date": "3/12/2014",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 68,
-    "text": "Professional and courteous",
-    "name": "Brittina S.",
-    "date": "2/21/2014",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 69,
-    "text": "I needed service in a hurry and was emailed 3 referrals. A2Z called me within a minute of the time I received the referrals. The other 2 had slightly higher ratings so I wanted to check them as well and I told A2Z that I would call back. I tried to contact them; one's voicemail was full and the other didn't answer. I called A2Z again, was given a specific 2-hour window, and, a short time later, they let me know they could come even earlier. I had fully satisfactory, courteous service within 90 minutes of my call and received a significant discount on the washer part I needed. Great job!",
-    "name": "Rogena K.",
-    "date": "2/2/2014",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 70,
-    "text": "Great work",
-    "name": "Ben D.",
-    "date": "1/30/2014",
-    "location": "Lorton, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 71,
-    "text": "My freezer kept frosting up. They came out the same day and fixed it in about 45 minutes and it's been fine ever since!",
-    "name": "Mary S.",
-    "date": "1/12/2014",
-    "location": "Springfield, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 72,
-    "text": "We replaced the agitator dogs on are washer because the clothes mover moved in both directions. But our machine still did not spin. About a minute after we used Home adviser, A2Z called and set up an appointment the next day. They were courteous and they knew exactly our problem and fixed it in ten minutes. They repla ced the transmission coupling. I will call them in the future for all my appliance needs. Thank you so much for having this service!",
-    "name": "Lynda H.",
-    "date": "1/9/2014",
-    "location": "Vienna, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 73,
-    "text": "The the response back from HomeAdvisor was within minutes. The job was done the next morning. The repairman was on time. He was very cordial and professional. Diagnosed the problem within minutes. The part was available. The service however was too pricey. The service entailed removing 2 screws, hooking up the part and out the door in less than 15 minutes. The actual part from the Manufacturer is $125. Total cost of service was $339; therefore labor for 15 minute job was $214...?",
-    "name": "Adrian A.",
-    "date": "12/20/2013",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 74,
-    "text": "Quarish brought a plumber with him to repair our ice-maker. They were prompt, swift, knowledgeable, friendly and extremely professional. I will not only hire them again, I will recommend them to my real estate clients!",
-    "name": "Janet V.",
-    "date": "12/19/2013",
-    "location": "Vienna, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 75,
-    "text": "Prompt, friendly service.",
-    "name": "Angela D.",
-    "date": "12/9/2013",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 76,
-    "text": "I used HomeAdvisor at 1230 and by 115 I had an appointment for the same day. Farid was courteous and explained the problem to me in Layman's terms so I could explain it all to my husband. Was the price high? Didn't really take that into account, just wanted my dishwasher back!!! I would recommend them to my friends and will call them again for my repairs.",
-    "name": "Sherry O.",
-    "date": "11/6/2013",
-    "location": "Manassas, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 77,
-    "text": "He was timely, efficient and reasonable.",
-    "name": "Alana C.",
-    "date": "10/31/2013",
-    "location": "Annandale, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 78,
-    "text": "the service was done well and in a timely manner.",
-    "name": "Fred B.",
-    "date": "10/13/2013",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 79,
-    "text": "The technician was very helpful explaining things about why my washer wasnt working. He arrived in a timely fashion and was very thorough and courteous. I would use this company again and recommend them with confidence.",
-    "name": "Kim H.",
-    "date": "10/3/2013",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 80,
-    "text": "They responded quickly and replaced my icemaker. Unfortunately they had to return to replace an additional part to complete the job. The repair was fairly expensive, but it was completed satisfactory.",
-    "name": "Mitch M.",
-    "date": "9/5/2013",
-    "location": "Burke, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 81,
-    "text": "Called me when they were on there way to my apartment and waited for me to arrive as I was caught in traffic. diagnosed the problem right away and proceded to repair the dishwasher in record time. Worked efficiently and cleaned up afterwards.",
-    "name": "Fernand E.",
-    "date": "9/5/2013",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 82,
-    "text": "Make sure you negotiate the price. I did not and my wife yelled at me for paying too much.",
-    "name": "Jason F.",
-    "date": "8/20/2013",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 83,
-    "text": "I spoke to Pat ,she was awesome. She was very pleasant and flexible in co- ordinating the repair. I don't know if what I was charged is the normal fees, but time will tell about the quality of work. The Technician that was scheduled to repair was also, very pleasant and informative about the appliance that needed to be repaired.",
-    "name": "Vj M.",
-    "date": "8/12/2013",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 84,
-    "text": "The repairman from A2Z was prompt and courteous and diagnosed the problem quickly. He offered a solution at a reasonable cost and fixed my washer on the spot. An earlier technician who had also offered a quote said it was a different and far more expensive issue. It turned out that A2Z was not only correct, but they saved me a great deal of money. My washer is running better than ever, and I couldn't be more pleased.",
-    "name": "Peter D.",
-    "date": "8/1/2013",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.5
-  },
-  {
-    "id": 85,
-    "text": "The technician was punctual, courteous and was able to diagnose the problem within 5 minutes. He was very efficient, and answered all my questions. I would highly recommend this company for their ethical business practices. I am recommending them to my friends and will use them again myself.",
-    "name": "Kevin L.",
-    "date": "7/29/2013",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 86,
-    "text": "A2Z was great! They called me within minutes of me completing the quote request. I hired them for the work, they were in time fir the appointment and fixed my refrigerator right way. I would use them again.",
-    "name": "Chiquita E.",
-    "date": "7/28/2013",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 87,
-    "text": "Promptly returned my request for quote. Had technician in my area on same day. Arrived when scheduled; diagnosed problem quickly; had parts on hand; completed the work in less than 1-hr. Cleaned up and made suggestion to change washing machine hoses.Very pleased with job and cost was fair.",
-    "name": "Matt D.",
-    "date": "7/20/2013",
-    "location": "Vienna, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 88,
-    "text": "They explained a lot about my dishwasher and how to maintain it for the future to get the most out of it before needing a new one. The repair saved me from having to buy a new one right now. I would recommend them and use them again for other appliance issues I am sure I will have in the future.",
-    "name": "Lauren H.",
-    "date": "7/17/2013",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 89,
-    "text": "Tech was early and called prior advising same. Price was excellent for diagnosis. Would recommend and use again for any other issues.",
-    "name": "Walter F.",
-    "date": "7/17/2013",
-    "location": "Manassas, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 90,
-    "text": "Customer service was SUPERB! Our dryer problems began the morning we were to fly out of town, I called from our destination and was able to schedule service the morning after we returned. They determined the problem immediately and were back with the part the next morning. I will use this company again!",
-    "name": "Mary W.",
-    "date": "7/14/2013",
-    "location": "Springfield, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 91,
-    "text": "After a couple of scheduling debacles with Sears repair service to fix a washing machine, i turned to HomeAdvisor for help. Literally within two minutes of my online inquiry, A2Z responded with a phone call, and this was at 6 p.m. on the Friday after July 4th. More amazing, however, was their ability to come on a holiday weekend SATURDAY (imagine that!) at the time they promised. I described the problem over the phone and they had the correct part on the truck and quickly fixed and tested the washer. This quality of service blew me away.",
-    "name": "John B.",
-    "date": "7/9/2013",
-    "location": "Reston, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 92,
-    "text": "Fast, efficient, great customer service and excellent work!",
-    "name": "Jim G.",
-    "date": "7/9/2013",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 93,
-    "text": "The BEST service ever!! highly recommended!!!!!!!!!!!!!",
-    "name": "Leo H.",
-    "date": "7/3/2013",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 94,
-    "text": "Showed up on time. Once the repair guy figured out what was wrong took his time to explain problem to me. Fixed my washer and dryer quickly. Didn't leave a mess behind.",
-    "name": "Dorothy H.",
-    "date": "6/27/2013",
-    "location": "Centreville, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 95,
-    "text": "I did not actually complete the repair, but they provided a same day diagnostic for $25. Very efficient and professional.",
-    "name": "Terri M.",
-    "date": "6/26/2013",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 96,
-    "text": "Quresh seemed incredibly knowledgeable and very busy and had an apprentice with him. They came, looked over my dishwasher and declared it needed a new water inlet hose which would cost $250 installed. They installed it and were gone and I thought my day was saved. Unfortunately, the impeller was also not working properly and they weren't able to diagnose the issue until they returned to my house the next day. The repair cost was astronomical - but that's the standard for replacing a dishwasher motor. My dissapointment was that this wasn't identified earlier and whie I appreciate their offers to rectify the situation, I was dissapointed.",
-    "name": "Pea S.",
-    "date": "1/28/2011",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 97,
-    "text": "Very quick response time. Very courteous. Willing to accept e-mail statement of the problem with jpg picture of broken part along with model number etc in order to avoid the need for a diagnostic visit. Reasonably priced.",
-    "name": "Jane H.",
-    "date": "1/27/2011",
-    "location": "Hyattsville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 98,
-    "text": "he was efficient and professional",
-    "name": "James W.",
-    "date": "1/19/2011",
-    "location": "Chevy Chase, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 99,
-    "text": "Prompt, courteous and thorough.",
-    "name": "Bonnie L.",
-    "date": "1/11/2011",
-    "location": "Sterling, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 100,
-    "text": "Same day service, arrived on time with the right parts. Fixed my dishwasher problems on the first call.",
-    "name": "Wil W.",
-    "date": "1/10/2011",
-    "location": "Reston, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 101,
-    "text": "Very prompt, efficient, and helpful; was very knowledgeable about the Bosch dishwashers; some I called had no experience with these German makes.",
-    "name": "Peter K.",
-    "date": "1/7/2011",
-    "location": "Chevy Chase, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 102,
-    "text": "Showed up exactly on time and called from the front door when I didn't hear him knock. Came in and replaced the part on the washing machine but also showed me where another piece was leaking. Replaced that part for just the cost of the part with no added labor. Very friendly guy and had suggestions on future appliance purchases (Stuff not to buy because of repairs, etc). Very happy with the service.",
-    "name": "Ronald H.",
-    "date": "1/6/2011",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 103,
-    "text": "Technician called to advise arrival time. Explained service charge and any other changes if repair needed. Technician arrived on time, worked clean, efficient and skillful. Very satisfied with repair. Will keep in mind for future work.",
-    "name": "Brenda H.",
-    "date": "1/6/2011",
-    "location": "Suitland, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 104,
-    "text": "Responded within 2 minutes, same-day service, repaired my side-by-sdide fridge w/ out issues, and I am completely happy with the professional results.",
-    "name": "Christina H.",
-    "date": "1/5/2011",
-    "location": "Vienna, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 105,
-    "text": "Were able to come out the same day. Very efficient.",
-    "name": "Tameka O.",
-    "date": "12/13/2010",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 106,
-    "text": "He knows Miele washing machine, came quickly, and performed well.",
-    "name": "Patrick H.",
-    "date": "12/9/2010",
-    "location": "Potomac, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 107,
-    "text": "The technician came out the same evening my stove stop working and quickly found the problems, replaced the parts, and it is working fine.",
-    "name": "Sandra D.",
-    "date": "12/9/2010",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 108,
-    "text": "Excellent service! I would be happy to work with them again!",
-    "name": "Elliott P.",
-    "date": "11/29/2010",
-    "location": "Lorton, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 109,
-    "text": "They arrived at my door within 2 hours of the call. Replaced my ailing refrigerator compressor and showed me how to avoid future problems. Very good.",
-    "name": "Elaine R.",
-    "date": "11/18/2010",
-    "location": "Silver Spring, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 110,
-    "text": "Technician arrived early; was extremely professional and repaired the appliance satisfactorily.",
-    "name": "Melvin S.",
-    "date": "11/4/2010",
-    "location": "Hyattsville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 111,
-    "text": "I found the repairman to be skilled, respectful and fair. I was very pleased with the outcome.",
-    "name": "C.jeanne V.",
-    "date": "11/4/2010",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 112,
-    "text": "They called immediately upon entering info into Service Magic. The person who called attempted to diagnose the issue, which I found to be helpful. They showed up on time and was very professional. Very reasonable on price and fixed the issue. Our dryer had multiple issues and they returned a second time to fix an additional issue which was not apparent the first time.",
-    "name": "Bryan K.",
-    "date": "11/2/2010",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 113,
-    "text": "Came quickly and did job as promised. Good experience.",
-    "name": "Tara W.",
-    "date": "10/12/2010",
-    "location": "Chantilly, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 114,
-    "text": "the service was very timely and the professional knew exactly what the problem was upon me describing it to him",
-    "name": "Clay B.",
-    "date": "10/9/2010",
-    "location": "Hyattsville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 115,
-    "text": "Fast and thorough",
-    "name": "Ronald B.",
-    "date": "9/27/2010",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 116,
-    "text": "Provided a service rep who investigated the problem and met my expectations",
-    "name": "Mike K.",
-    "date": "9/26/2010",
-    "location": "Lorton, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 117,
-    "text": "Called Servicemaster at 8am, got a call from A2Z while I was still on with Servicemaster- they booked me for an appointment to fix my fridge same day between 10 and 12. They called at a few minutes to 10, said they would be there in 20-30 minutes. They arrived about 25 minutes later, and by 5 past noon my fridge was back up and running- they even put my food back in an orderly fashion. Friendly, efficient, and fairly priced- would definitely use them again.",
-    "name": "Todd J.",
-    "date": "9/8/2010",
-    "location": "Bethesda, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 118,
-    "text": "Mr. Q is a pro and he knows the way around the washing machines, at least that is what I hired him for. He was quick to respond and figure out the issue. I also hired another guy before him but he couldn't diagnose the problem. Thanks Q",
-    "name": "Rk K.",
-    "date": "9/6/2010",
-    "location": "Mclean, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 119,
-    "text": "Right on time and very professional.",
-    "name": "Barkley K.",
-    "date": "8/27/2010",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 120,
-    "text": "A representative from A2Z called immediately after I made my inquiry. When I called back on Monday, they offered to send someone the same day. The service was done quickly, and the prices were very reasonable. Both the person I spoke with on the phone and the repair tech were very friendly and seemed eager to please. I would use them again.",
-    "name": "June P.",
-    "date": "8/19/2010",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 121,
-    "text": "Good job.",
-    "name": "Christin L.",
-    "date": "8/11/2010",
-    "location": "Manassas, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 122,
-    "text": "Quite pleased - called as soon as I submitted my request. I didn't spend too much time comparing prices, but I had the metal hoses replaced and it came to about $230. It was quick and thorough, no complaints.",
-    "name": "Shaun K.",
-    "date": "8/7/2010",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 123,
-    "text": "Great ! Fantastic and very knowledgeable.",
-    "name": "Lauren W.",
-    "date": "8/6/2010",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 124,
-    "text": "The first visit was promptly scheduled and they arrived on time. The technician, Quraish, was exceptionally courteous, professional, efficient and clean. He quickly diagnosed the problems and ordered the parts immediately. When the parts arrived, he returned, repaired the downdraft vent, and advised us of the warranty on parts and labor. I am absolutely impressed with his work, fair prices, and excellent service. I would HIGHLY recommend Quraish to friends and family!",
-    "name": "Thomas G.",
-    "date": "7/21/2010",
-    "location": "Triangle, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 125,
-    "text": "It was a great experience, he knew what was wrong and fixed everything in approximately an hour. Would recommend him and will use his services again, if need be. Shirley Williams",
-    "name": "Shirley W.",
-    "date": "7/19/2010",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 126,
-    "text": "They came out to fix my dishwasher, showed up on time and fixed the problem very quickly.",
-    "name": "Tom B.",
-    "date": "7/15/2010",
-    "location": "Falls Church, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 127,
-    "text": "Came quickly, worked efficiently, was super friendly and my combo unit works perfectly!",
-    "name": "Larissa M.",
-    "date": "7/12/2010",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 128,
-    "text": "A2Z evaluated Whirlpool washers. Said transmission was broken, and would cost more to repair than by new washer. Charged basic call fee of $59.95.",
-    "name": "Caroline D.",
-    "date": "7/10/2010",
-    "location": "Rockville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 129,
-    "text": "They came as promissed and were very professional",
-    "name": "Irene K.",
-    "date": "7/8/2010",
-    "location": "Falls Church, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 130,
-    "text": "Came soon after contact, performed professionally and in good time.",
-    "name": "Jean S.",
-    "date": "6/30/2010",
-    "location": "Rockville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 131,
-    "text": "The service person was very knowledgable about refrigerators and worked to find the problem right away. However, I was given a window of time for him to arrive and had to call to find out when he would arrive after waiting 20 additional minutes after his arrival window past.",
-    "name": "Cheryl B.",
-    "date": "6/12/2010",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 132,
-    "text": "Quarish has been diligent in helping us resolve a problem that had many problems. He responded to our call immediately and diagnosed our refridgerator issues quickly.",
-    "name": "Mary ann N.",
-    "date": "6/10/2010",
-    "location": "Burke, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 133,
-    "text": "No problems and quick service. GREAT!",
-    "name": "Angie W.",
-    "date": "6/1/2010",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 134,
-    "text": "Prompt same day service to my broken ice maker. The two man team addressed the issues, thoroughly explained the issue and repaired.",
-    "name": "Doug M.",
-    "date": "5/24/2010",
-    "location": "Vienna, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 135,
-    "text": "Very quick response. Two techs arrived at my house within 90 minutes and diagnosed the problem. Reasonably priced and seemed honest.",
-    "name": "Bill R.",
-    "date": "5/21/2010",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 136,
-    "text": "I woke to find my refrigerator bottom freezer leaking water and melted popcicles, called Sears repair and quickest they could get to me was a week from next Tuesday?? A2Z came within an hour of being called. Diagnosed and Fixed the problem in less than an hour. He had part with him. Cost a little more than I expected but he gave me a discount for first time repair visit. Plus, he completed the work quickly and I didn't have to miss a full day's work. I'm very pleased with his work and will call again next appliance failure I have.",
-    "name": "Kathryn M.",
-    "date": "5/14/2010",
-    "location": "Triangle, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 137,
-    "text": "A2Z was very responsive to my request and fixed my washing machine within two hours of my initial Service Magic request. Quick and easy!",
-    "name": "Steve M.",
-    "date": "5/14/2010",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 138,
-    "text": "Called me within minutes of me pressing Submit button on Service Magic site. Came next day and fixed my dishwasher in under one hours. First class company and friendly too.",
-    "name": "Stephen M.",
-    "date": "5/11/2010",
-    "location": "Silver Spring, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 139,
-    "text": "The two gentlemen were courteous, clean, and professional. They helped me out more than I thought. I got a new refridgerator gasket liner and info on my fridge. *****",
-    "name": "Liz C.",
-    "date": "5/10/2010",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 140,
-    "text": ".Knowledgeable technician serviced my appliance. I am super happy with them. I will definitely put them on speed dial.",
-    "name": "Maurice K.",
-    "date": "5/7/2010",
-    "location": "Hyattsville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 141,
-    "text": "Very quick response. Repairman not only made repair in timely fashion, but took the time to show me, in detail, what the problem was with my all-in-one, washer/dryer combo. I'd recommend them to others and wouldn't hesitate to use them again.",
-    "name": "Terri G.",
-    "date": "5/4/2010",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 142,
-    "text": "Very Pleasant office staff and technician. It was a very easy experience! Thanks!",
-    "name": "Bob R.",
-    "date": "4/26/2010",
-    "location": "Manassas, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 143,
-    "text": "Jofre Vaca was my specialist. He was wonderful!! He diagnosed the problem and went so far as to use the computer to help me visualize and understand what was happening. Together we found the culprit and discussed the replacement cost. I was able to make an informative decision from that point on. Thanks for sending Jofre, he was a blessing.",
-    "name": "Zyangquelyn P.",
-    "date": "4/26/2010",
-    "location": "Bowie, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 144,
-    "text": "A2Z arrived same day diagnosed the problem with the oven: a faulty broler ignitor, had the part on the truck and made the repair all in one visit. Problem soved. Thanks!",
-    "name": "Chris C.",
-    "date": "4/23/2010",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 145,
-    "text": "when they came to fix the garabge disposal they were very nice and got it done very quick and i would recommend to my friends thanks",
-    "name": "Don K.",
-    "date": "4/15/2010",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 146,
-    "text": "Came right away, discussed options, repaired the dryer, it's working pefectly.",
-    "name": "Janis J.",
-    "date": "3/26/2010",
-    "location": "Bethesda, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 147,
-    "text": "The technician scheduled same day service (within 30 minutes!) and showed up as scheduled. He was courteous, clean and knowledgeable and replaced a broken inner oven door glass pane in about 30 minutes. The price seemed reasonable for the work involved. I would certainly call A2Z again for appliance repair.",
-    "name": "Jerry P.",
-    "date": "3/23/2010",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 148,
-    "text": "They were extremely prompt in replying to the request and very polite. The technician who came was on time, curteous and efficient. He quickly gave a diagnosis (motor dead) and a quote to fix the problem if we did not replace the dryer. We did replace the dryer but we only because of the age of the machine.",
-    "name": "Kathlee F.",
-    "date": "3/9/2010",
-    "location": "Silver Spring, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 149,
-    "text": "Fast respose and great work.",
-    "name": "Fletcher D.",
-    "date": "3/9/2010",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 150,
-    "text": "Hea asked for the units model number and based on our description her orderd a part. He called to say he was on his way and showed up with the correct part and fixed the washer in about 1 hour.",
-    "name": "Monica B.",
-    "date": "2/25/2010",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 151,
-    "text": "Very fast, professional. Very good job!!!!",
-    "name": "David D.",
-    "date": "2/23/2010",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 152,
-    "text": "I enjoyed their service greatly. They responsed quickly and politely. They answered all my questions without being condescending. They were quick with the repair even though they didn't have my part in stock it only took about two days to order.",
-    "name": "Tamara B.",
-    "date": "2/21/2010",
-    "location": "Haymarket, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 153,
-    "text": "HE FIXED MY DRYER DID A GOOD JOB",
-    "name": "Kevin B.",
-    "date": "2/15/2010",
-    "location": "Springfield, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 154,
-    "text": "Over two days they fixed our dryer, but then it turned out we needed an electrician to look at the outlet as well. I'm not clear as to why that was not identified on the first day. Still, the technician seemed to be very knowledgable and courteous and both days arrived on time. I would call them again for future appliance needs.",
-    "name": "Valentine B.",
-    "date": "2/6/2010",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 155,
-    "text": "The technician ran tests, clearly explained the problem based on test results, quoted the price, and performed the repairs on the spot. After the repairs were completed, he showed me the replaced part and explained what went wrong with it (an element was visibly burned out). Once the technician showed up, it took about 30 minutes. The unit is working.",
-    "name": "Michael R.",
-    "date": "2/4/2010",
-    "location": "Great Falls, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 156,
-    "text": "The company showed up as scheduled, got the symptoms of the problem and quickly diagnosed the problem. He told me up front how much it would cost to fix the problem, depending on what was wrong. He was very professional and showed me what was going on as he was diagnosing the problem. After he finished, he cleaned up the area and was on his way.",
-    "name": "Andrew O.",
-    "date": "2/4/2010",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 157,
-    "text": "very thorough, on time. did a good job",
-    "name": "Kerry F.",
-    "date": "2/3/2010",
-    "location": "Chevy Chase, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 158,
-    "text": "very good",
-    "name": "Bruce D.",
-    "date": "2/1/2010",
-    "location": "Chevy Chase, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 159,
-    "text": "Two techs arrived on schedule. They were professional and quickly diagnosed and fixed the problem we were having with our refridgerator. They also cleaned the refridgerator coils (extra charge of course). Be aware that they are expensive - I estimate that their 45 minutes here earned them $200 per man-hour.",
-    "name": "Edward J.",
-    "date": "1/29/2010",
-    "location": "Rockville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 160,
-    "text": "Completed the work and was on time for the appointment. Good communication",
-    "name": "Monica L.",
-    "date": "1/26/2010",
-    "location": "Greenbelt, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 161,
-    "text": "They were friendly, professional, got the job done. They seemed to run a bit late on the whole, though.",
-    "name": "David K.",
-    "date": "1/9/2010",
-    "location": "Burke, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 162,
-    "text": "I called them on a Saturday morning and they had someone out there that day. I was really pleased.",
-    "name": "Lisa J.",
-    "date": "1/6/2010",
-    "location": "Columbia, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 163,
-    "text": "Very professional. Delivered proper diagnostic in less than 10 minutes with my washing machine. (The previous repairman from a large repair company in Virginia that I had picked out off the yellow pages was there 1 hour and misdiagnosed the problem). A2Z did a great job and I know where to go in the future.",
-    "name": "Eliane A.",
-    "date": "12/29/2009",
-    "location": "Springfield, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 164,
-    "text": "The technician was very knowledgeable and discovered the problem I was having. He ordred the part and had us back in service very quickly. A+ service and communication.",
-    "name": "Maurice K.",
-    "date": "12/21/2009",
-    "location": "Hyattsville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 165,
-    "text": "they came the very day I called. They thought that the heating element was not working but first clean the dryer of all the lint that had build up in the machine. They tested the element which show it was working but they explained that it is still possible the element was not working up to par. Called them later to say the element did need replaced and they had to order the part, form manufactor. But they kept me inform all the way and came out the same the day they recieved the part. Will recommend to anyone and will use them again",
-    "name": "Kathy B.",
-    "date": "12/10/2009",
-    "location": "Manassas, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 166,
-    "text": "Very professional and completed the job very promptly. I was very pleased. About nine months later my refrigerator broke down again and he came back, provided an honest assessment (buying a new one would be more cost effective than have it repaired) and only charged me a minimum amount for coming in. I would not hesitate to refer the company to my family and friends.",
-    "name": "Victoria F.",
-    "date": "12/8/2009",
-    "location": "Falls Church, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 167,
-    "text": "Very prompt, very professional, well priced, I would highly recomend this company",
-    "name": "Deborah H.",
-    "date": "12/5/2009",
-    "location": "Chevy Chase, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 168,
-    "text": "they caled me in minutes, then stop by my home and fixed in an hour.",
-    "name": "Sreenivas B.",
-    "date": "11/15/2009",
-    "location": "Manassas, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 169,
-    "text": "JuJuan (I think that was his name) worked very hard and over several days, to repair my 23 yr. old Crown range, which he did. He was smart and tenacious and did NOT tell me to buy a modern range, but just kept working at it until it was fixed - with the help of Belgrove Appliance in N.Y., who specializes in Crown ranges and found the part for us that was needed.",
-    "name": "Rosemarie H.",
-    "date": "11/14/2009",
-    "location": "Rockville, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 170,
-    "text": "first to call - within 1 minute of using the web site - and they arrived within the hour.",
-    "name": "Todd F.",
-    "date": "10/29/2009",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 171,
-    "text": "Another contractor told us the entire microwave needed to be replaced. A2Z looked at the unit and said it could be fixed for a reasonable fee. The unit was fixed 2 days later. We would definitely hire them again and are very happy with the repair and the cost. Much cheaper than total replacement!",
-    "name": "April M.",
-    "date": "10/17/2009",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 172,
-    "text": "We had some issues with communication concerning appointment times, but overall the service was quite good. Appointment times were not respected, but once we were able to connect all went well. The machine was fixed at a low cost, it was left working well, the work area was left cleaner than before he began and the gentleman was courteous. The communications issues were tolerable in order to get my dishwasher working.",
-    "name": "Carole S.",
-    "date": "10/15/2009",
-    "location": "Burke, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 173,
-    "text": "Sandeep was very professional and courteous. He offered additional guidance and home maintenance tips which were greatly appreciated. I have A2Z's business card and will definitely use their services in the future.",
-    "name": "Lajeune C.",
-    "date": "10/10/2009",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 174,
-    "text": "real good!",
-    "name": "Ellen G.",
-    "date": "10/2/2009",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 175,
-    "text": "Easy to make an appointment. Reasonable charges and very professiona.l",
-    "name": "Andrew S.",
-    "date": "9/29/2009",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 176,
-    "text": "A2Z responded quickly, the technicians were extremely courteous and professional, keeping us informed about when they would arrive, completed the job well, on time and at a reasonable price.",
-    "name": "Melinda H.",
-    "date": "9/19/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 177,
-    "text": "I hired A2Z to repair my refrigerator. They were able to make the repair on the same day that I called. The price was higher than I had hoped for, but they did a great job. Very professional and knowlegable.",
-    "name": "Donna K.",
-    "date": "9/16/2009",
-    "location": "Manassas, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 178,
-    "text": "I used A2Z to repair my dryer. A technician came out to fix the dryer on Friday 9/11/09 and it was working fine when he left. I had to call him back on 9/15/09 because the dryer seemed to have the same problem (a squeaky sound). The technician came back and took the dryer apart to look at the pulley. The first time he came to my house he replaced two rollers. I felt that the price was high the first visit but I wasn't charged for the second visit. During the second visit he did not replace the pulley because he couldn't get the dryer to make a same sound that we heard after the first visit. He said he would come back if necessary.",
-    "name": "Mel B.",
-    "date": "9/15/2009",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 179,
-    "text": "A2Z responded immediately via phone. A2Z worked very hard to schedule my appointment for the same day, but we could not sync our schedules. Nevertheless, A2Z scheduled and arrived on Labor Day Monday, and Ammir fixed the problem very quickly. Ammir was extremely professional and courteous. Excellent work!",
-    "name": "Charles C.",
-    "date": "9/8/2009",
-    "location": "Gainesville, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 180,
-    "text": "I had to have our Kitchenaid dishwasher door repaired and A2Z Appliance Service contacted me within moments of my posting the job on ServiceMagic. They showed up about 40 minutes later and fixed it perfectly. They really were prompt and efficient and fairly priced. I couldn't be any happier and will definitely use this company again when I have appliance repair need. I highly recommend them to you.",
-    "name": "Christine C.",
-    "date": "9/7/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 181,
-    "text": "Technicians were professional and courteous...very quality service...would use again and reccommend to friends...",
-    "name": "Daniel M.",
-    "date": "9/5/2009",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 182,
-    "text": "My washer would require costly repairs and A2Z was willing to provide a discount towards the cost. This was a very good experience despite the reason for the call :)",
-    "name": "Ms B.",
-    "date": "8/28/2009",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 183,
-    "text": "Needed dishwasher repair and refrigerator diagnosis. Our technician was prompt and called before he came to my home as well as courteous and very personable. I felt at ease with him and safe. He was professional in his work and tidied up the floor and countertop after his work. He gave me options and quoted reasonable costs to me. Never did I feel like he was dishonest. He repaired my refrigerator and attempted to buy me time with the dishwasher which was, unfortunately, a lost cause. I would highly reccommend this company for services needed. They are family oriented and hard working. A2Z gets my housekeeping seal of approval.",
-    "name": "Deb S.",
-    "date": "8/26/2009",
-    "location": "Clifton, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 184,
-    "text": "Arrived as promised. Knowledgeable and effective technicians. Would use them for other appliances and recommend.",
-    "name": "Joe S.",
-    "date": "8/25/2009",
-    "location": "Bethesda, MD",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 185,
-    "text": "Really nice and concerned people and very quick to respond. My particular issue apparently was a difficult one to diagnose and take care of. I had to call them back for three visits until it was finally resolved. The dryer is once again humming. It would have been nice if they could have taken care of it in one visit, but the owner said that this was 1 in hundreds of issues, that was apparently difficult to pin down. I do believe him. The second visit required a cleaning which was not done the first time,but they charged me a greatly reduced fee for this. The third time back, I was not charged anything. I do think they are fair and honest.",
-    "name": "Michael F.",
-    "date": "8/10/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 186,
-    "text": "Called at 11:30AM and at 2:30PM my clothes dryer was fixed and operational again. What more can you ask?",
-    "name": "Fernando A.",
-    "date": "8/8/2009",
-    "location": "Falls Church, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 187,
-    "text": "So far the repair to my dishwasher appears to be fine. A2Z was prompt and professional.",
-    "name": "Suzanne P.",
-    "date": "7/27/2009",
-    "location": "Centreville, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 188,
-    "text": "Called me within minutes of putting my request in and were in the area at that time so came right over to look at my range exhaust hood. Where they first thought it was the fan (also my first inclination) they then realized it may just be the switch. Given the switch was the easier and least expensive item, they opted to start there. Got it ordered and came back a day earlier than they estimated. Quick installation and they were right, that was the problem. Professional, friendly and prompt. Would highly recommend and will call again if I have appliance problems.",
-    "name": "Anthony D.",
-    "date": "7/23/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 189,
-    "text": "Service Magic did terrific job setting us up with this vendor. A2Z arrived early, did a good job, at a very reasonable rate. The problem was fixed much more quickly than i expected.",
-    "name": "David G.",
-    "date": "7/14/2009",
-    "location": "Fairfax, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 190,
-    "text": "Great Service",
-    "name": "Noah S.",
-    "date": "7/11/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 191,
-    "text": "I was impressed with the efficiency of Mohammed or his associate. He instantly diagnosed the problem with my Maytag washer and replaced a part.",
-    "name": "Nancy G.",
-    "date": "7/7/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 192,
-    "text": "A very good job was done.",
-    "name": "Stephen W.",
-    "date": "7/4/2009",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 193,
-    "text": "I ended up getting a new dishwasher because after two visits, a third part was needed and had to be ordered. However, he was very nice and professional, charged me a reasonable amount for the work he did.",
-    "name": "Michael F.",
-    "date": "7/2/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 194,
-    "text": "Mr. Q came with part next day to fix my refrigerator. And also fix my washer at the same time. They are very efficient, reliable and courteous. I will us them all the time.",
-    "name": "Elizabeth C.",
-    "date": "7/2/2009",
-    "location": "Burke, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 195,
-    "text": "The technician was great. Explained what he was doing and why. The cost was stated up front and the technicians personality was awesome. I would recommend this company to my family and friends.",
-    "name": "Kevin B.",
-    "date": "6/27/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 196,
-    "text": "A2Z came directly in and diagnosed the problem and fixed it. A2Z stayed technician conducted himself in a professional manner during his visit to fix my appliance.",
-    "name": "Carol N.",
-    "date": "6/26/2009",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 197,
-    "text": "Mr Quraish and his colleague did a great job. They called to confirm their appointment, were on-time, quickly identified the problem and quickly repaired the problem. They were very professional and very clean during their visit. I will use their services again and would recommend them to my friends.",
-    "name": "James T.",
-    "date": "6/11/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 198,
-    "text": "They called right away to schedule a time to look at and repair our dryer; they arrived on time and made the necessary repairs, exlaining what was necessary before proceedng. I would recommend them to any other homeowner in need of appliance service.",
-    "name": "John C.",
-    "date": "6/5/2009",
-    "location": "Springfield, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 199,
-    "text": "Mr. Q. was on time, very polite, extremely professional and kind. His prices were reasonable and he was nice to my son and pets. I will definitely contact him in the future for other applice repairs!",
-    "name": "Sara M.",
-    "date": "5/22/2009",
-    "location": "Springfield, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 200,
-    "text": "I am a building engineer and deal with contractors everyday and I can tell you with out a doubt that he is very professional and he understands great service and knows his trade very well. Thanks",
-    "name": "Barry D.",
-    "date": "5/21/2009",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 201,
-    "text": "prompt, courteous, knowledgeable, professional",
-    "name": "Nashid S.",
-    "date": "5/21/2009",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 202,
-    "text": "They called immediately after we sent the request, called again to verify time of arrival, arrived precisely on time and completed the job successfully.",
-    "name": "Karen C.",
-    "date": "5/6/2009",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 203,
-    "text": "They had the best price, came when they said they would and gave us a 90 day warranty on the work.",
-    "name": "Bob A.",
-    "date": "5/3/2009",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 204,
-    "text": "Technician was prompt, courteous, and knowledgable. Dispatcher gave a 1 hour window for arrival so I didn't have to wait all day and I got same day service. My washing machine is working fine now. I am a satisfied customer.",
-    "name": "Lin D.",
-    "date": "5/3/2009",
-    "location": "Washington, DC",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 205,
-    "text": "They were very prompt; kept me advised of what they were doing. Diagnosed the problem with my dishwasher immediately; had the part on their truck and were done in an hour.",
-    "name": "Linda S.",
-    "date": "4/24/2009",
-    "location": "Annandale, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 206,
-    "text": "They came promptly, analyzed the problem, and fixed it. They cleaned up after themselves, and their charge was very reasonable. I would certainly call on them again.",
-    "name": "Edith B.",
-    "date": "4/19/2009",
-    "location": "Annandale, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 207,
-    "text": "They came to fix my dishwasher at a time that was convenient for me so that I did not have to miss work. They had the part in their supplies and fixed it immediately.",
-    "name": "Lisa D.",
-    "date": "4/11/2009",
-    "location": "Arlington, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 208,
-    "text": "The technicians were extremely professional and polite. They explained the probem in detail. They arrived on time, cleaned up afterward and for return visits called to schedule times in advance. I was amazed that they came out within the hour on the first call. I will tell all of my friends and co-workers about A2Z and will definitely call them again if we need service. Thank you so much for your amazing work!!!",
-    "name": "Bryan L.",
-    "date": "4/8/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 209,
-    "text": "I hired the first company that called. Mr. Quraish of A2Z appliance arrived at the time agreed upon and performed the repair in a reasonable amount of time. I am very satisfied with my dryer repair.",
-    "name": "Janet G.",
-    "date": "3/27/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 210,
-    "text": "Very quick to arrive and the repair was done promptly. Very professional",
-    "name": "Paul D.",
-    "date": "3/23/2009",
-    "location": "Falls Church, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 211,
-    "text": "Excellent service. I was called a couple of times to be informed about the technician's arrival. Service was top-notch.",
-    "name": "Rekha N.",
-    "date": "3/23/2009",
-    "location": "Fairfax Station, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 212,
-    "text": "The service was excellent! They were able to service us the same day and they took their time explaining the problem every step of the way. A2Z team were very cosiderate and friendly and they made us feel more like friends than customers. I would definitely use this team again.",
-    "name": "Debra D.",
-    "date": "3/17/2009",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 213,
-    "text": "i rec'd feedback less than 5min after submitting an online request. A2Z were subject matter experts for repair of dryer. they were withing my budget, timely, and great customer service. i'd definitely refer them to others...a job well done!",
-    "name": "Nicole T.",
-    "date": "3/5/2009",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 4.0
-  },
-  {
-    "id": 214,
-    "text": "This company is amazing! My washing machine broke down on a holiday weekend. I used the contractor.com / service magic to find someone to fix it. Within 1 minute of filling out the online form A 2 Z Appliance Service called and within an hour they were at my home fixing the machine and for a very reasonable price. I love this company and will recommend them to everyone!!!!!!",
-    "name": "Debbie E.",
-    "date": "2/14/2009",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 215,
-    "text": "The repairman called within minutes of requesting service on our 10-year-old Maytag. He and his assistant worked quickly and found the leaking seal. He was honest and said the repair would be too expensive to be worth doing on this machine, but that eventually would cause the transmission to fail. Meanwhile we could safely use the machine with only a minor trickle of water on the basement floor till we decided on a replacement. He even advised on his experience with various brands and models now available that seemed to need the least service. Good service, small reasonable charge for diagnosis and made sure we didn't waste money.",
-    "name": "Dan M.",
-    "date": "2/6/2009",
-    "location": "Woodbridge, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 216,
-    "text": "Did a excellent job at a fair price",
-    "name": "Tim P.",
-    "date": "1/21/2009",
-    "location": "Fairfax Station, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 217,
-    "text": "awesome",
-    "name": "Jeffrey K.",
-    "date": "1/19/2009",
-    "location": "Ashburn, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 218,
-    "text": "I received a call back within seconds from submitting my request. Although the other two companies called, 1 15 minutes later and the other 30 minutes later, I took A2Z just for their ingenuity for returning calls.",
-    "name": "Sandra F.",
-    "date": "1/14/2009",
-    "location": "Stafford, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 219,
-    "text": "On time, very professional and completed the job in approximatley 15 minutes. No complaints from me and I highly recommend A2Z for work. They will get my future business.",
-    "name": "David C.",
-    "date": "12/31/2008",
-    "location": "Alexandria, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 220,
-    "text": "Initiated the call at 7am lChristmas Eve morning, ike they said they would. The service guy was here in the window they specified (9-11). Courteous and efficient, my oven was working in less than 30 minutes! I was able to get all my last-minute baking done with time to spare. Nash Khan saved Christmas!",
-    "name": "Ralph R.",
-    "date": "12/25/2008",
-    "location": "Haymarket, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
-  },
-  {
-    "id": 221,
-    "text": "They responded very quickly, came to the house the next morning and had completed the repairs within 18 hours of my inquiry.",
-    "name": "Christi J.",
-    "date": "12/9/2008",
-    "location": "Fairfax Station, VA",
-    "company": "A2Z Appliance Service",
-    "rating": 5.0
+      "id": 1,
+      "text": "Took the time to talk through the problem and resolve it.",
+      "name": "Christina B.",
+      "date": "6/14/2017",
+      "location": "Rockville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 2,
+      "text": "Very professional excellent choice for landlords with repair needs on appliances old and new.",
+      "name": "Queen A.",
+      "date": "9/29/2016",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 3,
+      "text": "Extremely prompt and showed up when they said. Kept me informed of what was going on. I am an absentee landlord. Told me that they would email me a receipt. I've not received it yet, work was done yesterday late afternoon. It was determined that the refrig. was not repairable and I was told I needed to buy a new one. A photo of the situation was sent to me. I had a little difficulty with understanding the phone conversations due to accents. Thought the service charge was very reasonable.",
+      "name": "Carol B.",
+      "date": "8/8/2015",
+      "location": "Herndon, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 4,
+      "text": "Did a good job. Came back to double check the repair and did not charge extra.",
+      "name": "John D.",
+      "date": "7/19/2015",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 5,
+      "text": "I placed the service request and they were very quick to respond, went to site as they stated, and kept me well informed during the entire project. Unfortunately, it is a day later and I am still waiting the invoice for the paid receipt and written description for the work performed.",
+      "name": "Bruce B.",
+      "date": "7/15/2015",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 6,
+      "text": "Came the same day and changed the faulty heating coil in my dryer. Worked quickly and efficiently.",
+      "name": "Elizabeth D.",
+      "date": "7/9/2015",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 7,
+      "text": "Charles and Quresh came out and replaced my disposal in record time.",
+      "name": "Stephine A.",
+      "date": "7/4/2015",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 8,
+      "text": "Fast, Courteous. and Reliable. Repairman called right away after selecting appointment. Responsive to email. Availability on a weekend which I was glad to have had since I didn't want to miss a day a work. Repairman diagnosed, made some recommendations and replaced my ice maker within 30 minutes. Highly recommend. Fast and reliable.",
+      "name": "Paul P.",
+      "date": "6/1/2015",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 9,
+      "text": "Great follow up before the appointment and detailed explanation of charges",
+      "name": "Satish K.",
+      "date": "5/26/2015",
+      "location": "Reston, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 10,
+      "text": "They came right in and fixed the problem, they replaced the parts that needed to be replaced. They were very professional and very courteous. Qucik response would use them again.",
+      "name": "Linda L.",
+      "date": "5/19/2015",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 11,
+      "text": "A2Z Appliance quickly returned my call, set up a meeting for the next morning and was right on time. The service technician was courteous, answering questions I had, and was very professional.",
+      "name": "Christie G.",
+      "date": "5/15/2015",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 12,
+      "text": "This is a wonderful service, prompt, courteous and neat!!",
+      "name": "Madeline R.",
+      "date": "4/13/2015",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 13,
+      "text": "The work was done on time and professionally.",
+      "name": "Marcus T.",
+      "date": "2/27/2015",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 14,
+      "text": "No problem with the technician or the service for my convection microwave. The cost to repair was high but the repair was necessary. I did appreciate that the tech came the next day and had the necessary part on his truck -- did not have to wait for a parts order as had been the case with other companies in the past.",
+      "name": "Cheryl S.",
+      "date": "2/26/2015",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 15,
+      "text": "They were vary courteous and were there very late to finish the work and educated us as well",
+      "name": "Erwin L.",
+      "date": "2/20/2015",
+      "location": "Clifton, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 16,
+      "text": "Was not entirely clear on the price at the beginning but they did great work and pleased with the results!",
+      "name": "Chris B.",
+      "date": "2/13/2015",
+      "location": "Mc Lean, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 17,
+      "text": "I don't give 5 stars but their service was good. They called me right away and scheduled a repairperson to be at my house the same day. He arrived as scheduled and repaired my washer. I am not sure how much a repair like this would normally cost but I recommend A2Z Appliance Repair and will call them again when I need this type of service.",
+      "name": "Barbara M.",
+      "date": "2/12/2015",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 18,
+      "text": "Repairs are always more expensive than we expect or want them to be. That said, the work was done efficiently, the technicians were friendly and quite knowledgeable, and now my oven is working fine again. So, yes, it was more money than I wanted to spend, but the job was done quickly and right -- would have cost a lot more if I had had to replace the stove.",
+      "name": "Janice R.",
+      "date": "1/26/2015",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 19,
+      "text": "A2Z reached out to me while I was researching pros on the Home Advisor site. They were willing to come out the same day within 2 hours of the call. We agreed on the next day. They were on time, addressed the problem and were very courteous, professional and provided good information to me regarding the issue being addressed. They were a little pricey however, and I think charged me a little more than probably what the service cost. However, I am very satisfied with the work and being that they were able to come out promptly and address the problem is worth me paying a little bit more. I highly recommend.",
+      "name": "Roland M.",
+      "date": "1/9/2015",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 20,
+      "text": "He came om a Sunday to repair a refrigerator that was above 50 degrees F.",
+      "name": "Victor H.",
+      "date": "1/7/2015",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 21,
+      "text": "Prompt professional services on extremely short notice. Would call them again.",
+      "name": "David J.",
+      "date": "1/5/2015",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 22,
+      "text": "Exceptionally professional work, prompt even on a holiday.",
+      "name": "Missy L.",
+      "date": "1/5/2015",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 23,
+      "text": "Very nice, very professional.",
+      "name": "Elizabeth C.",
+      "date": "12/24/2014",
+      "location": "Clifton, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 24,
+      "text": "Responded quickly and scheduled for following day. Discovered a more serious problem than the one I called about. Performed work quickly and thoroughly. Pleased with result.",
+      "name": "Francine P.",
+      "date": "12/16/2014",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 25,
+      "text": "They were very responsive, helpful, and timely. I have used them a few times and have found them to be very candid about the scope of the needed repair vs replacement.",
+      "name": "Aj C.",
+      "date": "12/14/2014",
+      "location": "Mclean, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 26,
+      "text": "they were great came in took care of buisness and was gone in mins",
+      "name": "Doris B.",
+      "date": "11/24/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 27,
+      "text": "I had a dishwasher that was not functioning properly and needed to be examined. Not a big job, but my experience with A2Z was great. A2Z called me immediately after I submitted my request. The booking agent was friendly and courteous. The booking agent was was also very communicative about where the technician was and what time they would be by home. The Repair Technician (Farid), was also very professional and courteous. Farid did not push a repair on me, rather he walked me through the estimated cost for the two parts and the labor and we agreed that given the age of the machine it was probably not cost effective to repair the machine. The cost for the service call was very reasonable.",
+      "name": "Bennett G.",
+      "date": "11/5/2014",
+      "location": "Bethesda, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 28,
+      "text": "This entire interaction was pleasant and effective. The booking agent was professional and helpful re service timing. Her sympathy for the problem was appreciated. The service technician was on time, called before arriving and efficient. Costs seem to be a floating notion, but we agreed on what seemed to me to be a reasonable price.",
+      "name": "Lynn C.",
+      "date": "11/4/2014",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 29,
+      "text": "Que called immediately and got my refrigerator up and running ASAP!",
+      "name": "Jeannie C.",
+      "date": "11/4/2014",
+      "location": "Reston, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 30,
+      "text": "They called right away, and fixed my unit right away",
+      "name": "Tracy S.",
+      "date": "10/29/2014",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 31,
+      "text": "Very pleased with the work.",
+      "name": "Alex S.",
+      "date": "10/23/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 32,
+      "text": "Fast service, got the job done, good communication",
+      "name": "Bill M.",
+      "date": "10/22/2014",
+      "location": "Reston, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 33,
+      "text": "Very good experience . Would use again for my repairs.",
+      "name": "James P.",
+      "date": "10/19/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 34,
+      "text": "They did a great job!",
+      "name": "Chris J.",
+      "date": "10/7/2014",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 35,
+      "text": "They were very professional. They will be the one and only company that I will use in the future. Luis",
+      "name": "Luis R.",
+      "date": "10/6/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 36,
+      "text": "I would say that HomeAdvisor is hands-down better than Angie's List",
+      "name": "Warner B.",
+      "date": "10/1/2014",
+      "location": "Burke, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 37,
+      "text": "my problem involved leaking water and they were very responsive, showing up within a couple hours on a Sunday.",
+      "name": "Aj C.",
+      "date": "9/29/2014",
+      "location": "Mclean, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 38,
+      "text": "did a quick job, fair price, and got repair in a timely manor.",
+      "name": "Stephanie M.",
+      "date": "9/18/2014",
+      "location": "Centreville, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 39,
+      "text": "Seemed expensive for what they did, but they got it fixed and quickly.",
+      "name": "Kevin/adrienne E.",
+      "date": "9/18/2014",
+      "location": "Centreville, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 40,
+      "text": "Very fast, completed the next day and they did a great job!",
+      "name": "Jodi L.",
+      "date": "9/15/2014",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 41,
+      "text": "Responded quickly. Called in advance to say when they would arrive. Identified the problem, had the parts with them and fixed it right away. Cleaned up when work was done.",
+      "name": "Beth T.",
+      "date": "9/9/2014",
+      "location": "Clifton, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 42,
+      "text": "Just need to work on scheduling. Fridge is running great.",
+      "name": "Audra S.",
+      "date": "9/5/2014",
+      "location": "Manassas, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 43,
+      "text": "They responded the very next morning, and were very courteous and professional. The price for repairing the icemaker in my refrigerator ($254.00) was pretty high, but they did excellent work.",
+      "name": "Douglas H.",
+      "date": "8/15/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 44,
+      "text": "Explanation for problem appeared to be rational. Rather quick response when contracted.",
+      "name": "Jim L.",
+      "date": "8/15/2014",
+      "location": "Reston, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 45,
+      "text": "No high level selling. Told me problem, life expectancy of appliance and cost. Liked style",
+      "name": "Ian H.",
+      "date": "8/15/2014",
+      "location": "Oakton, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 46,
+      "text": "Prompt and professional! Did what he said he was going to do!",
+      "name": "Cornel H.",
+      "date": "8/12/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 47,
+      "text": "Great service.",
+      "name": "Richard T.",
+      "date": "8/12/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 48,
+      "text": "Explained the problem, fixed the problem and clean the area when finish. Presented a Pleasant attitude in knowing and caring about his job.",
+      "name": "Lillian C.",
+      "date": "8/11/2014",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 49,
+      "text": "There was a flat rate for the repairs that did not specify the cost of parts or labor. I was told by the repairman that this was their standard and that all the work was guaranteed. The technician was polite and friendly and competent.",
+      "name": "Mary S.",
+      "date": "8/11/2014",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 50,
+      "text": "Excellent same day service. Received a call within minutes of placing the request in Home Advisor. Office manager provided excellent customer service. Overall a very pleasant experience.",
+      "name": "Juan R.",
+      "date": "8/10/2014",
+      "location": "Centreville, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 51,
+      "text": "Carefully explained what was involved in each repair and the price before proceeding. Great job and done neatly.",
+      "name": "Sherry D.",
+      "date": "7/19/2014",
+      "location": "Centreville, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 52,
+      "text": "They were quick to respond and honest.",
+      "name": "D D.",
+      "date": "7/18/2014",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 53,
+      "text": "Returned my call same day with appointment in under one hour. Excellent service. Highly recommend.",
+      "name": "Alice C.",
+      "date": "7/8/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 54,
+      "text": "Quite happy with the experience. Super prompt call from Pat to set up an appointment and excellent delivery of service. Technicians were timely, professional and courteous. Problem needed a second visit to bring another part, but we were not charged a second labor fee. Excellent value!",
+      "name": "Justina F.",
+      "date": "6/13/2014",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 55,
+      "text": "Very happy with the service, timeliness, and price. They responded to my request (almost immediately) and was at my house for repairs at the time agreed upon. They even called 15 min prior to let me know they were on the way. Once one site, they went straight to works, had all the knowledge and parts to repair my LG washer within about one hour. Very happy with the service.",
+      "name": "David L.",
+      "date": "6/5/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 56,
+      "text": "The technician was knowledgeable and pleasant. He gave advice about what else I could do to make my dryer more efficient and last longer. He was polite and pleasant and I felt comfortable having him in the house. I thought the cost was high but I am on a very low budget and everything seems expensive to me!",
+      "name": "Joan L.",
+      "date": "5/19/2014",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 57,
+      "text": "They were professional, responded quickly, and did a great job!",
+      "name": "Kristin C.",
+      "date": "5/13/2014",
+      "location": "Centreville, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 58,
+      "text": "Very prompt, very courteous, knowledgable, friendly and fast.",
+      "name": "Daniel B.",
+      "date": "5/7/2014",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 59,
+      "text": "Technicians were extremely courteous and knowledgeable. They diagnosed my refrigerator problem right away, ordered the part, and had my refrigerator fixed in 48 hours. Would definitely do business with A2Z Appliances again!",
+      "name": "Nick O.",
+      "date": "4/16/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 60,
+      "text": "Responded to my Home Advisor request almost instantaneously. Had used them before and was very satisfied with their service. Came out the next day. Had two problems: fixed one; other needed part, still waiting for callback re: price. Very pleasant, knowledgeable and offered detailed explanation of problem and how to prevent it in the future. Cost was fair and reasonable, neither expensive nor inexpensive.",
+      "name": "Michael D.",
+      "date": "4/14/2014",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 61,
+      "text": "One appliance was not able to be repaired but, they cleaned the vent for the new appliance to come later. I asked about another fixture I needed. They promptly checked for the model number called it in and placed the order. They came back the next week and installed it. Very pleased with the work and now I have a new stove top. Thanks.",
+      "name": "Norma H.",
+      "date": "3/28/2014",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 62,
+      "text": "excellent and very timely service",
+      "name": "Brian T.",
+      "date": "3/17/2014",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 63,
+      "text": "Minor mixup, but they came on time and did an excellent job for the price",
+      "name": "Chris P.",
+      "date": "3/16/2014",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 64,
+      "text": "Did a great job will call again.",
+      "name": "Michael G.",
+      "date": "3/12/2014",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 65,
+      "text": "Professional and courteous",
+      "name": "Brittina S.",
+      "date": "2/21/2014",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 66,
+      "text": "I needed service in a hurry and was emailed 3 referrals. A2Z called me within a minute of the time I received the referrals. The other 2 had slightly higher ratings so I wanted to check them as well and I told A2Z that I would call back. I tried to contact them; one's voicemail was full and the other didn't answer. I called A2Z again, was given a specific 2-hour window, and, a short time later, they let me know they could come even earlier. I had fully satisfactory, courteous service within 90 minutes of my call and received a significant discount on the washer part I needed. Great job!",
+      "name": "Rogena K.",
+      "date": "2/2/2014",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 67,
+      "text": "Great work",
+      "name": "Ben D.",
+      "date": "1/30/2014",
+      "location": "Lorton, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 68,
+      "text": "My freezer kept frosting up. They came out the same day and fixed it in about 45 minutes and it's been fine ever since!",
+      "name": "Mary S.",
+      "date": "1/12/2014",
+      "location": "Springfield, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 69,
+      "text": "We replaced the agitator dogs on are washer because the clothes mover moved in both directions. But our machine still did not spin. About a minute after we used Home adviser, A2Z called and set up an appointment the next day. They were courteous and they knew exactly our problem and fixed it in ten minutes. They repla ced the transmission coupling. I will call them in the future for all my appliance needs. Thank you so much for having this service!",
+      "name": "Lynda H.",
+      "date": "1/9/2014",
+      "location": "Vienna, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 70,
+      "text": "The the response back from HomeAdvisor was within minutes. The job was done the next morning. The repairman was on time. He was very cordial and professional. Diagnosed the problem within minutes. The part was available. The service however was too pricey. The service entailed removing 2 screws, hooking up the part and out the door in less than 15 minutes. The actual part from the Manufacturer is $125. Total cost of service was $339; therefore labor for 15 minute job was $214...?",
+      "name": "Adrian A.",
+      "date": "12/20/2013",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 71,
+      "text": "Quarish brought a plumber with him to repair our ice-maker. They were prompt, swift, knowledgeable, friendly and extremely professional. I will not only hire them again, I will recommend them to my real estate clients!",
+      "name": "Janet V.",
+      "date": "12/19/2013",
+      "location": "Vienna, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 72,
+      "text": "Prompt, friendly service.",
+      "name": "Angela D.",
+      "date": "12/9/2013",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 73,
+      "text": "I used HomeAdvisor at 1230 and by 115 I had an appointment for the same day. Farid was courteous and explained the problem to me in Layman's terms so I could explain it all to my husband. Was the price high? Didn't really take that into account, just wanted my dishwasher back!!! I would recommend them to my friends and will call them again for my repairs.",
+      "name": "Sherry O.",
+      "date": "11/6/2013",
+      "location": "Manassas, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 74,
+      "text": "He was timely, efficient and reasonable.",
+      "name": "Alana C.",
+      "date": "10/31/2013",
+      "location": "Annandale, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 75,
+      "text": "the service was done well and in a timely manner.",
+      "name": "Fred B.",
+      "date": "10/13/2013",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 76,
+      "text": "The technician was very helpful explaining things about why my washer wasnt working. He arrived in a timely fashion and was very thorough and courteous. I would use this company again and recommend them with confidence.",
+      "name": "Kim H.",
+      "date": "10/3/2013",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 77,
+      "text": "They responded quickly and replaced my icemaker. Unfortunately they had to return to replace an additional part to complete the job. The repair was fairly expensive, but it was completed satisfactory.",
+      "name": "Mitch M.",
+      "date": "9/5/2013",
+      "location": "Burke, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 78,
+      "text": "Called me when they were on there way to my apartment and waited for me to arrive as I was caught in traffic. diagnosed the problem right away and proceded to repair the dishwasher in record time. Worked efficiently and cleaned up afterwards.",
+      "name": "Fernand E.",
+      "date": "9/5/2013",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 79,
+      "text": "Make sure you negotiate the price. I did not and my wife yelled at me for paying too much.",
+      "name": "Jason F.",
+      "date": "8/20/2013",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 80,
+      "text": "I spoke to Pat ,she was awesome. She was very pleasant and flexible in co- ordinating the repair. I don't know if what I was charged is the normal fees, but time will tell about the quality of work. The Technician that was scheduled to repair was also, very pleasant and informative about the appliance that needed to be repaired.",
+      "name": "Vj M.",
+      "date": "8/12/2013",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 81,
+      "text": "The repairman from A2Z was prompt and courteous and diagnosed the problem quickly. He offered a solution at a reasonable cost and fixed my washer on the spot. An earlier technician who had also offered a quote said it was a different and far more expensive issue. It turned out that A2Z was not only correct, but they saved me a great deal of money. My washer is running better than ever, and I couldn't be more pleased.",
+      "name": "Peter D.",
+      "date": "8/1/2013",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.5
+  },
+  {
+      "id": 82,
+      "text": "The technician was punctual, courteous and was able to diagnose the problem within 5 minutes. He was very efficient, and answered all my questions. I would highly recommend this company for their ethical business practices. I am recommending them to my friends and will use them again myself.",
+      "name": "Kevin L.",
+      "date": "7/29/2013",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 83,
+      "text": "A2Z was great! They called me within minutes of me completing the quote request. I hired them for the work, they were in time fir the appointment and fixed my refrigerator right way. I would use them again.",
+      "name": "Chiquita E.",
+      "date": "7/28/2013",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 84,
+      "text": "Promptly returned my request for quote. Had technician in my area on same day. Arrived when scheduled; diagnosed problem quickly; had parts on hand; completed the work in less than 1-hr. Cleaned up and made suggestion to change washing machine hoses.Very pleased with job and cost was fair.",
+      "name": "Matt D.",
+      "date": "7/20/2013",
+      "location": "Vienna, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 85,
+      "text": "They explained a lot about my dishwasher and how to maintain it for the future to get the most out of it before needing a new one. The repair saved me from having to buy a new one right now. I would recommend them and use them again for other appliance issues I am sure I will have in the future.",
+      "name": "Lauren H.",
+      "date": "7/17/2013",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 86,
+      "text": "Tech was early and called prior advising same. Price was excellent for diagnosis. Would recommend and use again for any other issues.",
+      "name": "Walter F.",
+      "date": "7/17/2013",
+      "location": "Manassas, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 87,
+      "text": "Customer service was SUPERB! Our dryer problems began the morning we were to fly out of town, I called from our destination and was able to schedule service the morning after we returned. They determined the problem immediately and were back with the part the next morning. I will use this company again!",
+      "name": "Mary W.",
+      "date": "7/14/2013",
+      "location": "Springfield, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 88,
+      "text": "After a couple of scheduling debacles with Sears repair service to fix a washing machine, i turned to HomeAdvisor for help. Literally within two minutes of my online inquiry, A2Z responded with a phone call, and this was at 6 p.m. on the Friday after July 4th. More amazing, however, was their ability to come on a holiday weekend SATURDAY (imagine that!) at the time they promised. I described the problem over the phone and they had the correct part on the truck and quickly fixed and tested the washer. This quality of service blew me away.",
+      "name": "John B.",
+      "date": "7/9/2013",
+      "location": "Reston, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 89,
+      "text": "Fast, efficient, great customer service and excellent work!",
+      "name": "Jim G.",
+      "date": "7/9/2013",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 90,
+      "text": "The BEST service ever!! highly recommended!!!!!!!!!!!!!",
+      "name": "Leo H.",
+      "date": "7/3/2013",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 91,
+      "text": "Showed up on time. Once the repair guy figured out what was wrong took his time to explain problem to me. Fixed my washer and dryer quickly. Didn't leave a mess behind.",
+      "name": "Dorothy H.",
+      "date": "6/27/2013",
+      "location": "Centreville, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 92,
+      "text": "I did not actually complete the repair, but they provided a same day diagnostic for $25. Very efficient and professional.",
+      "name": "Terri M.",
+      "date": "6/26/2013",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 93,
+      "text": "Quresh seemed incredibly knowledgeable and very busy and had an apprentice with him. They came, looked over my dishwasher and declared it needed a new water inlet hose which would cost $250 installed. They installed it and were gone and I thought my day was saved. Unfortunately, the impeller was also not working properly and they weren't able to diagnose the issue until they returned to my house the next day. The repair cost was astronomical - but that's the standard for replacing a dishwasher motor. My dissapointment was that this wasn't identified earlier and whie I appreciate their offers to rectify the situation, I was dissapointed.",
+      "name": "Pea S.",
+      "date": "1/28/2011",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 94,
+      "text": "Very quick response time. Very courteous. Willing to accept e-mail statement of the problem with jpg picture of broken part along with model number etc in order to avoid the need for a diagnostic visit. Reasonably priced.",
+      "name": "Jane H.",
+      "date": "1/27/2011",
+      "location": "Hyattsville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 95,
+      "text": "he was efficient and professional",
+      "name": "James W.",
+      "date": "1/19/2011",
+      "location": "Chevy Chase, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 96,
+      "text": "Prompt, courteous and thorough.",
+      "name": "Bonnie L.",
+      "date": "1/11/2011",
+      "location": "Sterling, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 97,
+      "text": "Same day service, arrived on time with the right parts. Fixed my dishwasher problems on the first call.",
+      "name": "Wil W.",
+      "date": "1/10/2011",
+      "location": "Reston, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 98,
+      "text": "Very prompt, efficient, and helpful; was very knowledgeable about the Bosch dishwashers; some I called had no experience with these German makes.",
+      "name": "Peter K.",
+      "date": "1/7/2011",
+      "location": "Chevy Chase, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 99,
+      "text": "Showed up exactly on time and called from the front door when I didn't hear him knock. Came in and replaced the part on the washing machine but also showed me where another piece was leaking. Replaced that part for just the cost of the part with no added labor. Very friendly guy and had suggestions on future appliance purchases (Stuff not to buy because of repairs, etc). Very happy with the service.",
+      "name": "Ronald H.",
+      "date": "1/6/2011",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 100,
+      "text": "Technician called to advise arrival time. Explained service charge and any other changes if repair needed. Technician arrived on time, worked clean, efficient and skillful. Very satisfied with repair. Will keep in mind for future work.",
+      "name": "Brenda H.",
+      "date": "1/6/2011",
+      "location": "Suitland, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 101,
+      "text": "Responded within 2 minutes, same-day service, repaired my side-by-sdide fridge w/ out issues, and I am completely happy with the professional results.",
+      "name": "Christina H.",
+      "date": "1/5/2011",
+      "location": "Vienna, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 102,
+      "text": "Were able to come out the same day. Very efficient.",
+      "name": "Tameka O.",
+      "date": "12/13/2010",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 103,
+      "text": "He knows Miele washing machine, came quickly, and performed well.",
+      "name": "Patrick H.",
+      "date": "12/9/2010",
+      "location": "Potomac, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 104,
+      "text": "The technician came out the same evening my stove stop working and quickly found the problems, replaced the parts, and it is working fine.",
+      "name": "Sandra D.",
+      "date": "12/9/2010",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 105,
+      "text": "Excellent service! I would be happy to work with them again!",
+      "name": "Elliott P.",
+      "date": "11/29/2010",
+      "location": "Lorton, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 106,
+      "text": "They arrived at my door within 2 hours of the call. Replaced my ailing refrigerator compressor and showed me how to avoid future problems. Very good.",
+      "name": "Elaine R.",
+      "date": "11/18/2010",
+      "location": "Silver Spring, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 107,
+      "text": "Technician arrived early; was extremely professional and repaired the appliance satisfactorily.",
+      "name": "Melvin S.",
+      "date": "11/4/2010",
+      "location": "Hyattsville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 108,
+      "text": "I found the repairman to be skilled, respectful and fair. I was very pleased with the outcome.",
+      "name": "C.jeanne V.",
+      "date": "11/4/2010",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 109,
+      "text": "They called immediately upon entering info into Service Magic. The person who called attempted to diagnose the issue, which I found to be helpful. They showed up on time and was very professional. Very reasonable on price and fixed the issue. Our dryer had multiple issues and they returned a second time to fix an additional issue which was not apparent the first time.",
+      "name": "Bryan K.",
+      "date": "11/2/2010",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 110,
+      "text": "Came quickly and did job as promised. Good experience.",
+      "name": "Tara W.",
+      "date": "10/12/2010",
+      "location": "Chantilly, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 111,
+      "text": "the service was very timely and the professional knew exactly what the problem was upon me describing it to him",
+      "name": "Clay B.",
+      "date": "10/9/2010",
+      "location": "Hyattsville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 112,
+      "text": "Fast and thorough",
+      "name": "Ronald B.",
+      "date": "9/27/2010",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 113,
+      "text": "Provided a service rep who investigated the problem and met my expectations",
+      "name": "Mike K.",
+      "date": "9/26/2010",
+      "location": "Lorton, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 114,
+      "text": "Called Servicemaster at 8am, got a call from A2Z while I was still on with Servicemaster- they booked me for an appointment to fix my fridge same day between 10 and 12. They called at a few minutes to 10, said they would be there in 20-30 minutes. They arrived about 25 minutes later, and by 5 past noon my fridge was back up and running- they even put my food back in an orderly fashion. Friendly, efficient, and fairly priced- would definitely use them again.",
+      "name": "Todd J.",
+      "date": "9/8/2010",
+      "location": "Bethesda, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 115,
+      "text": "Mr. Q is a pro and he knows the way around the washing machines, at least that is what I hired him for. He was quick to respond and figure out the issue. I also hired another guy before him but he couldn't diagnose the problem. Thanks Q",
+      "name": "Rk K.",
+      "date": "9/6/2010",
+      "location": "Mclean, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 116,
+      "text": "Right on time and very professional.",
+      "name": "Barkley K.",
+      "date": "8/27/2010",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 117,
+      "text": "A representative from A2Z called immediately after I made my inquiry. When I called back on Monday, they offered to send someone the same day. The service was done quickly, and the prices were very reasonable. Both the person I spoke with on the phone and the repair tech were very friendly and seemed eager to please. I would use them again.",
+      "name": "June P.",
+      "date": "8/19/2010",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 118,
+      "text": "Good job.",
+      "name": "Christin L.",
+      "date": "8/11/2010",
+      "location": "Manassas, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 119,
+      "text": "Quite pleased - called as soon as I submitted my request. I didn't spend too much time comparing prices, but I had the metal hoses replaced and it came to about $230. It was quick and thorough, no complaints.",
+      "name": "Shaun K.",
+      "date": "8/7/2010",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 120,
+      "text": "Great ! Fantastic and very knowledgeable.",
+      "name": "Lauren W.",
+      "date": "8/6/2010",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 121,
+      "text": "The first visit was promptly scheduled and they arrived on time. The technician, Quraish, was exceptionally courteous, professional, efficient and clean. He quickly diagnosed the problems and ordered the parts immediately. When the parts arrived, he returned, repaired the downdraft vent, and advised us of the warranty on parts and labor. I am absolutely impressed with his work, fair prices, and excellent service. I would HIGHLY recommend Quraish to friends and family!",
+      "name": "Thomas G.",
+      "date": "7/21/2010",
+      "location": "Triangle, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 122,
+      "text": "It was a great experience, he knew what was wrong and fixed everything in approximately an hour. Would recommend him and will use his services again, if need be. Shirley Williams",
+      "name": "Shirley W.",
+      "date": "7/19/2010",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 123,
+      "text": "They came out to fix my dishwasher, showed up on time and fixed the problem very quickly.",
+      "name": "Tom B.",
+      "date": "7/15/2010",
+      "location": "Falls Church, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 124,
+      "text": "Came quickly, worked efficiently, was super friendly and my combo unit works perfectly!",
+      "name": "Larissa M.",
+      "date": "7/12/2010",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 125,
+      "text": "A2Z evaluated Whirlpool washers. Said transmission was broken, and would cost more to repair than by new washer. Charged basic call fee of $59.95.",
+      "name": "Caroline D.",
+      "date": "7/10/2010",
+      "location": "Rockville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 126,
+      "text": "They came as promissed and were very professional",
+      "name": "Irene K.",
+      "date": "7/8/2010",
+      "location": "Falls Church, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 127,
+      "text": "Came soon after contact, performed professionally and in good time.",
+      "name": "Jean S.",
+      "date": "6/30/2010",
+      "location": "Rockville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 128,
+      "text": "The service person was very knowledgable about refrigerators and worked to find the problem right away. However, I was given a window of time for him to arrive and had to call to find out when he would arrive after waiting 20 additional minutes after his arrival window past.",
+      "name": "Cheryl B.",
+      "date": "6/12/2010",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 129,
+      "text": "Quarish has been diligent in helping us resolve a problem that had many problems. He responded to our call immediately and diagnosed our refridgerator issues quickly.",
+      "name": "Mary ann N.",
+      "date": "6/10/2010",
+      "location": "Burke, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 130,
+      "text": "No problems and quick service. GREAT!",
+      "name": "Angie W.",
+      "date": "6/1/2010",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 131,
+      "text": "Prompt same day service to my broken ice maker. The two man team addressed the issues, thoroughly explained the issue and repaired.",
+      "name": "Doug M.",
+      "date": "5/24/2010",
+      "location": "Vienna, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 132,
+      "text": "Very quick response. Two techs arrived at my house within 90 minutes and diagnosed the problem. Reasonably priced and seemed honest.",
+      "name": "Bill R.",
+      "date": "5/21/2010",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 133,
+      "text": "I woke to find my refrigerator bottom freezer leaking water and melted popcicles, called Sears repair and quickest they could get to me was a week from next Tuesday?? A2Z came within an hour of being called. Diagnosed and Fixed the problem in less than an hour. He had part with him. Cost a little more than I expected but he gave me a discount for first time repair visit. Plus, he completed the work quickly and I didn't have to miss a full day's work. I'm very pleased with his work and will call again next appliance failure I have.",
+      "name": "Kathryn M.",
+      "date": "5/14/2010",
+      "location": "Triangle, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 134,
+      "text": "A2Z was very responsive to my request and fixed my washing machine within two hours of my initial Service Magic request. Quick and easy!",
+      "name": "Steve M.",
+      "date": "5/14/2010",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 135,
+      "text": "Called me within minutes of me pressing Submit button on Service Magic site. Came next day and fixed my dishwasher in under one hours. First class company and friendly too.",
+      "name": "Stephen M.",
+      "date": "5/11/2010",
+      "location": "Silver Spring, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 136,
+      "text": "The two gentlemen were courteous, clean, and professional. They helped me out more than I thought. I got a new refridgerator gasket liner and info on my fridge. *****",
+      "name": "Liz C.",
+      "date": "5/10/2010",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 137,
+      "text": ".Knowledgeable technician serviced my appliance. I am super happy with them. I will definitely put them on speed dial.",
+      "name": "Maurice K.",
+      "date": "5/7/2010",
+      "location": "Hyattsville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 138,
+      "text": "Very quick response. Repairman not only made repair in timely fashion, but took the time to show me, in detail, what the problem was with my all-in-one, washer/dryer combo. I'd recommend them to others and wouldn't hesitate to use them again.",
+      "name": "Terri G.",
+      "date": "5/4/2010",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 139,
+      "text": "Very Pleasant office staff and technician. It was a very easy experience! Thanks!",
+      "name": "Bob R.",
+      "date": "4/26/2010",
+      "location": "Manassas, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 140,
+      "text": "Jofre Vaca was my specialist. He was wonderful!! He diagnosed the problem and went so far as to use the computer to help me visualize and understand what was happening. Together we found the culprit and discussed the replacement cost. I was able to make an informative decision from that point on. Thanks for sending Jofre, he was a blessing.",
+      "name": "Zyangquelyn P.",
+      "date": "4/26/2010",
+      "location": "Bowie, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 141,
+      "text": "A2Z arrived same day diagnosed the problem with the oven: a faulty broler ignitor, had the part on the truck and made the repair all in one visit. Problem soved. Thanks!",
+      "name": "Chris C.",
+      "date": "4/23/2010",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 142,
+      "text": "when they came to fix the garabge disposal they were very nice and got it done very quick and i would recommend to my friends thanks",
+      "name": "Don K.",
+      "date": "4/15/2010",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 143,
+      "text": "Came right away, discussed options, repaired the dryer, it's working pefectly.",
+      "name": "Janis J.",
+      "date": "3/26/2010",
+      "location": "Bethesda, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 144,
+      "text": "The technician scheduled same day service (within 30 minutes!) and showed up as scheduled. He was courteous, clean and knowledgeable and replaced a broken inner oven door glass pane in about 30 minutes. The price seemed reasonable for the work involved. I would certainly call A2Z again for appliance repair.",
+      "name": "Jerry P.",
+      "date": "3/23/2010",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 145,
+      "text": "They were extremely prompt in replying to the request and very polite. The technician who came was on time, curteous and efficient. He quickly gave a diagnosis (motor dead) and a quote to fix the problem if we did not replace the dryer. We did replace the dryer but we only because of the age of the machine.",
+      "name": "Kathlee F.",
+      "date": "3/9/2010",
+      "location": "Silver Spring, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 146,
+      "text": "Fast respose and great work.",
+      "name": "Fletcher D.",
+      "date": "3/9/2010",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 147,
+      "text": "Hea asked for the units model number and based on our description her orderd a part. He called to say he was on his way and showed up with the correct part and fixed the washer in about 1 hour.",
+      "name": "Monica B.",
+      "date": "2/25/2010",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 148,
+      "text": "Very fast, professional. Very good job!!!!",
+      "name": "David D.",
+      "date": "2/23/2010",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 149,
+      "text": "I enjoyed their service greatly. They responsed quickly and politely. They answered all my questions without being condescending. They were quick with the repair even though they didn't have my part in stock it only took about two days to order.",
+      "name": "Tamara B.",
+      "date": "2/21/2010",
+      "location": "Haymarket, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 150,
+      "text": "HE FIXED MY DRYER DID A GOOD JOB",
+      "name": "Kevin B.",
+      "date": "2/15/2010",
+      "location": "Springfield, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 151,
+      "text": "Over two days they fixed our dryer, but then it turned out we needed an electrician to look at the outlet as well. I'm not clear as to why that was not identified on the first day. Still, the technician seemed to be very knowledgable and courteous and both days arrived on time. I would call them again for future appliance needs.",
+      "name": "Valentine B.",
+      "date": "2/6/2010",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 152,
+      "text": "The technician ran tests, clearly explained the problem based on test results, quoted the price, and performed the repairs on the spot. After the repairs were completed, he showed me the replaced part and explained what went wrong with it (an element was visibly burned out). Once the technician showed up, it took about 30 minutes. The unit is working.",
+      "name": "Michael R.",
+      "date": "2/4/2010",
+      "location": "Great Falls, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 153,
+      "text": "The company showed up as scheduled, got the symptoms of the problem and quickly diagnosed the problem. He told me up front how much it would cost to fix the problem, depending on what was wrong. He was very professional and showed me what was going on as he was diagnosing the problem. After he finished, he cleaned up the area and was on his way.",
+      "name": "Andrew O.",
+      "date": "2/4/2010",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 154,
+      "text": "very thorough, on time. did a good job",
+      "name": "Kerry F.",
+      "date": "2/3/2010",
+      "location": "Chevy Chase, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 155,
+      "text": "very good",
+      "name": "Bruce D.",
+      "date": "2/1/2010",
+      "location": "Chevy Chase, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 156,
+      "text": "Two techs arrived on schedule. They were professional and quickly diagnosed and fixed the problem we were having with our refridgerator. They also cleaned the refridgerator coils (extra charge of course). Be aware that they are expensive - I estimate that their 45 minutes here earned them $200 per man-hour.",
+      "name": "Edward J.",
+      "date": "1/29/2010",
+      "location": "Rockville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 157,
+      "text": "Completed the work and was on time for the appointment. Good communication",
+      "name": "Monica L.",
+      "date": "1/26/2010",
+      "location": "Greenbelt, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 158,
+      "text": "They were friendly, professional, got the job done. They seemed to run a bit late on the whole, though.",
+      "name": "David K.",
+      "date": "1/9/2010",
+      "location": "Burke, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 159,
+      "text": "I called them on a Saturday morning and they had someone out there that day. I was really pleased.",
+      "name": "Lisa J.",
+      "date": "1/6/2010",
+      "location": "Columbia, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 160,
+      "text": "Very professional. Delivered proper diagnostic in less than 10 minutes with my washing machine. (The previous repairman from a large repair company in Virginia that I had picked out off the yellow pages was there 1 hour and misdiagnosed the problem). A2Z did a great job and I know where to go in the future.",
+      "name": "Eliane A.",
+      "date": "12/29/2009",
+      "location": "Springfield, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 161,
+      "text": "The technician was very knowledgeable and discovered the problem I was having. He ordred the part and had us back in service very quickly. A+ service and communication.",
+      "name": "Maurice K.",
+      "date": "12/21/2009",
+      "location": "Hyattsville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 162,
+      "text": "they came the very day I called. They thought that the heating element was not working but first clean the dryer of all the lint that had build up in the machine. They tested the element which show it was working but they explained that it is still possible the element was not working up to par. Called them later to say the element did need replaced and they had to order the part, form manufactor. But they kept me inform all the way and came out the same the day they recieved the part. Will recommend to anyone and will use them again",
+      "name": "Kathy B.",
+      "date": "12/10/2009",
+      "location": "Manassas, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 163,
+      "text": "Very professional and completed the job very promptly. I was very pleased. About nine months later my refrigerator broke down again and he came back, provided an honest assessment (buying a new one would be more cost effective than have it repaired) and only charged me a minimum amount for coming in. I would not hesitate to refer the company to my family and friends.",
+      "name": "Victoria F.",
+      "date": "12/8/2009",
+      "location": "Falls Church, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 164,
+      "text": "Very prompt, very professional, well priced, I would highly recomend this company",
+      "name": "Deborah H.",
+      "date": "12/5/2009",
+      "location": "Chevy Chase, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 165,
+      "text": "they caled me in minutes, then stop by my home and fixed in an hour.",
+      "name": "Sreenivas B.",
+      "date": "11/15/2009",
+      "location": "Manassas, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 166,
+      "text": "JuJuan (I think that was his name) worked very hard and over several days, to repair my 23 yr. old Crown range, which he did. He was smart and tenacious and did NOT tell me to buy a modern range, but just kept working at it until it was fixed - with the help of Belgrove Appliance in N.Y., who specializes in Crown ranges and found the part for us that was needed.",
+      "name": "Rosemarie H.",
+      "date": "11/14/2009",
+      "location": "Rockville, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 167,
+      "text": "first to call - within 1 minute of using the web site - and they arrived within the hour.",
+      "name": "Todd F.",
+      "date": "10/29/2009",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 168,
+      "text": "Another contractor told us the entire microwave needed to be replaced. A2Z looked at the unit and said it could be fixed for a reasonable fee. The unit was fixed 2 days later. We would definitely hire them again and are very happy with the repair and the cost. Much cheaper than total replacement!",
+      "name": "April M.",
+      "date": "10/17/2009",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 169,
+      "text": "We had some issues with communication concerning appointment times, but overall the service was quite good. Appointment times were not respected, but once we were able to connect all went well. The machine was fixed at a low cost, it was left working well, the work area was left cleaner than before he began and the gentleman was courteous. The communications issues were tolerable in order to get my dishwasher working.",
+      "name": "Carole S.",
+      "date": "10/15/2009",
+      "location": "Burke, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 170,
+      "text": "Sandeep was very professional and courteous. He offered additional guidance and home maintenance tips which were greatly appreciated. I have A2Z's business card and will definitely use their services in the future.",
+      "name": "Lajeune C.",
+      "date": "10/10/2009",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 171,
+      "text": "real good!",
+      "name": "Ellen G.",
+      "date": "10/2/2009",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 172,
+      "text": "Easy to make an appointment. Reasonable charges and very professiona.l",
+      "name": "Andrew S.",
+      "date": "9/29/2009",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 173,
+      "text": "A2Z responded quickly, the technicians were extremely courteous and professional, keeping us informed about when they would arrive, completed the job well, on time and at a reasonable price.",
+      "name": "Melinda H.",
+      "date": "9/19/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 174,
+      "text": "I hired A2Z to repair my refrigerator. They were able to make the repair on the same day that I called. The price was higher than I had hoped for, but they did a great job. Very professional and knowlegable.",
+      "name": "Donna K.",
+      "date": "9/16/2009",
+      "location": "Manassas, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 175,
+      "text": "I used A2Z to repair my dryer. A technician came out to fix the dryer on Friday 9/11/09 and it was working fine when he left. I had to call him back on 9/15/09 because the dryer seemed to have the same problem (a squeaky sound). The technician came back and took the dryer apart to look at the pulley. The first time he came to my house he replaced two rollers. I felt that the price was high the first visit but I wasn't charged for the second visit. During the second visit he did not replace the pulley because he couldn't get the dryer to make a same sound that we heard after the first visit. He said he would come back if necessary.",
+      "name": "Mel B.",
+      "date": "9/15/2009",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 176,
+      "text": "A2Z responded immediately via phone. A2Z worked very hard to schedule my appointment for the same day, but we could not sync our schedules. Nevertheless, A2Z scheduled and arrived on Labor Day Monday, and Ammir fixed the problem very quickly. Ammir was extremely professional and courteous. Excellent work!",
+      "name": "Charles C.",
+      "date": "9/8/2009",
+      "location": "Gainesville, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 177,
+      "text": "I had to have our Kitchenaid dishwasher door repaired and A2Z Appliance Service contacted me within moments of my posting the job on ServiceMagic. They showed up about 40 minutes later and fixed it perfectly. They really were prompt and efficient and fairly priced. I couldn't be any happier and will definitely use this company again when I have appliance repair need. I highly recommend them to you.",
+      "name": "Christine C.",
+      "date": "9/7/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 178,
+      "text": "Technicians were professional and courteous...very quality service...would use again and reccommend to friends...",
+      "name": "Daniel M.",
+      "date": "9/5/2009",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 179,
+      "text": "My washer would require costly repairs and A2Z was willing to provide a discount towards the cost. This was a very good experience despite the reason for the call :)",
+      "name": "Ms B.",
+      "date": "8/28/2009",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 180,
+      "text": "Needed dishwasher repair and refrigerator diagnosis. Our technician was prompt and called before he came to my home as well as courteous and very personable. I felt at ease with him and safe. He was professional in his work and tidied up the floor and countertop after his work. He gave me options and quoted reasonable costs to me. Never did I feel like he was dishonest. He repaired my refrigerator and attempted to buy me time with the dishwasher which was, unfortunately, a lost cause. I would highly reccommend this company for services needed. They are family oriented and hard working. A2Z gets my housekeeping seal of approval.",
+      "name": "Deb S.",
+      "date": "8/26/2009",
+      "location": "Clifton, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 181,
+      "text": "Arrived as promised. Knowledgeable and effective technicians. Would use them for other appliances and recommend.",
+      "name": "Joe S.",
+      "date": "8/25/2009",
+      "location": "Bethesda, MD",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 182,
+      "text": "Really nice and concerned people and very quick to respond. My particular issue apparently was a difficult one to diagnose and take care of. I had to call them back for three visits until it was finally resolved. The dryer is once again humming. It would have been nice if they could have taken care of it in one visit, but the owner said that this was 1 in hundreds of issues, that was apparently difficult to pin down. I do believe him. The second visit required a cleaning which was not done the first time,but they charged me a greatly reduced fee for this. The third time back, I was not charged anything. I do think they are fair and honest.",
+      "name": "Michael F.",
+      "date": "8/10/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 183,
+      "text": "Called at 11:30AM and at 2:30PM my clothes dryer was fixed and operational again. What more can you ask?",
+      "name": "Fernando A.",
+      "date": "8/8/2009",
+      "location": "Falls Church, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 184,
+      "text": "So far the repair to my dishwasher appears to be fine. A2Z was prompt and professional.",
+      "name": "Suzanne P.",
+      "date": "7/27/2009",
+      "location": "Centreville, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 185,
+      "text": "Called me within minutes of putting my request in and were in the area at that time so came right over to look at my range exhaust hood. Where they first thought it was the fan (also my first inclination) they then realized it may just be the switch. Given the switch was the easier and least expensive item, they opted to start there. Got it ordered and came back a day earlier than they estimated. Quick installation and they were right, that was the problem. Professional, friendly and prompt. Would highly recommend and will call again if I have appliance problems.",
+      "name": "Anthony D.",
+      "date": "7/23/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 186,
+      "text": "Service Magic did terrific job setting us up with this vendor. A2Z arrived early, did a good job, at a very reasonable rate. The problem was fixed much more quickly than i expected.",
+      "name": "David G.",
+      "date": "7/14/2009",
+      "location": "Fairfax, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 187,
+      "text": "Great Service",
+      "name": "Noah S.",
+      "date": "7/11/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 188,
+      "text": "I was impressed with the efficiency of Mohammed or his associate. He instantly diagnosed the problem with my Maytag washer and replaced a part.",
+      "name": "Nancy G.",
+      "date": "7/7/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 189,
+      "text": "A very good job was done.",
+      "name": "Stephen W.",
+      "date": "7/4/2009",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 190,
+      "text": "I ended up getting a new dishwasher because after two visits, a third part was needed and had to be ordered. However, he was very nice and professional, charged me a reasonable amount for the work he did.",
+      "name": "Michael F.",
+      "date": "7/2/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 191,
+      "text": "Mr. Q came with part next day to fix my refrigerator. And also fix my washer at the same time. They are very efficient, reliable and courteous. I will us them all the time.",
+      "name": "Elizabeth C.",
+      "date": "7/2/2009",
+      "location": "Burke, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 192,
+      "text": "The technician was great. Explained what he was doing and why. The cost was stated up front and the technicians personality was awesome. I would recommend this company to my family and friends.",
+      "name": "Kevin B.",
+      "date": "6/27/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 193,
+      "text": "A2Z came directly in and diagnosed the problem and fixed it. A2Z stayed technician conducted himself in a professional manner during his visit to fix my appliance.",
+      "name": "Carol N.",
+      "date": "6/26/2009",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 194,
+      "text": "Mr Quraish and his colleague did a great job. They called to confirm their appointment, were on-time, quickly identified the problem and quickly repaired the problem. They were very professional and very clean during their visit. I will use their services again and would recommend them to my friends.",
+      "name": "James T.",
+      "date": "6/11/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 195,
+      "text": "They called right away to schedule a time to look at and repair our dryer; they arrived on time and made the necessary repairs, exlaining what was necessary before proceedng. I would recommend them to any other homeowner in need of appliance service.",
+      "name": "John C.",
+      "date": "6/5/2009",
+      "location": "Springfield, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 196,
+      "text": "Mr. Q. was on time, very polite, extremely professional and kind. His prices were reasonable and he was nice to my son and pets. I will definitely contact him in the future for other applice repairs!",
+      "name": "Sara M.",
+      "date": "5/22/2009",
+      "location": "Springfield, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 197,
+      "text": "I am a building engineer and deal with contractors everyday and I can tell you with out a doubt that he is very professional and he understands great service and knows his trade very well. Thanks",
+      "name": "Barry D.",
+      "date": "5/21/2009",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 198,
+      "text": "prompt, courteous, knowledgeable, professional",
+      "name": "Nashid S.",
+      "date": "5/21/2009",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 199,
+      "text": "They called immediately after we sent the request, called again to verify time of arrival, arrived precisely on time and completed the job successfully.",
+      "name": "Karen C.",
+      "date": "5/6/2009",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 200,
+      "text": "They had the best price, came when they said they would and gave us a 90 day warranty on the work.",
+      "name": "Bob A.",
+      "date": "5/3/2009",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 201,
+      "text": "Technician was prompt, courteous, and knowledgable. Dispatcher gave a 1 hour window for arrival so I didn't have to wait all day and I got same day service. My washing machine is working fine now. I am a satisfied customer.",
+      "name": "Lin D.",
+      "date": "5/3/2009",
+      "location": "Washington, DC",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 202,
+      "text": "They were very prompt; kept me advised of what they were doing. Diagnosed the problem with my dishwasher immediately; had the part on their truck and were done in an hour.",
+      "name": "Linda S.",
+      "date": "4/24/2009",
+      "location": "Annandale, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 203,
+      "text": "They came promptly, analyzed the problem, and fixed it. They cleaned up after themselves, and their charge was very reasonable. I would certainly call on them again.",
+      "name": "Edith B.",
+      "date": "4/19/2009",
+      "location": "Annandale, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 204,
+      "text": "They came to fix my dishwasher at a time that was convenient for me so that I did not have to miss work. They had the part in their supplies and fixed it immediately.",
+      "name": "Lisa D.",
+      "date": "4/11/2009",
+      "location": "Arlington, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 205,
+      "text": "The technicians were extremely professional and polite. They explained the probem in detail. They arrived on time, cleaned up afterward and for return visits called to schedule times in advance. I was amazed that they came out within the hour on the first call. I will tell all of my friends and co-workers about A2Z and will definitely call them again if we need service. Thank you so much for your amazing work!!!",
+      "name": "Bryan L.",
+      "date": "4/8/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 206,
+      "text": "I hired the first company that called. Mr. Quraish of A2Z appliance arrived at the time agreed upon and performed the repair in a reasonable amount of time. I am very satisfied with my dryer repair.",
+      "name": "Janet G.",
+      "date": "3/27/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 207,
+      "text": "Very quick to arrive and the repair was done promptly. Very professional",
+      "name": "Paul D.",
+      "date": "3/23/2009",
+      "location": "Falls Church, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 208,
+      "text": "Excellent service. I was called a couple of times to be informed about the technician's arrival. Service was top-notch.",
+      "name": "Rekha N.",
+      "date": "3/23/2009",
+      "location": "Fairfax Station, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 209,
+      "text": "The service was excellent! They were able to service us the same day and they took their time explaining the problem every step of the way. A2Z team were very cosiderate and friendly and they made us feel more like friends than customers. I would definitely use this team again.",
+      "name": "Debra D.",
+      "date": "3/17/2009",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 210,
+      "text": "i rec'd feedback less than 5min after submitting an online request. A2Z were subject matter experts for repair of dryer. they were withing my budget, timely, and great customer service. i'd definitely refer them to others...a job well done!",
+      "name": "Nicole T.",
+      "date": "3/5/2009",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 4.0
+  },
+  {
+      "id": 211,
+      "text": "This company is amazing! My washing machine broke down on a holiday weekend. I used the contractor.com / service magic to find someone to fix it. Within 1 minute of filling out the online form A 2 Z Appliance Service called and within an hour they were at my home fixing the machine and for a very reasonable price. I love this company and will recommend them to everyone!!!!!!",
+      "name": "Debbie E.",
+      "date": "2/14/2009",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 212,
+      "text": "The repairman called within minutes of requesting service on our 10-year-old Maytag. He and his assistant worked quickly and found the leaking seal. He was honest and said the repair would be too expensive to be worth doing on this machine, but that eventually would cause the transmission to fail. Meanwhile we could safely use the machine with only a minor trickle of water on the basement floor till we decided on a replacement. He even advised on his experience with various brands and models now available that seemed to need the least service. Good service, small reasonable charge for diagnosis and made sure we didn't waste money.",
+      "name": "Dan M.",
+      "date": "2/6/2009",
+      "location": "Woodbridge, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 213,
+      "text": "Did a excellent job at a fair price",
+      "name": "Tim P.",
+      "date": "1/21/2009",
+      "location": "Fairfax Station, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 214,
+      "text": "awesome",
+      "name": "Jeffrey K.",
+      "date": "1/19/2009",
+      "location": "Ashburn, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 215,
+      "text": "I received a call back within seconds from submitting my request. Although the other two companies called, 1 15 minutes later and the other 30 minutes later, I took A2Z just for their ingenuity for returning calls.",
+      "name": "Sandra F.",
+      "date": "1/14/2009",
+      "location": "Stafford, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 216,
+      "text": "On time, very professional and completed the job in approximatley 15 minutes. No complaints from me and I highly recommend A2Z for work. They will get my future business.",
+      "name": "David C.",
+      "date": "12/31/2008",
+      "location": "Alexandria, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 217,
+      "text": "Initiated the call at 7am lChristmas Eve morning, ike they said they would. The service guy was here in the window they specified (9-11). Courteous and efficient, my oven was working in less than 30 minutes! I was able to get all my last-minute baking done with time to spare. Nash Khan saved Christmas!",
+      "name": "Ralph R.",
+      "date": "12/25/2008",
+      "location": "Haymarket, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
+  },
+  {
+      "id": 218,
+      "text": "They responded very quickly, came to the house the next morning and had completed the repairs within 18 hours of my inquiry.",
+      "name": "Christi J.",
+      "date": "12/9/2008",
+      "location": "Fairfax Station, VA",
+      "company": "A2Z Appliance Service",
+      "rating": 5.0
   }
 ]

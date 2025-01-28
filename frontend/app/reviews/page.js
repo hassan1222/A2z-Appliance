@@ -81,7 +81,7 @@ export default function Reviews() {
     <div>
       <HeroSec
         imageUrl="/home/review.svg"
-        title="Review"
+        title="What our customers say about us"
         subtitle="We Fix all Brands, From A to Z!"
       />
       <div className="py-10 px-6 max-w-[90%] mx-auto">
