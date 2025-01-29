@@ -154,7 +154,7 @@ export default function page() {
   const reviewIndices = [7,8];
   return (
     <div>
-      <HeroSec imageUrl="/home/oven.svg" title="Ready to Cook Again? Schedule Your Range/Oven Repair!" subtitle="Microwave repair"/>
+      <HeroSec imageUrl="/home/Microwave.webp" title="Ready to Cook Again? Schedule Your Range/Oven Repair!" subtitle="Microwave repair"/>
       <ServiceContent {...data}/>
       {/* <ReviewSection reviewIndices={reviewIndices} /> */}
       <Reviews reviews={reviews}/>

@@ -174,7 +174,7 @@ export default function page() {
   return (
     <div>
       <HeroSec
-        imageUrl="/home/heating.svg"
+        imageUrl="/home/HVAC.webp"
         title="Expert HVAC Repair Services | A2Z Heating & Cooling Pros"
         subtitle="Heating and air conditioning repair"
       />

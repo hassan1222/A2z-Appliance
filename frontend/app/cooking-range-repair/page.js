@@ -141,7 +141,7 @@ export default function page() {
 
   return (
     <div>
-      <HeroSec imageUrl="/home/electric.svg" title="Gas/Electric Ranges and Wall Ovens Repair Services" subtitle="Gas range repair" />
+      <HeroSec imageUrl="/home/Electric_Stove.webp" title="Gas/Electric Ranges and Wall Ovens Repair Services" subtitle="Gas range repair" />
       <ServiceContent {...data} />
       {/* <ReviewSection reviewIndices={reviewIndices} /> */}
       <Reviews reviews={reviews}/>

@@ -80,7 +80,7 @@ export default function Reviews() {
   return (
     <div>
       <HeroSec
-        imageUrl="/home/review.svg"
+        imageUrl="/home/Reviews.webp"
         title="What our customers say about us"
         subtitle="We Fix all Brands, From A to Z!"
       />

@@ -5,10 +5,14 @@ import Link from "next/link";
 const BlogCard = ({ image, badge, title, description,alt, link }) => {
   return (
     <Link href={link}>
-    <div className="w-full rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
+    {/* <div className="w-full rounded-lg overflow-hidden transform hover:scale-105 transition duration-300">
       <div className="flex justify-center w-full mx-auto max-w-[400px]">
         <div className="relative ">
-        <img  src={image} alt={alt} className="object-cover object-center" />
+        <img  src={image} alt={alt} className="object-cover object-center" /> */}
+        <div className="w-full  overflow-hidden transform hover:scale-105 transition duration-300">
+      <div className="flex justify-center w-full mx-auto max-w-[400px]">
+        <div className="relative w-full h-[300px]">
+        <img  src={image} alt={alt} className="object-cover object-center rounded-lg w-full h-full" />
         <span className="absolute right-[3%] top-[3%] border-2 border-[#082556] text-xs  sm:text-sm  text-white bg-primary px-2 sm:px-4 py-1 rounded-md uppercase font-semibold">
           {badge}
         </span>

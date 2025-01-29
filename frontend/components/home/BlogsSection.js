@@ -11,21 +11,21 @@ const blogs = [
   {
 
     id: 1,
-    image: "/blog/blog1.png",
+    image: "/blog/blog1.webp",
     badge: "Dryer",
     title: "The Essential Guide to Refrigerators",
     description: "Refrigerators keep food fresh. This guide covers functions, issues, and repairs.",
   },
   {
     id: 2,
-    image: "/blog/blog2.png",
+    image: "/blog/blog4.png",
     badge: "Dryer",
     title: "The Ultimate Guide to Washers & Dryers",
     description: "Essential tips and repairs for maintaining washers and dryers efficiently.",
   },
   {
     id: 3,
-    image: "/blog/blog3.png",
+    image: "/blog/blog3.webp",
     badge: "Dryer",
     title: "The Ultimate Guide to Garbage Disposals",
     description: "Garbage disposals efficiently handle kitchen food waste.",
