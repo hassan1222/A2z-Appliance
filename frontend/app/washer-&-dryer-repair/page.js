@@ -150,7 +150,7 @@ export default function page() {
   return (
     <div>
       <HeroSec
-        imageUrl="/home/washer.svg"
+        imageUrl="/home/Washer.webp"
         title="Quick Washer & Dryer Repair | A2Z Appliance Service"
         subtitle="Washer and dryer repair"
       />

@@ -159,7 +159,7 @@ export default function page() {
   return (
     <div>
 
-      <HeroSec imageUrl="/home/appliance.svg" title="All high-end American & European Appliances" subtitle="High-end appliance repair" />
+      <HeroSec imageUrl="/home/Appliances.webp" title="All high-end American & European Appliances" subtitle="High-end appliance repair" />
       <ServiceContent {...data} />
       {/* <ReviewSection reviewIndices={reviewIndices} /> */}
       <Reviews reviews={reviews}/>

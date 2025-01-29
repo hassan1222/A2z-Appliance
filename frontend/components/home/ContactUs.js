@@ -158,8 +158,11 @@ const ContactForm = () => {
             inputStyle={{
               width: '100%',
               border: '1px solid #d1d5db', 
-              // paddingLeft: '48px', 
+              paddingLeft: '48px', 
               fontSize: '1rem',
+              '@media (maxWidth: 640px)': {   // adjusts padding on small devices
+      paddingLeft: '20px',  
+    },
             }}
             inputProps={{
               name: 'phone',

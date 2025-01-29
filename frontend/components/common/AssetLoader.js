@@ -6,17 +6,17 @@ export const preloadedImageCache = new Map();
 
 const PRELOAD_IMAGES = [
   '/home/about.svg',
-  '/home/appliance.svg',
-  '/home/dishwasher.svg',
-  '/home/disposal.svg',
-  '/home/electric.svg',
-  '/home/frizer.svg',
-  '/home/heating.svg',
-  '/home/homeHero.svg',
-  '/home/oven.svg',
-  '/home/washer.svg',
+  '/home/Appliances.webp',
+  '/home/Dishwasher.webp',
+  '/home/garbage-disposal.webp',
+  '/home/HVAC.webp',
+  '/home/Refridgerator.webp',
+  '/home/Electric_Stove.webp',
+  '/home/HeroImage.webp',
+  '/home/Microwave.webp',
+  '/home/Washer.webp',
   '/home/blog.svg',
-  '/home/review.svg',
+  '/home/Reviews.webp',
 ];
 
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || '';
