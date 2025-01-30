@@ -19,10 +19,10 @@ const HeroSec = ({ imageUrl, title, subtitle }) => {
           src={imageSrc}
           alt={subtitle}
           fill
-          priority={true}
-          quality={75}
-          loading="eager"
-          fetchPriority="high"
+          // priority={true}
+          // quality={75}
+          // loading="eager"
+          // fetchPriority="high"
           className="object-cover object-center"
           sizes="100vw"
           placeholder="blur"
