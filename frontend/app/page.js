@@ -46,7 +46,7 @@ export default function Home() {
   ];
   return (
     <div>
-      <HeroSec imageUrl="/home/heroImage.webp" title="Same Day Appliance Repair with Warranty" subtitle="Appliance repair"/>
+      <HeroSec imageUrl="/home/Hero.webp" title="Same Day Appliance Repair with Warranty" subtitle="Appliance repair"/>
       <AboutUs/>
       <Services/>
       <Marquees/>
