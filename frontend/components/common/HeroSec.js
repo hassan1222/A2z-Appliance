@@ -5,7 +5,7 @@ import { preloadedImageCache } from './AssetLoader';
 
 const HeroSec = ({ imageUrl, title, subtitle }) => {
   // Get the base URL depending on environment
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || ''; // Will be empty in dev, full URL in prod
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || ''; 
 
   // Create object URL from preloaded image if available
   const imageSrc = preloadedImageCache.has(imageUrl) 
@@ -16,7 +16,7 @@ const HeroSec = ({ imageUrl, title, subtitle }) => {
     <div className="relative z-10">
       <div className="w-full h-[52vh] sm:h-[90vh]">
         <Image
-          src={imageSrc}
+          src={imageUrl}
           alt={subtitle}
           fill
           // priority={true}
