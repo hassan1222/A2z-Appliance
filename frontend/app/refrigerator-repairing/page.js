@@ -136,34 +136,39 @@ export default function page() {
       description: "Extremely prompt and showed up when they said. Kept me informed of what was going on. I am an absentee landlord. Told me that they would email me a receipt. I've not received it yet, work was done yesterday late afternoon. It was determined that the refrig. was not repairable and I was told I needed to buy a new one. A photo of the situation was sent to me. I had a little difficulty with understanding the phone conversations due to accents. Thought the service charge was very reasonable.",
     name: "Carol B.",
     location: "Herndon, VA",
-    rating: 5
+    rating: 5,
+    date: "8/8/2015",
     },{
     id: 2,
     description: "He came om a Sunday to repair a refrigerator that was above 50 degrees F.",
       name: "Victor H.",
       location: "Washington, DC",
-      rating: 5.0
+      rating: 5.0,
+      date: "1/7/2015",
     },
     {
       id: 3,
       description: "Que called immediately and got my refrigerator up and running ASAP!",
       name: "Jeannie C.",
     location: "Reston, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "11/4/2014",
     },
     {
       id: 4,
       description : "Technicians were extremely courteous and knowledgeable. They diagnosed my refrigerator problem right away, ordered the part, and had my refrigerator fixed in 48 hours. Would definitely do business with A2Z Appliances again!",
       name: "Nick O.",
       location: "Woodbridge, VA",
-      rating: 5.0
+      rating: 5.0,
+      date : "4/16/2014",
     },
     {
       id: 5,
       description: "My freezer kept frosting up. They came out the same day and fixed it in about 45 minutes and it's been fine ever since!",
       name: "Mary S.",
       location: "Springfield, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "1/12/2014",
     },
   ];
 

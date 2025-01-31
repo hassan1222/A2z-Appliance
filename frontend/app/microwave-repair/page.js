@@ -120,34 +120,39 @@ export default function page() {
       description: "Extremely prompt and showed up when they said. Kept me informed of what was going on. I am an absentee landlord. Told me that they would email me a receipt. I've not received it yet, work was done yesterday late afternoon. It was determined that the refrig. was not repairable and I was told I needed to buy a new one. A photo of the situation was sent to me. I had a little difficulty with understanding the phone conversations due to accents. Thought the service charge was very reasonable.",
     name: "Carol B.",
     location: "Herndon, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "8/8/2015",
     },{
     id: 2,
     description: "Did a good job. Came back to double check the repair and did not charge extra.",
     name: "John D.",
     location: "Washington, DC",
-      rating: 5.0
+      rating: 5.0,
+      date: "7/19/2015",
     },
     {
       id: 3,
       description: "No problem with the technician or the service for my convection microwave. The cost to repair was high but the repair was necessary. I did appreciate that the tech came the next day and had the necessary part on his truck -- did not have to wait for a parts order as had been the case with other companies in the past.",
     name: "Cheryl S.",
     location: "Washington, DC",
-      rating: 5.0
+      rating: 5.0,
+      date: "2/26/2015",
     },
     {
       id: 4,
       description: "Completed the work and was on time for the appointment. Good communication",
       name: "Monica L.",
       location: "Greenbelt, MD",
-      rating: 5.0
+      rating: 5.0,
+     date: "1/26/2010",
     },
     {
       id: 5,
       description: "Another contractor told us the entire microwave needed to be replaced. A2Z looked at the unit and said it could be fixed for a reasonable fee. The unit was fixed 2 days later. We would definitely hire them again and are very happy with the repair and the cost. Much cheaper than total replacement!",
     name: "April M.",
     location: "Stafford, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "10/17/2009",
     },
   ];
 
