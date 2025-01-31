@@ -6,17 +6,17 @@ export const preloadedImageCache = new Map();
 
 const PRELOAD_IMAGES = [
   '/home/about.svg',
-//   '/home/Appliances.webp',
-//   '/home/Dishwasher.webp',
-//   '/home/garbage-disposal.webp',
-//   '/home/HVAC.webp',
-//   '/home/Refridgerator.webp',
-//   '/home/Electric_Stove.webp',
-//   '/home/HeroImage.webp',
-//   '/home/Microwave.webp',
-//   '/home/Washer.webp',
-//   '/home/blog.svg',
-//   '/home/Reviews.webp',
+  '/home/Appliances.webp',
+  '/home/Dishwasher.webp',
+  '/home/garbage-disposal.webp',
+  '/home/HVAC.webp',
+  '/home/Refridgerator.webp',
+  '/home/Electric_Stove.webp',
+  '/home/Hero.webp',
+  '/home/Microwave.webp',
+  '/home/Washer.webp',
+  '/blog/blog.svg',
+  '/home/Reviews.webp',
 ];
 
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || '';
@@ -112,7 +112,7 @@ export default function AssetLoader({ children }) {
     // Set minimum time
     const minimumTimeTimeout = setTimeout(() => {
       setMinimumTimeElapsed(true);
-    }, 7000);
+    }, 3000);
 
     videoRef.current.preload = 'auto';
     

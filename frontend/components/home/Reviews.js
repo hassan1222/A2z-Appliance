@@ -37,7 +37,7 @@ export default function Reviews({reviews}) {
         Find Out why our clients trust us with their needs!
       </p>
       <div className="py-10 px-6 sm:px-10">
-        <div className=" bg-white border-4 border-[#23643d] shadow-xl shadow-gray-500 rounded-md px-2 sm:px-14 py-8 max-w-6xl mx-auto flex flex-col  lg:flex-row gap-8 bg-gradient-to-b from-white via-[#E6F7F2] to-white ">
+        <div className=" bg-white border-4 border-[#23643d] shadow-xl shadow-gray-500 rounded-3xl px-2 md:px-14 py-8 max-w-6xl mx-auto flex flex-col  lg:flex-row gap-8 bg-gradient-to-b from-white via-[#E6F7F2] to-white ">
           <div className="w-full">
             <div className="overflow-hidden">
               <div
@@ -46,39 +46,24 @@ export default function Reviews({reviews}) {
               >
                 {reviews.map((review) => (
                   <div key={review.id} className="flex-none w-full p-4">
-                    <div className="flex justify-between lg:justify-normal gap-28 items-center p-1 sm:p-6">
-                      <div className="hidden lg:block">
-                        <Image
-                          width={500}
-                          height={500}
-                          src="/header/logo.svg"
-                          alt="A2Z Logo"
-                          className="h-52 w-52"
-                        />
-                      </div>
-                      <div className="max-w-xl">
-                        <PiQuotesLight
-                          className="text-primary font-bold text-4xl"
-                          style={{ transform: "rotate(180deg) " }}
-                        />
-                        <div className=" md:p-8">
-                          <div className="flex justify-between mb-4">
-                            <div>
-                              <span className="text-black ">{review.name}</span>
-                              <span className="text-gray-600">
+                    <div className="p-1">
+                      <div className="relative">
+                        <div className=" lg:p-8">
+                        <span className="text-gray-600 absolute right-0 top-0">
                                 {" "}
-                                - {review.location}
+                                {review.location}
                               </span>{" "}
-                            </div>
+                          <div className="flex justify-between mb-4"> 
                             <div>
+                              <span className="text-primary text-xl font-bold ">{review.name}</span>
                               {review.rating >= 4 ? (
-                                <span>
+                                <span className="block text-lg">
                                   {Array.from(
                                     { length: Math.round(review.rating) },
                                     (_, index) => (
                                       <span
                                         key={index}
-                                        className="text-yellow-500"
+                                        className="text-yellow-500 "
                                       >
                                         ★
                                       </span>
@@ -94,14 +79,11 @@ export default function Reviews({reviews}) {
                           <h3 className="font-bold text-left text-primary text-xl mb-2">
                             Amazing Customer Service
                           </h3>
-                          <p className="text-gray-500 text-left">
+                          <p className="text-gray-500 text-left mb-4">
                             {review.description}
                           </p>
                         </div>
-                        <div className="flex justify-end">
-                          <PiQuotesLight className="text-primary font-bold text-4xl mb-3" />
-                        </div>
-                        <div className="flex space-x-2 ml-7">
+                        <div className="flex space-x-2 justify-center">
                           {Array.from(
                             { length: reviews.length },
                             (_, index) => (
