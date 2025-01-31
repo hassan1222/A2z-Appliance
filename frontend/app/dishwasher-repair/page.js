@@ -107,34 +107,39 @@ export default function page() {
       description: "I had a dishwasher that was not functioning properly and needed to be examined. Not a big job, but my experience with A2Z was great. A2Z called me immediately after I submitted my request. The booking agent was friendly and courteous. The booking agent was was also very communicative about where the technician was and what time they would be by home. The Repair Technician (Farid), was also very professional and courteous. Farid did not push a repair on me, rather he walked me through the estimated cost for the two parts and the labor and we agreed that given the age of the machine it was probably not cost effective to repair the machine. The cost for the service call was very reasonable.",
       name: "Bennett G.",
       location: "Bethesda, MD",
-      rating: 5.0
+      rating: 5.0,
+      date: "11/5/2014",
     },{
     id: 2,
     description: "Called me when they were on there way to my apartment and waited for me to arrive as I was caught in traffic. diagnosed the problem right away and proceded to repair the dishwasher in record time. Worked efficiently and cleaned up afterwards.",
     name: "Fernand E.",
     location: "Arlington, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "9/5/2013",
     },
     {
       id: 3,
       description: "Called me within minutes of me pressing Submit button on Service Magic site. Came next day and fixed my dishwasher in under one hours. First class company and friendly too.",
     name: "Stephen M.",
     location: "Silver Spring, MD",
-      rating: 5.0
+      rating: 5.0,
+      date: "5/11/2010",
     },
     {
       id: 4,
       description: "We had some issues with communication concerning appointment times, but overall the service was quite good. Appointment times were not respected, but once we were able to connect all went well. The machine was fixed at a low cost, it was left working well, the work area was left cleaner than before he began and the gentleman was courteous. The communications issues were tolerable in order to get my dishwasher working.",
     name: "Carole S.",
     location: "Burke, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "10/15/2009",
     },
     {
       id: 5,
       description: "Needed dishwasher repair and refrigerator diagnosis. Our technician was prompt and called before he came to my home as well as courteous and very personable. I felt at ease with him and safe. He was professional in his work and tidied up the floor and countertop after his work. He gave me options and quoted reasonable costs to me. Never did I feel like he was dishonest. He repaired my refrigerator and attempted to buy me time with the dishwasher which was, unfortunately, a lost cause. I would highly reccommend this company for services needed. They are family oriented and hard working. A2Z gets my housekeeping seal of approval.",
     name: "Deb S.",
     location: "Clifton, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "8/26/2009",
     },
   ];
 

@@ -114,34 +114,39 @@ export default function page() {
       description: "Came the same day and changed the faulty heating coil in my dryer. Worked quickly and efficiently.",
     name: "Elizabeth D.",
     location: "Washington, DC",
-    rating: 5.0
+    rating: 5.0,
+    date: "7/9/2015",
     },{
     id: 2,
     description: "I don't give 5 stars but their service was good. They called me right away and scheduled a repairperson to be at my house the same day. He arrived as scheduled and repaired my washer. I am not sure how much a repair like this would normally cost but I recommend A2Z Appliance Repair and will call them again when I need this type of service.",
     name: "Barbara M.",
       location: "Woodbridge, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "2/12/2015",
     },
     {
       id: 3,
       description: "Very happy with the service, timeliness, and price. They responded to my request (almost immediately) and was at my house for repairs at the time agreed upon. They even called 15 min prior to let me know they were on the way. Once one site, they went straight to works, had all the knowledge and parts to repair my LG washer within about one hour. Very happy with the service.",
     name: "David L.",
     location: "Woodbridge, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "6/5/2014",
     },
     {
       id: 4,
       description: "The technician was knowledgeable and pleasant. He gave advice about what else I could do to make my dryer more efficient and last longer. He was polite and pleasant and I felt comfortable having him in the house. I thought the cost was high but I am on a very low budget and everything seems expensive to me!",
       name: "Joan L.",
       location: "Washington, DC",
-      rating: 5.0
+      rating: 5.0,
+      date: "5/19/2014",
     },
     {
       id: 5,
       description: "We replaced the agitator dogs on are washer because the clothes mover moved in both directions. But our machine still did not spin. About a minute after we used Home adviser, A2Z called and set up an appointment the next day. They were courteous and they knew exactly our problem and fixed it in ten minutes. They repla ced the transmission coupling. I will call them in the future for all my appliance needs. Thank you so much for having this service!",
     name: "Lynda H.",
     location: "Vienna, VA",
-      rating: 5.0
+      rating: 5.0,
+      date: "1/9/2014",
     },
   ];
 

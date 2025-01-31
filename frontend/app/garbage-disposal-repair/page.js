@@ -112,34 +112,39 @@ export default function page() {
         description: "Charles and Quresh came out and replaced my disposal in record time.",
     name: "Stephine A.",
     location: "Alexandria, VA",
-        rating: 5.0
+        rating: 5.0,
+        date: "7/4/2015",
       },{
       id: 2,
       description: "when they came to fix the garabge disposal they were very nice and got it done very quick and i would recommend to my friends thanks",
     name: "Don K.",
     location: "Fairfax, VA",
-        rating: 5.0
+        rating: 5.0,
+        date: "4/15/2010",
       },
       {
         id: 3,
         description: "Fast respose and great work.",
     name: "Fletcher D.",
     location: "Fairfax, VA",
-        rating: 5.0
+        rating: 5.0,
+        date: "3/9/2010",
       },
       {
         id: 4,
         description: "Very fast, professional. Very good job!!!!",
         name: "David D.",
         location: "Alexandria, VA",
-        rating: 5.0
+        rating: 5.0,
+        date: "2/23/2010",
       },
       {
         id: 5,
         description: "very thorough, on time. did a good job",
     name: "Kerry F.",
     location: "Chevy Chase, MD",
-        rating: 5.0
+        rating: 5.0,
+        date: "2/3/2010",
       },
     ];
 

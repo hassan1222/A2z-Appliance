@@ -28,6 +28,25 @@ export default function Reviews({reviews}) {
     );
   };
 
+  const goToReview = (index) => {
+    setCurrentIndex(index);
+  };
+
+  const formatDate = (dateString) => {
+    const date = new Date(dateString);
+    const options = { year: 'numeric', month: 'short', day: 'numeric' };
+    
+    // Get the day and determine suffix
+    const day = date.getDate();
+    const suffix = day === 1 || day === 21 || day === 31 ? 'st' :
+                   day === 2 || day === 22 ? 'nd' :
+                   day === 3 || day === 23 ? 'rd' : 'th';
+    
+    // Format the date to "Jun 20th, 2020"
+    const formattedDate = date.toLocaleDateString('en-US', options).replace(/(\d+)(?=\s)/, `$1${suffix}`);
+    return formattedDate;
+  };
+
   return (
     <section className="text-center py-10 bg-gradient-to-b from-white via-[#E6F7F2] to-white">
       <h2 className="text-xl md:text-3xl font-bold text-center text-primary">
@@ -49,15 +68,16 @@ export default function Reviews({reviews}) {
                     <div className="p-1">
                       <div className="relative">
                         <div className=" lg:p-8">
-                        <span className="text-gray-600 absolute right-0 top-0">
+                        <div className="text-gray-600 absolute right-0 top-0 text-right">
                                 {" "}
-                                {review.location}
-                              </span>{" "}
+                                <p>{review.location}</p>
+                                <p className="text-rigt">{formatDate(review.date)}</p>
+                              </div>{" "}
                           <div className="flex justify-between mb-4"> 
                             <div>
-                              <span className="text-primary text-xl font-bold ">{review.name}</span>
+                              <span className="text-primary text-left text-2xl font-bold ">{review.name}</span>
                               {review.rating >= 4 ? (
-                                <span className="block text-lg">
+                                <span className="block text-left text-lg">
                                   {Array.from(
                                     { length: Math.round(review.rating) },
                                     (_, index) => (
@@ -76,7 +96,7 @@ export default function Reviews({reviews}) {
                               ) : null}
                             </div>
                           </div>
-                          <h3 className="font-bold text-left text-primary text-xl mb-2">
+                          <h3 className="font-bold text-left text-gray-500 text-xl mb-2">
                             Amazing Customer Service
                           </h3>
                           <p className="text-gray-500 text-left mb-4">
@@ -89,7 +109,8 @@ export default function Reviews({reviews}) {
                             (_, index) => (
                               <span
                                 key={index}
-                                onClick={index === 0 ? prevReview : nextReview}
+                                // onClick={index === 0 ? prevReview : nextReview}
+                                onClick={() => goToReview(index)}
                                 className={` text-white cursor-pointer`} 
                               >
                                 {currentIndex === index ? (
