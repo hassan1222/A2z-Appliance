@@ -15,6 +15,9 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
+      <head>
+        <meta name="p:domain_verify" content="94724bc399361b37b842dbd0ddee6e72"/>
+      </head>
       <body>
         <AssetLoader>
           <Header />
