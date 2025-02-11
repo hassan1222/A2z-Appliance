@@ -57,8 +57,8 @@ const ContactForm = () => {
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{
-          backgroundImage: "url('/home/contact-us-bg.jpg')",
-          filter: "brightness(50%)", 
+          backgroundImage: "url('/home/contact-form.jpg')",
+          filter: "brightness(35%)", 
         }}
       ></div>
       {/* Content */}
