@@ -5,6 +5,7 @@ import "react-phone-input-2/lib/style.css";
 import { submitEmail } from "../../api/form";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
+import Image from "next/image";
 
 const ContactForm = () => {
   const [loading, setLoading] = useState(false);
@@ -54,18 +55,20 @@ const ContactForm = () => {
 
   return (
     <div className="relative py-10 px-6 flex flex-col lg:flex-row justify-center items-center min-h-screen">
-      <div
-        className="absolute inset-0 bg-cover bg-center"
-        style={{
-          backgroundImage: "url('/home/contact-form.jpg')",
-          filter: "brightness(35%)", 
-        }}
-      ></div>
+      <div className="absolute inset-0">
+        <Image
+          src="/home/contact-form.jpg"
+          alt="Contact form background"
+          fill
+          className="object-cover brightness-[35%]"
+          priority
+        />
+      </div>
       {/* Content */}
-      <div className="relative flex-1 p-6 text-center lg:text-left text-white">
+      <div className="relative flex-1 p-6 text-center lg:text-left text-white pr-20 max-w-2xl">
         <h2 className="text-5xl font-bold mb-4">Get in Touch</h2>
         <p className="text-gray-300 text-2xl mb-4">
-          Have any questions or inquiries? Feel free to reach out by filling out the form, and we’ll get back to you as soon as possible.
+          Have any questions or inquiries? Feel free to reach out by filling out the form, and we'll get back to you as soon as possible.
         </p>
         <p className="text-gray-300 text-2xl">
           We are here to help you with any concerns you may have. Contact us today!
