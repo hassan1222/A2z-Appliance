@@ -9,11 +9,12 @@ import Image from "next/image";
 
 const ContactForm = () => {
   const [loading, setLoading] = useState(false);
+  const [success, setSuccess] = useState(false);
   const [formData, setFormData] = useState({
     firstName: "",
     lastName: "",
     email: "",
-    phone: "",
+    phoneNumber: "",
     address: "",
     message: "",
   });
@@ -29,7 +30,7 @@ const ContactForm = () => {
   const handlePhoneChange = (value) => {
     setFormData((prevData) => ({
       ...prevData,
-      phone: value,
+      phoneNumber: value,
     }));
   };
 
@@ -38,12 +39,12 @@ const ContactForm = () => {
     setLoading(true);
     const result = await submitEmail(formData);
     if (result.success) {
-      toast.success("Email sent successfully!", { position: "top-right" });
+      setSuccess(true);
       setFormData({
         firstName: "",
         lastName: "",
         email: "",
-        phone: "",
+        phoneNumber: "",
         address: "",
         message: "",
       });
@@ -78,82 +79,107 @@ const ContactForm = () => {
       <div className="relative bg-white shadow-xl rounded-md p-8 max-w-xl w-full flex flex-col lg:flex-row items-center gap-8">
         <div className="flex-1 w-full">
           <h2 className="text-2xl font-bold text-center mb-4">Contact Us</h2>
-          <form className="space-y-3" onSubmit={handleSubmit}>
-            <div className="flex flex-col">
-              <label htmlFor="firstName">First Name</label>
-              <input
-                type="text"
-                name="firstName"
-                value={formData.firstName}
-                onChange={handleChange}
-                required
-                className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
-              />
+          {success ? (
+            <div className="text-center py-8">
+              <div className="mx-auto w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-4">
+                <svg
+                  className="w-8 h-8 text-green-600"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                    strokeWidth="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+              </div>
+              <h3 className="text-2xl font-semibold text-gray-900 mb-2">Thank You!</h3>
+              <p className="text-gray-600">
+                Your message has been sent successfully. We'll get back to you soon.
+              </p>
             </div>
-            <div className="flex flex-col">
-              <label htmlFor="lastName">Last Name</label>
-              <input
-                type="text"
-                name="lastName"
-                value={formData.lastName}
-                onChange={handleChange}
-                required
-                className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
-              />
-            </div>
-            <div className="flex flex-col">
-              <label htmlFor="email">Email</label>
-              <input
-                type="email"
-                name="email"
-                value={formData.email}
-                onChange={handleChange}
-                required
-                className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
-              />
-            </div>
-            <div className="flex flex-col">
-              <label htmlFor="phone">Phone</label>
-              <PhoneInput
-                country={'us'}
-                value={formData.phone}
-                onChange={handlePhoneChange}
-                containerClass="w-full"
-                inputStyle={{ width: '100%', border: '1px solid #d1d5db', paddingLeft: '48px' }}
-                inputProps={{
-                  name: 'phone',
-                  required: true,
-                  autoFocus: false,
-                  className: 'w-full border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none',
-                }}
-              />
-            </div>
-            <div className="flex flex-col">
-              <label htmlFor="address">Address</label>
-              <input
-                type="text"
-                name="address"
-                value={formData.address}
-                onChange={handleChange}
-                required
-                className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
-              />
-            </div>
-            <div className="flex flex-col">
-              <label htmlFor="message">Message</label>
-              <textarea
-                name="message"
-                value={formData.message}
-                onChange={handleChange}
-                required
-                className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
-                rows={5}
-              ></textarea>
-            </div>
-            <button type="submit" className="w-full bg-[#23643d] text-white px-4 py-2 rounded-md">
-              {loading ? "Sending..." : "Send Message"}
-            </button>
-          </form>
+          ) : (
+            <form className="space-y-3" onSubmit={handleSubmit}>
+              <div className="flex flex-col">
+                <label htmlFor="firstName">First Name</label>
+                <input
+                  type="text"
+                  name="firstName"
+                  value={formData.firstName}
+                  onChange={handleChange}
+                  required
+                  className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
+                />
+              </div>
+              <div className="flex flex-col">
+                <label htmlFor="lastName">Last Name</label>
+                <input
+                  type="text"
+                  name="lastName"
+                  value={formData.lastName}
+                  onChange={handleChange}
+                  required
+                  className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
+                />
+              </div>
+              <div className="flex flex-col">
+                <label htmlFor="email">Email</label>
+                <input
+                  type="email"
+                  name="email"
+                  value={formData.email}
+                  onChange={handleChange}
+                  required
+                  className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
+                />
+              </div>
+              <div className="flex flex-col">
+                <label htmlFor="phone">Phone</label>
+                <PhoneInput
+                  country={'us'}
+                  value={formData.phoneNumber}
+                  onChange={handlePhoneChange}
+                  containerClass="w-full"
+                  inputStyle={{ width: '100%', border: '1px solid #d1d5db', paddingLeft: '48px' }}
+                  inputProps={{
+                    name: 'phoneNumber',
+                    required: true,
+                    autoFocus: false,
+                    className: 'w-full border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none',
+                  }}
+                />
+              </div>
+              <div className="flex flex-col">
+                <label htmlFor="address">Address</label>
+                <input
+                  type="text"
+                  name="address"
+                  value={formData.address}
+                  onChange={handleChange}
+                  required
+                  className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
+                />
+              </div>
+              <div className="flex flex-col">
+                <label htmlFor="message">Message</label>
+                <textarea
+                  name="message"
+                  value={formData.message}
+                  onChange={handleChange}
+                  required
+                  className="border-2 border-gray-200 rounded-md px-4 py-2 focus:outline-none"
+                  rows={5}
+                ></textarea>
+              </div>
+              <button type="submit" className="w-full bg-[#23643d] text-white px-4 py-2 rounded-md">
+                {loading ? "Sending..." : "Send Message"}
+              </button>
+            </form>
+          )}
         </div>
       </div>
       <ToastContainer />
