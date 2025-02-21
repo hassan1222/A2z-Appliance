@@ -2,7 +2,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_API_URL;
 
 export const submitEmail = async (formData) => {
   try {
-    // send emal
+    // send email
     const emailResponse = await fetch(`${BASE_URL}/api/send-email`, {
       method: "POST",
       headers: {
@@ -15,8 +15,7 @@ export const submitEmail = async (formData) => {
       throw new Error("Failed to send email");
     }
 
-    return { success: true, message: "Email sent successfully" };
-
+    // save contact form details
     const saveResponse = await fetch(`${BASE_URL}/api/send`, {
       method: "POST",
       headers: {
@@ -29,7 +28,7 @@ export const submitEmail = async (formData) => {
       throw new Error("Failed to save contact form details");
     }
 
-    
+    return { success: true, message: "Email sent successfully" };
   } catch (error) {
     // console.error("Error submitting contact form:", error.message);
     return { success: false, message: error.message };

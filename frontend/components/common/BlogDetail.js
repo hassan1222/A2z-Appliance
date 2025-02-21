@@ -76,7 +76,7 @@ export default function BlogDetail({id}) {
   return (
     <div>
       <HeroSec
-        imageUrl="/blog/machine.svg"
+        imageUrl="/blog/blog3.webp"
         title={data.title}
         subtitle="We Fix all Brands, From A to Z!"
       />
