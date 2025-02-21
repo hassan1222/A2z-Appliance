@@ -5,6 +5,8 @@ import { useState, useEffect } from "react";
 export const preloadedImageCache = new Map();
 
 const PRELOAD_IMAGES = [
+  '/home/Hero.webp',
+  '/home/contact-form.jpg',
   '/home/about.svg',
   '/home/Appliances.webp',
   '/home/Dishwasher.webp',
@@ -12,7 +14,6 @@ const PRELOAD_IMAGES = [
   '/home/HVAC.webp',
   '/home/Refridgerator.webp',
   '/home/Electric_Stove.webp',
-  '/home/Hero.webp',
   '/home/Microwave.webp',
   '/home/Washer.webp',
   '/blog/blog.svg',
