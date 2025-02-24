@@ -21,7 +21,7 @@ const BlogCard = ({ image, badge, title, description,alt, link }) => {
       </div>
       <div className="sm:p-6 py-6  sm:py-0 text-center"> 
         <div className="text-lg font-bold mt-4">{title}</div>
-        <p className="text-gray-600 mt-2">{description}</p>
+        <p className="text-gray-600 mt-2 line-clamp-2 ">{description}</p>
       </div>
     </div>
     </Link>

@@ -1,30 +1,28 @@
-'use client';
-import React from 'react';
-import HeroSec from './HeroSec';
+"use client";
+import React from "react";
+import HeroSec from "./HeroSec";
 // import parse from "html-react-parser";
-import { useState, useEffect } from 'react';
-import { getSingleBlogs } from '../../api/blog';
+import { useState, useEffect } from "react";
+import { getSingleBlogs } from "../../api/blog";
 
-export default function BlogDetail({id}) {
+export default function BlogDetail({ id }) {
+  const [blog, setBlog] = useState(null);
+  const [isLoading, setIsLoading] = useState(true);
 
-  // const [blog, setBlog] = useState(null);
-  // const [isLoading, setIsLoading] = useState(true);
+  useEffect(() => {
+    fetchBlogData();
+  }, []);
 
-  // useEffect(() => {
-  //   const fetchBlogData = async () => {
-  //     try {
-  //       const result = await getSingleBlogs(id);
-  //       setBlog(result); 
-  //     } catch (error) {
-  //       console.error("Failed to fetch blog or related blogs:", error);
-  //     } finally {
-  //       setIsLoading(false);
-  //     }
-  //   };
-  
-  //   if (id) fetchBlogData();
-  // }, [id]);
-
+  const fetchBlogData = async () => {
+    try {
+      const result = await getSingleBlogs(id);
+      setBlog(result);
+    } catch (error) {
+      console.error("Failed to fetch blog or related blogs:", error);
+    } finally {
+      setIsLoading(false);
+    }
+  };
 
   // if (isLoading) {
   //   return (
@@ -75,33 +73,47 @@ export default function BlogDetail({id}) {
 
   return (
     <div>
-      <HeroSec
-        imageUrl="/blog/blog3.webp"
-        title={data.title}
-        subtitle="We Fix all Brands, From A to Z!"
-      />
-      <div className="py-10 px-6 max-w-[87%] mx-auto lg:py-16 space-y-7">
-        <h2 className="text-3xl md:text-4xl font-bold text-primary">The Ultimate Guide to Washers & Dryers</h2>
-        <p className="text-gray-700 text-lg leading-relaxed">{data.description}</p>
+      {blog && (
+        <>
+          <HeroSec
+            imageUrl={blog.headerImage}
+            title={blog.title}
+            subtitle={blog.alt}
+          />
+          <div className="py-10 px-6 max-w-[87%] mx-auto lg:py-16 space-y-7">
+            <h2 className="text-3xl md:text-4xl font-bold text-primary">
+              {blog.title}
+            </h2>
+            <p className="text-gray-700 text-lg leading-relaxed">
+              {blog.description}
+            </p>
+            {/* 
+            {data.sections.map((section, index) => (
+              <div key={index} className="mb-2">
+                <h3 className="text-xl font-medium text-primary">
+                  {section.subtitle}
+                </h3>
+                <ul className="space-y-2 list-disc ml-7">
+                  {section.listItems.map((item, i) => (
+                    <li
+                      key={i}
+                      className="text-gray-700 text-base leading-relaxed"
+                    >
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))} */}
 
-        {data.sections.map((section, index) => (
-          <div key={index} className='mb-2'>
-            <h3 className="text-xl font-medium text-primary">{section.subtitle}</h3>
-            <ul className="space-y-2 list-disc ml-7">
-              {section.listItems.map((item, i) => (
-                <li key={i} className="text-gray-700 text-base leading-relaxed">
-                  {item}
-                </li>
-              ))}
-            </ul>
+            <h3 className="text-lg font-bold">Conclusion</h3>
+            <p
+              className="text-gray-700 text-lg leading-relaxed"
+            dangerouslySetInnerHTML={{'__html':blog.fullContent}}
+            ></p>
           </div>
-        ))}
-
-        <h3 className="text-lg font-bold">Conclusion</h3>
-        <p className="text-gray-700 text-lg leading-relaxed">
-          By following these usage tips and being aware of common repair issues and solutions, you can ensure that your washers and dryers continue to serve you efficiently for years to come. However, if you encounter any major issues or are unsure about the repair process, it’s always best to consult with a professional appliance repair service like A2Z Appliance Service. With their expertise and experience, they can diagnose and fix any problem with your laundry appliances, keeping your laundry routine running smoothly.
-        </p>
-      </div>
+        </>
+      )}
     </div>
   );
 }
