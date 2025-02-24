@@ -8,7 +8,7 @@ const nextConfig = {
     minimumCacheTTL: 31536000,
     dangerouslyAllowSVG: true,
     contentSecurityPolicy: "default-src 'self'; script-src 'none'; sandbox;",
-    domains: ['localhost','a2zappliance.com'],
+    domains: ['localhost','a2zappliance.com','a2zappliances.s3.us-east-2.amazonaws.com'],
     remotePatterns: [
       {
         protocol: 'http',

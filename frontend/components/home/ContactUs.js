@@ -66,12 +66,12 @@ const ContactForm = () => {
         />
       </div>
       {/* Content */}
-      <div className="relative flex-1 p-6 text-center lg:text-left text-white pr-20 max-w-2xl">
+      <div className="relative flex-1 p-6 text-center lg:text-left text-white pr-0 lg:pr-20 pl-0 lg:pl-20 max-w-2xl">
         <h2 className="text-5xl font-bold mb-4">Get in Touch</h2>
-        <p className="text-gray-300 text-2xl mb-4">
+        <p className="hidden sm:block text-gray-300 text-2xl mb-4">
           Have any questions or inquiries? Feel free to reach out by filling out the form, and we'll get back to you as soon as possible.
         </p>
-        <p className="text-gray-300 text-2xl">
+        <p className="text-gray-300 text-2xl ">
           We are here to help you with any concerns you may have. Contact us today!
         </p>
       </div>
