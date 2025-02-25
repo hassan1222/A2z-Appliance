@@ -18,6 +18,9 @@ const PRELOAD_IMAGES = [
   '/home/Washer.webp',
   '/blog/blog.svg',
   '/home/Reviews.webp',
+  '/blog/blog-mob-2.webp',
+  '/home/home-sm-2.webp'
+
 ];
 
 const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || '';

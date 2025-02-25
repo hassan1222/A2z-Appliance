@@ -62,7 +62,7 @@ export default function Home() {
   return (
     <div>
       <HeroSec
-        imageUrl={isMobile ? "/home/home-sm-1.png" : "/home/Hero.webp"}
+        imageUrl={isMobile ? "/home/home-sm-2.webp" : "/home/Hero.webp"}
         title="Same Day Appliance Repair with Warranty"
         subtitle="Appliance repair"
       />
