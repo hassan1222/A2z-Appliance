@@ -1,0 +1,44 @@
+name: CI/CD Pipeline
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  CICD:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: Detect Changes
+        run: |
+          echo "Changes have been detected on the ${GITHUB_REF} branch"
+          echo "The most recent commit message is: ${GITHUB_SHA}"
+
+      - name: Deploy to A2Z-Appliance
+        uses: appleboy/ssh-action@master
+        with:
+          username: ${{ secrets.USERNAME }}
+          key: ${{ secrets.SERVER_KEY }}
+          host: ${{ secrets.SERVER_IP }}
+          port: ${{ secrets.SERVER_PORT }}
+          script: |
+            cd /var/www/bash
+            ./a2zappliance.sh
+
+      - name: Send Slack Notification on Success
+        if: ${{ success() }}
+        uses: rtCamp/action-slack-notify@v2
+        env:
+          SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK_URL }}
+          SLACK_MESSAGE: "🚀 Appz Health Frontend & Backend Code Deployed Successfully 🚀\n\nPlease verify your changes."
+          SLACK_COLOR: '#00FF00'
+
+      - name: Send Slack Notification on Failure
+        if: ${{ failure() }}
+        uses: rtCamp/action-slack-notify@v2
+        env:
+          SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK_URL }}
+          SLACK_MESSAGE: "❌ Appz Health Frontend & Backend Code Deployment Failed ❌\n\nPlease check the logs for more details."
+          SLACK_COLOR: '#FF0000'
