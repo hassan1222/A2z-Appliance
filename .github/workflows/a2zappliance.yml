@@ -32,7 +32,7 @@ jobs:
         uses: rtCamp/action-slack-notify@v2
         env:
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK_URL }}
-          SLACK_MESSAGE: "🚀 Appz Health Frontend & Backend Code Deployed Successfully 🚀\n\nPlease verify your changes."
+          SLACK_MESSAGE: "🚀 A2Z-Appliances Deployed Successfully 🚀\n\nPlease verify your changes."
           SLACK_COLOR: '#00FF00'
 
       - name: Send Slack Notification on Failure
@@ -40,5 +40,5 @@ jobs:
         uses: rtCamp/action-slack-notify@v2
         env:
           SLACK_WEBHOOK: ${{ secrets.SLACK_WEBHOOK_URL }}
-          SLACK_MESSAGE: "❌ Appz Health Frontend & Backend Code Deployment Failed ❌\n\nPlease check the logs for more details."
+          SLACK_MESSAGE: "❌ A2Z-Appliances Deployment Failed ❌\n\nPlease check the logs for more details."
           SLACK_COLOR: '#FF0000'
