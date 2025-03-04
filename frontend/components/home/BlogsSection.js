@@ -48,7 +48,7 @@ const BlogSection = ({ allblogs }) => {
               // badge={blog.categories}
               // title={parse(blog.title)}
               link={`/blogs/${replaceSpaces(blog.slug)}`}
-              badge={blog.categories.map((category) => category)}
+              badge={blog.categories}
               image={blog.headerImage}
               title={blog.title}
               description={blog.description}
