@@ -25,9 +25,9 @@ export default function BlogDetail({ blog }) {
       />
 
       <div className="py-10 px-6 max-w-[87%] mx-auto lg:py-16 space-y-7">
-        <h2 className="text-3xl md:text-4xl font-bold text-primary">
+        {/* <h2 className="text-3xl md:text-4xl font-bold text-primary">
           {blog.title}
-        </h2>
+        </h2> */}
         {/* <p className="text-gray-700 text-lg leading-relaxed">{blog.description}</p> */}
         {/* <h3 className="text-lg font-bold">Conclusion</h3> */}
         {/* <p
