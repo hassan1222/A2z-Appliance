@@ -5,10 +5,12 @@ import Link from "next/link";
 import { FaPhone } from "react-icons/fa6";
 import { IoMail } from "react-icons/io5";
 import { useState, useEffect } from "react";
+import useIsMobile from "@/app/utils/hooks/useIsMobile";
 
 export default function Header() {
 
   const [isScrolled, setIsScrolled] = useState(false);
+  const isMobile = useIsMobile();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -39,14 +41,16 @@ export default function Header() {
             </Link>
           </div>
         </div>
+        {!isMobile && (
         <div className="hidden md:flex flex-col items-center justify-center text-center ml-20  space-y-4">
           <div className="space-y-2">
-            <h1 className="lg:text-3xl text-primary font-bold">
+            <p className="lg:text-3xl text-primary font-bold">
               A2Z Appliance Service INC.
-            </h1>
+            </p>
             <p className="lg:text-2xl ">We Fix all Brands, From A to Z!</p>
           </div>
         </div>
+      )}
 
         <div className="text-right">
           <p className="text-xs sm:text-lg">Contact Us</p>
@@ -65,12 +69,16 @@ export default function Header() {
           
         </div>
       </div>
+      {isMobile && (
+
       <div className={`block md:hidden space-y-1 ${isScrolled ? '' : 'mb-3'} text-center`}>
-            <h1 className="text-primary text-lg font-bold">
+            <p className="text-primary text-lg font-bold">
               A2Z Appliance Service INC.
-            </h1>
+            </p>
             <p className="text-md ">We Fix all Brands, From A to Z!</p>
-          </div>
+      </div>
+      )}
+
       {isScrolled && <div className="h-[61px] hidden md:block" />}
       <div className={`max-w-[100vw] w-full  justify-center items-center bg-[#082556] py-2 flex  transition-all duration-300 ${
           isScrolled 
